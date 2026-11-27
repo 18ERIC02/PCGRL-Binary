@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "53b7499768e5e0ed9143b143c3c418b3c835c0d4fc86a8279b8907e9e2a9468b",
+  "new_models": 12,
+  "new_episode_keys": 5280,
+  "earlier_models": 21,
+  "prior_episode_keys_for_audit": 13200,
+  "scope": "Source and case identities checked. Rehash and replay each earlier trace before merging."
+}

@@ -1,0 +1,367 @@
+{
+  "evaluation_10m_20m_v1/manifest.json": {
+    "original_sha256": "55787ec25d51a46ce08579cf96d768ab587265f195fed3fcc312a730beff6998",
+    "published_sha256": "9efaa7a6b521b0f6fdb3c192e7625ec0114db3b78fb486dc6acaac62a3d4f3d0",
+    "change": "project-relative historical paths"
+  },
+  "evaluation_10m_20m_v1/preflight.json": {
+    "original_sha256": "1360db41875fac08b660fb0109d1cb27c56b27c55207c68dfacf68bc6e72509e",
+    "published_sha256": "986007189edce23f5f7f494f2251e6913189bc28cec3b574ed89caba0cb9f945",
+    "change": "project-relative historical paths"
+  },
+  "evaluation_10m_20m_v1/smoke.json": {
+    "original_sha256": "5dbfab95342fa6bf71327c2f8680f455bb0586155564cf24f20761127867621d",
+    "published_sha256": "788ae429ede8bc52fa4a18985f2cf70fac4d234dd8c1cb5222362f3672ce5947",
+    "change": "project-relative historical paths"
+  },
+  "evaluation_wide_cnn2_20261114_180232/manifest.json": {
+    "original_sha256": "813e6fd0af8e0b83d1358d3916ff7f6ecab9438829046a6c47c4fdbed16976d2",
+    "published_sha256": "14bf6e51137379a661ae167c0292a659ddbf228201750a9bd04e3eb81f8c4c25",
+    "change": "project-relative historical paths"
+  },
+  "main_training/campaigns/binary_10m_v1/campaign.json": {
+    "original_sha256": "d89ec3e59f7126e7e07e05f20906add951aec7d9caba0d4abb01e96327ffd4fe",
+    "published_sha256": "d31c69e7c184b4d745f60465d2985e3bd66991175332a817fd474ad1a4cc0ff0",
+    "change": "project-relative historical paths"
+  },
+  "main_training/campaigns/binary_10m_v1/narrow_seed_42/sessions/20261109T200823_4867e02982/result.json": {
+    "original_sha256": "e2bb9fb51ec8dc204edb4f8157c7b8bc0fa7459aaf231bb9baecba2a32d91bbc",
+    "published_sha256": "ae511a877ae6811e8c9f306930a10e538de8102f5feb6f15469ae32c7b6f780b",
+    "change": "project-relative historical paths"
+  },
+  "main_training/campaigns/binary_10m_v1/narrow_seed_42/sessions/20261109T204424_e532570820/initial_state.json": {
+    "original_sha256": "89cfe714e5d86a383ab21fd838badcde042a22b676aba6ff5d84e7cf9c671489",
+    "published_sha256": "c3560a03b06d76b29b550d31d710d1be2125886ddb0c95667fdcaf8fbfc54fe6",
+    "change": "project-relative historical paths"
+  },
+  "main_training/campaigns/binary_10m_v1/narrow_seed_42/sessions/20261109T204424_e532570820/result.json": {
+    "original_sha256": "b0875a8dabc82924a14688a25b3323eb27641738ca5e2530df1ddeea2b2ce0ac",
+    "published_sha256": "3edf4fe5653f26f49f11c469623b06d30f5e7361d5cd642a558d53afe89b4463",
+    "change": "project-relative historical paths"
+  },
+  "main_training/campaigns/binary_10m_v1/turtle_seed_42/sessions/20261110T134231_22fbd57ea7/result.json": {
+    "original_sha256": "e6b84de63afdd23f77731b48eb9bb03b4b55bdef7907fde1c5c7636d9306eb3a",
+    "published_sha256": "9c37dcb376e1e8d31548b7b25ee04df46bf3b5ad19a24bfb887cb6a7d2f13b40",
+    "change": "project-relative historical paths"
+  },
+  "main_training/campaigns/binary_10m_v1/wide_seed_42/sessions/20261110T172716_f07e8b9f98/result.json": {
+    "original_sha256": "108ed208c4f7bca0ff72dad15146e2d494c8d8d6d0a7e02f9f61d79288053fcc",
+    "published_sha256": "3ceecf3a9ffd9fbf8f20c9b4d5e59ad32d380f5acb2b254b2a3155ce443f440b",
+    "change": "project-relative historical paths"
+  },
+  "main_training/inputs/development_manifest.json": {
+    "original_sha256": "910ad0ed35b740ef6932fbd5ff6b4c50ea5d7c32426941fe060af3b01be130b2",
+    "published_sha256": "b9d337e41c84c312fe50d1313c670e08d67e3fe831103b1fec04c4c9fbe6c307",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/EXTENSION_READY.json": {
+    "original_sha256": "313afba1e98c9e328ae61446ff5c26db67082e6ca905deb5690e8ecde385a408",
+    "published_sha256": "6fb86be51c0bddcd4581aa8635bf8682f2912e4e16fa1292a51e76311dd25817",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/EXTENSION_SMOKE_PASS.json": {
+    "original_sha256": "784db8d97d1fd0ef1a0e91b72439c2212f47d5c123bb99bc75048e5596defe50",
+    "published_sha256": "5c50371302c618fa1d46b7d144a8e169f518a8613b31e37e942b48eaac1c075a",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/campaign.json": {
+    "original_sha256": "086db83835a56a4bbd8fe6393435447a2b9006737855435260ad3141bc836fea",
+    "published_sha256": "ef5fb5d4113bbe0cbbe8889124cf940ef252a13d4759b143a67db745211a70e8",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/run.json": {
+    "original_sha256": "a5aaa65682221d30c1bd92b7ed2095294cf866d1debf5780df583c713505da6b",
+    "published_sha256": "0fbaf818b710e796d585045f63312ba001bfe98e2b02032fcf25816e826a84b2",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/sessions/20261111T225336_a73f6ff740/result.json": {
+    "original_sha256": "1d0ae867c89015cc6c3850e681365bc67da06fbffd3165ea381aa30aa63630ae",
+    "published_sha256": "9725547ccdd50dcbd870dff0aef10c71ec75ce39289519db6fe5fa85daf0bd74",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/run.json": {
+    "original_sha256": "f91ff066d058a2e576ddbb2a5f628faa9b83a1c74ec3dd5c0b244e00a9523c1c",
+    "published_sha256": "6fb181f127ad95022cc067a2de41c9eb998f772b037b6a5887925ded5390af98",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/sessions/20261111T233230_26c176abf9/result.json": {
+    "original_sha256": "67220dc42ec88d64d71b9e5b708ce72aa43c39cf5ee0a71273f913b19266f17a",
+    "published_sha256": "0c2f4d3c972dc1d85c7a714332d6883b057f398b03059f2e6abe0593fe0b2668",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/run.json": {
+    "original_sha256": "756b5ebc5e0521171b1ef20cfac270f4fb102a79eb6450e265b99ef2d25653f2",
+    "published_sha256": "8143f71ce70c1ef73820b19d1aa2aec20bd222cfede27145521aa8f80d9c9910",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/sessions/20261111T190229_600e8f923f/initial_state.json": {
+    "original_sha256": "be19e413b6c70e2b1117a700648b4f3f788d4de9ad81024bf4237dec4c9a598a",
+    "published_sha256": "621b162a9398b72abde712f375dd3560982b305d5955f62f752324245630c171",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/sessions/20261111T190229_600e8f923f/result.json": {
+    "original_sha256": "3e1d69a5d0ab2738ae9ac74dd55907be007875942754f14fa873296a5f3d2ab0",
+    "published_sha256": "889acffb73e03b664d923b919049174b0217cb8f09ac8fd7560dcb412ac9719e",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/run.json": {
+    "original_sha256": "7d88242bb7062312ce958febfeed9d90d5bdaa2025380d2e6bad7f49af70302e",
+    "published_sha256": "89c0ee350b518c2609204563e1f457f536c0cbea82b9f31f7e04db591c6bc3c0",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/sessions/20261112T070748_059700fd31/result.json": {
+    "original_sha256": "3d346682f8fc72fc54ae2bbf6c00bbe72b4ad75f8e80454d7c527e6088df60f3",
+    "published_sha256": "eeb0531fe78fcd92e207f9e2c9710f77bcc73c69a7684424de9958f135b9a9b6",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/run.json": {
+    "original_sha256": "c3f3611952134ef109b382596cff77b679cdab0f5471dbc12e2664d81dc99ea3",
+    "published_sha256": "d2eabf21aeba402b21f9dd81753b69a72f22133088f7362de25b7fc7f94ce85b",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/sessions/20261112T081347_1e168d415a/result.json": {
+    "original_sha256": "cb7e0480da8bf021704a2d00f529469d379c1ae00354ffed84183379beca8f17",
+    "published_sha256": "307df42f26b538f18549a388f137737c0789eb872ec38b71ffa8b3c4c5cc794a",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/run.json": {
+    "original_sha256": "7f6210bf28c477e269eaba116c240cd347f9965eddf0c0c94aacb2f0ef574423",
+    "published_sha256": "e2eea6679f19f1aadbc70527c729dafe5225e7404bcc0f7403597266c8c4e0ea",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/sessions/20261112T004435_ee2b58100a/initial_state.json": {
+    "original_sha256": "8634eec3e8fd7de54bdd65e812bc0c553ecaa96a6ec17c67a46e71dbeb9d51ae",
+    "published_sha256": "0205d7ef3a228bbb19daaf19a024e03075b37ea296df14bb6a5f6d6602aa1e58",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/sessions/20261112T065755_052d61459d/initial_state.json": {
+    "original_sha256": "8e18e561451ad3fdf537509af6050652dcdb637dadc8ccfe2aad9776af7feeae",
+    "published_sha256": "3dc1192f8ab6db64fda036fddb3a90f827d6edc6a9fa7b31b3772dc20a0845e7",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/sessions/20261112T065755_052d61459d/result.json": {
+    "original_sha256": "1fa9f11c2234f846d3b8b0e9745a242233240c8d8d6c2c45cdf506b3a55dd93e",
+    "published_sha256": "763794cf5fb3627cd246bc9b94a079ad164441b116ac8c831896937ed2a697f6",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/run.json": {
+    "original_sha256": "ddb6b2d99c56d83c4ee9fead3942e357e23a9afeb1a52ae4b68fa3d728457e1f",
+    "published_sha256": "d564ea737e1e759bf5a909faa28d057424673ad0a40ded95b57ee2bc6545a689",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/sessions/20261112T141921_2a28e59344/result.json": {
+    "original_sha256": "c5ea760d501543906fdba660de3816d0d7e8576ee978b64e87a23df6f042594b",
+    "published_sha256": "3043bd353a1f88f120fd232a8a0c5fda656e911b5d818459f4e507fa54d89be6",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/run.json": {
+    "original_sha256": "b829d130d90f22de3dcd2938633a4c9137f9ed4a752d7072da094bb221448b80",
+    "published_sha256": "8ff58ea946964e376ae508ecf5130e0a4fa57bb9c0f093097c695c1f813b0cc2",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/sessions/20261112T191748_15c432a243/result.json": {
+    "original_sha256": "073a5716c51242d16c71402b0e43d4840cd436937f8923d3f823e576b2865a9e",
+    "published_sha256": "26285ba9167acd78ee24f40bfea603c5bb3be21e56901669b09ea81f5209b367",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/run.json": {
+    "original_sha256": "2e2c7e1f35db481226389955ec295733e84929785699b29f91a8a213dd37fff7",
+    "published_sha256": "46b877c4a0bf31647dc64cf50de42db8c0fc02942dfa96098dd0ae787ff0b526",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/sessions/20261112T092455_ffa63207c5/initial_state.json": {
+    "original_sha256": "64f77b19dc59efa89619bb936afaf79c11b8d290ef82adba657307aa4206c39c",
+    "published_sha256": "85e3aec27b9234d1b72e2e7b5e054005b4527e736c1f8a2e061a69ed72bb85cc",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/sessions/20261112T092455_ffa63207c5/result.json": {
+    "original_sha256": "a7abf78296070f7e10e2fdc11f54b815e2788137d1bc17c593266ed8f5aaef89",
+    "published_sha256": "1e98c03c11f0ff981cfa8356b8b4e7ac1185b731282265ec6d870579bdfd3f01",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_20m/inputs/development_manifest.json": {
+    "original_sha256": "910ad0ed35b740ef6932fbd5ff6b4c50ea5d7c32426941fe060af3b01be130b2",
+    "published_sha256": "b9d337e41c84c312fe50d1313c670e08d67e3fe831103b1fec04c4c9fbe6c307",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/READINESS.json": {
+    "original_sha256": "74b0315a2433ddd071e68ea3a89bc3a79d8ec4811b29cc0a135e6c5d27d519e7",
+    "published_sha256": "2de7d86c1f0e15213a66cfa7182a5420f4ed413f39ddb9a1f95fc72b0757d19e",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_1042/sessions/20261114T173016_da852ad365/initial_state.json": {
+    "original_sha256": "a8165fd40917187854352d61168231787b7ecea86f22a02e361ef11efa957033",
+    "published_sha256": "3220b4906cffb4651c5030045a2b217921d8ee64b6527a37a5253589bca27d26",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_1042/sessions/20261114T173016_da852ad365/result.json": {
+    "original_sha256": "27210526855d84f04b933d2d6d937a52f55142b10301877e61dc25426ab8225e",
+    "published_sha256": "8b24b82e7908db7b6af135fa388ed2dcbb48ac20162473cb0b90bb65a67d1546",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_2042/sessions/20261114T200454_ec3e448b56/initial_state.json": {
+    "original_sha256": "11486d81606b7f249e695f4dc8f47156fdbd8fd0a8e7771a7732056b129d02f7",
+    "published_sha256": "8f9515427c3a1a00fd652f43e63ad06c23b6607d908093b22e1d165146868326",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_2042/sessions/20261114T200454_ec3e448b56/result.json": {
+    "original_sha256": "a26e7ebd0fef6d62c8f819120d0809ef36b7b84b496ced8096fa6b9d00cfc9e9",
+    "published_sha256": "3f149bbec84a84d8e9f7ca50aaa1386ce6a39367fba047f3eaa881b511515787",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_42/sessions/20261114T145413_87cb43d806/initial_state.json": {
+    "original_sha256": "e857b00242e7a57a2693a931edc4e751811bb5d10cef8932573940eb4f30ae87",
+    "published_sha256": "aa84c57b5a4f1d33d1fc274d252402977233ebdac95d332b1b8b5d1d87be66e8",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_42/sessions/20261114T145413_87cb43d806/result.json": {
+    "original_sha256": "c72463a512e5021edb2fa50aac91bfb73ca6f266b6d275c16b4c31dae1b8fa48",
+    "published_sha256": "c485c73a4e0862142bd9a74cac0540dd92c115a44c28dff773ac55b566aa2304",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/turtle_cnn2_seed_1042/sessions/20261115T010223_aeb7103f5c/initial_state.json": {
+    "original_sha256": "038cb4010b2af8670b913536dd48581ab31761327eff4b17bed8e948baa1d21c",
+    "published_sha256": "9008826e2107e0cb4056efc7c2b44b80197607a470bc686647e80b71ec4e63df",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/turtle_cnn2_seed_1042/sessions/20261115T010223_aeb7103f5c/result.json": {
+    "original_sha256": "e06d41929acdb0a74b67ccf5e6b6c280716be80481250d4b41bc2f069b435855",
+    "published_sha256": "3a6ad18b21351dfee272a2674e2fb9f5bfa00437af25dd39a331e292fb600aa3",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/turtle_cnn2_seed_2042/sessions/20261115T032344_27b3106d3e/initial_state.json": {
+    "original_sha256": "ea703bd0140f7d41c63d9fa4d5fb6bf716687e46a8990d5a1cd85448b5b34c0b",
+    "published_sha256": "14a5957369ab53f7f1e353e231c0660c47fe2750944aebab78e42a8b3ce1139e",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/turtle_cnn2_seed_2042/sessions/20261115T032344_27b3106d3e/result.json": {
+    "original_sha256": "105fb4b28d539f2f6aa3cffab1de798e94ad8bc7380ae34478251a6bdc771d9f",
+    "published_sha256": "543e7d5405dd0111db194106b0b59107b5d215ff1175717890ed7473694d3752",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/turtle_cnn2_seed_42/sessions/20261114T223359_5c53643543/initial_state.json": {
+    "original_sha256": "d896fae7f7d49e7a7e1a05d112c241e4f98f0cd3adae1cfe55d6d78f4e85c282",
+    "published_sha256": "a8cee98885c923006ad9cc725f59a189e535e613aaa656cd104668caa1ee6df3",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/turtle_cnn2_seed_42/sessions/20261114T223359_5c53643543/result.json": {
+    "original_sha256": "907dcb25b084b6616e960ff7aa30827c2753c9110ceff34641ea6341b1f5b340",
+    "published_sha256": "4d479f146bfd4c3051f9df759c93c42ca2ffbbd42abbf9f9f02d2cd2a8dd0a95",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_cnn2_seed_1042/sessions/20261116T180215_7417da6126/initial_state.json": {
+    "original_sha256": "a1cefe73aa5c4476a82ea8c0ad5374fc15629ccc6d76039c3514187e66d35297",
+    "published_sha256": "f2e4d0b03a1b1db15a6344610fd82f30c25be1cee36d66c24f9458f71107ca80",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_cnn2_seed_1042/sessions/20261116T180215_7417da6126/result.json": {
+    "original_sha256": "4c4001c8fa8468c1eb45e0ef359c79ea543198924ac90d58f4156eb3f914ddf4",
+    "published_sha256": "3e4cdc6dafd723bb75bb82b7ef6d0240d5f5e564e0c34377c61aff4b89fc08ff",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_cnn2_seed_2042/sessions/20261116T220304_e257121831/initial_state.json": {
+    "original_sha256": "e420d02dba979b802f0bc6693326d04ad468a85f17167742496b5268425c89e6",
+    "published_sha256": "15d66f14185566b1723e87ac4954294780f169fd48dd06bbd32f4c760a7d2360",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_cnn2_seed_2042/sessions/20261116T220304_e257121831/result.json": {
+    "original_sha256": "25dd4cd9a678e8634d52526ade8e37673f25758fba7e075d9515345d3853faa9",
+    "published_sha256": "55537ed223aae1f7ac0eccd7cec0f23433cedea9c89716ef4c36d494bac2203e",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_cnn2_seed_42/sessions/20261116T142725_86f844b840/initial_state.json": {
+    "original_sha256": "f8d70cf2c98ff6a52e519da16640eec4c00a3bbe3dd8f8957c6165f6dc687b31",
+    "published_sha256": "e4965c72e3fe5be1ad5c49d849ea3d1192b5ae011f10e5ec1e258069362dadf7",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_cnn2_seed_42/sessions/20261116T142725_86f844b840/result.json": {
+    "original_sha256": "0240b39ecdf1b4879acd8616e3c325a3c4600dfcf30612cecaf358bc39b7c2d1",
+    "published_sha256": "6ab51cd9a417f0f91e1050efe0c9ef0fdc32d718b73921ba8968754313e08248",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_fullyconv2_seed_1042/sessions/20261115T162742_1fe5a23792/initial_state.json": {
+    "original_sha256": "fa30ded5046388088a5d507d1f5f471aebc2dd1427a287bac4c22a5118e0c83f",
+    "published_sha256": "3685134810784cff891c681dc3940a19d9667cb2e0a4c60eb315dce5124a6715",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_fullyconv2_seed_1042/sessions/20261115T162742_1fe5a23792/result.json": {
+    "original_sha256": "81ea4edc8eb7f973622015ab2b1611f7fc466d558b634dd2959122b3d8dfdd11",
+    "published_sha256": "8a9bbb4a48d54dd6c28af58dcad0e820bd34a092bf03fb9445eca9499ac3a484",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_fullyconv2_seed_2042/sessions/20261116T032620_c5ce009541/initial_state.json": {
+    "original_sha256": "17b292944dbd8bd9144cbb75cb1291929fb080afcf6aaa1ad3e2b2878bca5e94",
+    "published_sha256": "f318571903802749cb07f2a1201e8270652a854c923ed52fb35f3d7d386c5a56",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_fullyconv2_seed_2042/sessions/20261116T032620_c5ce009541/result.json": {
+    "original_sha256": "4d585de5aecb244159b99e8afe33c447b4f8e0058cc7a42bb3b9bf9b1da756ac",
+    "published_sha256": "4157c08c9a35a4c6d20d3511bcfc3ef34702eb28e1be4c6d01f08932505142bd",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_fullyconv2_seed_42/sessions/20261115T054105_e010fa35c3/initial_state.json": {
+    "original_sha256": "2a193b83d8be75828a70467f1a87b753ca4ba20ba2e14f39030cfdce1d2a5cae",
+    "published_sha256": "26c37b4f9a3e9df1741e0cfb7814ba1dfbfcbfa8984c3e39fce6ee7110129709",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_fullyconv2_seed_42/sessions/20261115T054105_e010fa35c3/result.json": {
+    "original_sha256": "bed02ec1785525739ae85e1019658efb9d740741309089cfa8aa9aebcaf94f75",
+    "published_sha256": "8c0dd4eb291e47c43e56187aeba981da02f65ea34f4d15a8fbf942d0790c793a",
+    "change": "project-relative historical paths"
+  },
+  "main_training_extend_40m/campaigns/binary_40m_continuation/supervisors/20261114T145412_329c7b4cd2/campaign.jsonl": {
+    "original_sha256": "78c43ce4accf234c3d76524e0e9e15895246c56daaa7dcbdbd29afd2665eb1d6",
+    "published_sha256": "60e96207849c771cd836d2c1f4719cc89810140b55c8662a00ef76a43fe57dbe",
+    "change": "project-relative queue history"
+  },
+  "main_training_wide_cnn2/LAUNCH_VERIFIED.json": {
+    "original_sha256": "c20f0d655ab9c0569760ee9b32913d926ae625f53c877055da577fbd41e2d867",
+    "published_sha256": "26ff1c66c6bde4799c71b5152efda5cfea36e7d9ffc7930ae5a8b3e8a4ae8d60",
+    "change": "project-relative historical paths"
+  },
+  "main_training_wide_cnn2/READINESS.json": {
+    "original_sha256": "bbbc57897b426cfe86a5479b91b7e1e7cd816862c28fc330b2596fd01c9f884d",
+    "published_sha256": "d51590457eaf1eea364009fddff71e21e844d7580aa0cf498727b717c31c36b7",
+    "change": "project-relative historical paths"
+  },
+  "main_training_wide_cnn2/campaigns/wide_cnn2_20m/campaign.json": {
+    "original_sha256": "24ac9fa1a18c0583ade87c9a3ef2b52ba6c38a2e43623370cda3da3e85f65038",
+    "published_sha256": "5098f6142b0719bb09ffe4420280e9b1c2f5de3ed85645d133b9e2f42c1b0ed3",
+    "change": "project-relative historical paths"
+  },
+  "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042/run.json": {
+    "original_sha256": "093c715ed89b37f4845f2c6181f0378d7cd094da0f21168011cd7a2c170531ca",
+    "published_sha256": "113c11eb04c91845b07dbdb1bf5dba9986449a5b93b295ad239df1e13390f491",
+    "change": "project-relative historical paths"
+  },
+  "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042/sessions/20261113T172914_9a7ef6b898/result.json": {
+    "original_sha256": "cdb2731df30a44596f738aa95179184ff112b4fcc9ac2eea9ff96b6ce2b54779",
+    "published_sha256": "4fa3107b4d39a82e941c1d3e36812a943e677d035b38c7335b7a95d366a44a8b",
+    "change": "project-relative historical paths"
+  },
+  "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042/run.json": {
+    "original_sha256": "5bf69d329b866edcb5618e87403a4412358868ce36742b63c4134c3932d3ed61",
+    "published_sha256": "69224a5a4c182cffaa8ec608c41caa066fd62dfc20a375326806e8b93c252732",
+    "change": "project-relative historical paths"
+  },
+  "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042/sessions/20261114T054116_f364e0a985/result.json": {
+    "original_sha256": "0528f9557821c7f9295bab5fcfb03a1132ca152225c48082a66be3939dae5489",
+    "published_sha256": "5f70ded4b966d72cbe86c4c13b0196a7dc68eb1e5fe6f16538cb619ac3c33fc6",
+    "change": "project-relative historical paths"
+  },
+  "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/run.json": {
+    "original_sha256": "b49fb6879c71aceb1c3c282d74946c1a485fe860391cc0a1633f40235912881e",
+    "published_sha256": "ccf7b75f7172c85798716d2ebd6f94d3c2f63fb7e9fa88606db7de5f3a655292",
+    "change": "project-relative historical paths"
+  },
+  "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/sessions/20261113T123858_4d5827210b/result.json": {
+    "original_sha256": "79968af10cf95f63dfc6116a8bef4ea1f5325801c77ad184ae49aba027666f12",
+    "published_sha256": "eb208886ea4769ab2dc98377243198d7b5df51c86b98061ad80bba626e4a1a07",
+    "change": "project-relative historical paths"
+  },
+  "reproduction_binary/protocol_lock/evidence_classification.csv": {
+    "original_sha256": "6d73d07ff4cc68254ba0efdadfd659cac183fbd301b4aab9564308926d852305",
+    "published_sha256": "0bd50864a482fb59230603a1d903357e4343fdfa947c79bce2cc54be0b2d07d6",
+    "change": "portable historical citations"
+  }
+}

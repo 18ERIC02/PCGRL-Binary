@@ -1,0 +1,65 @@
+{
+  "state": "COMPLETE",
+  "reason": "complete",
+  "utc": "2026-11-13T21:12:26.704387+00:00",
+  "pid": 29156,
+  "timesteps": 20480000,
+  "rounds": 3200,
+  "checkpoint": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042/checkpoints/step_0020480000_20261113T211226_66bba546f6",
+  "init_seconds": 5.314447000000655,
+  "wall_seconds": 13377.885332600003,
+  "telemetry": {
+    "samples": 6382,
+    "latest": {
+      "utc": "2026-11-13T21:12:24.839223+00:00",
+      "pid": 29156,
+      "process_memory": {
+        "pid": 29156,
+        "rss": 478875648,
+        "private_commit": 2548228096,
+        "peak_rss": 1645400064,
+        "peak_private_commit": 2573484032,
+        "page_fault_count": 114785418
+      },
+      "system": {
+        "physical_total": 16558243840,
+        "physical_available": 6904799232,
+        "commit_total": 16867536896,
+        "commit_limit": 29980016640
+      },
+      "cpu_temperature": "unavailable: no installed hardware sensor API; GPU temperature queried separately",
+      "gpu_raw": "66, 1064, 2872, 6, 16.48",
+      "gpu": {
+        "temperature_c": 66.0,
+        "used_mib": 1064.0,
+        "free_mib": 2872.0,
+        "utilization_pct": 6.0,
+        "power_w": 16.48
+      }
+    },
+    "sampled_peak_rss": 1645379584,
+    "sampled_peak_private_commit": 2573369344,
+    "retained_history_rows": 0
+  },
+  "process_memory": {
+    "pid": 29156,
+    "rss": 478887936,
+    "private_commit": 2548228096,
+    "peak_rss": 1645400064,
+    "peak_private_commit": 2573484032,
+    "page_fault_count": 114791644
+  },
+  "cuda_peak_allocated": 232398336,
+  "cuda_peak_reserved": 371195904,
+  "signatures": {
+    "weights": "6bd393dc75383d37de699b4edef849fe83ad8e2699267768f2f48bf1352e0b3e",
+    "optimizer": "5d42149b1524bbd981873b1c2ec541117f24d02608f0d35b5f9a958c6e32ceb8",
+    "rng": "fafe8bea693e0fbb888425bcc00c5b084961161b6de2e92a8ba363e02f642432",
+    "environment": "d0cc7e8b1edb78e78b9aa692d333a3fa20e3aa8da472dd0ac9f31da74e85e671",
+    "model_runtime": "a4a2d58f6640de190384de26d8d3934bbc4fc6f1f4da22547f39981c5985966a",
+    "trainer": "66452f6e74c1e4a216a568ca2d6db5fc7c7f7ddd12353e1cd2d24e3003b17bb1",
+    "timesteps": 20480000,
+    "epochs": 12800,
+    "optimizer_steps": 51200
+  }
+}

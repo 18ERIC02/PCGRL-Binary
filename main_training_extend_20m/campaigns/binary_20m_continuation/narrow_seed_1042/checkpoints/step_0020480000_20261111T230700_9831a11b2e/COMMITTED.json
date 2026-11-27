@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-11T23:07:00.723302+00:00",
+  "reason": "complete",
+  "config_hash": "63a1a286554f8823b17af408decfe4544af82d5e01eeaf40ad5de266c532cca8",
+  "fingerprint": {
+    "files": {
+      "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+      "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+      "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+      "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+      "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+      "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+      "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+      "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+      "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+      "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+      "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+      "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+      "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+      "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+      "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+      "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+      "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+    },
+    "python": "3.11.3",
+    "versions": {
+      "torch": "2.13.0+cu126",
+      "numpy": "2.4.6",
+      "gymnasium": "1.4.0",
+      "stable-baselines3": "2.9.2"
+    }
+  },
+  "signatures": {
+    "weights": "8561e1f2a189f23914dbaa0d310f4ed0ff2f9a705c02c7e504fb8d708082dc83",
+    "optimizer": "45ad9378d07672cfc3370cd59659832c46fab96a2bbd57727cd8af9e71fa7fc8",
+    "rng": "3857c8117e6d3056d453e5cb7b294dba343c0375833fbd385f5f6bd47df01673",
+    "environment": "35e7d9e8b804c247248c1106fc186db7e16219ae04fa333016e7b98af7390ffe",
+    "model_runtime": "93cd2126e324a924ec81e29516d8fc32b4bb5596874ec75d72c26462306f17c3",
+    "trainer": "bcc4f5b0b29bca0b4bb1ec12c4464a28e89a9962b7a6992104cfd9e13e0f951a",
+    "timesteps": 20480000,
+    "epochs": 12800,
+    "optimizer_steps": 51200
+  },
+  "files": {
+    "model.zip": "d8a318ee284fa51ed0ff2971b71d18523e4c680445a0f41ee8a4332b2ab6b334",
+    "runtime.pkl": "12f12ec44c9daeb60723fec1ef8fe8bc855f542f68b6e9908a6f811c0c2c4614"
+  }
+}

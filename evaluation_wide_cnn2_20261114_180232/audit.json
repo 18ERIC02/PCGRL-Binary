@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "issues": [],
+  "checks": {
+    "completed_status": 1,
+    "manifest_binding": 3,
+    "smoke_count": 1,
+    "expected_episode_ids": 1,
+    "committed_keys": 1,
+    "uncommitted_staging": 1,
+    "commit_contents": 3960,
+    "trace_checksum": 3960,
+    "trace_schema": 3960,
+    "array_shape_dtype_range": 3960,
+    "paired_initial_map": 3960,
+    "wide_no_cursor": 3960,
+    "independent_vs_pinned_endpoint": 7920,
+    "replay_step_reward": 3960,
+    "replay_no_early_stop": 3960,
+    "replay_final_map": 3960,
+    "reward_telescoping": 3960,
+    "native_termination": 3960,
+    "wall_seconds_metadata": 3960,
+    "result_columns": 3960,
+    "result_value": 142560,
+    "manifest_episode_value": 31680,
+    "episode_csv_value_columns": 2640,
+    "episode_csv_value": 95040,
+    "random_action_rng": 1320,
+    "matched_episode_inputs": 14520,
+    "budget_prefix": 3600,
+    "episode_counts": 1,
+    "unique_paired_keys": 1
+  },
+  "episode_counts": {
+    "cnn2": 1320,
+    "fullyconv2": 1320,
+    "random": 1320
+  },
+  "distinct_endpoint_maps": 2709,
+  "actions_replayed": {
+    "cnn2": 1869523,
+    "fullyconv2": 37767,
+    "random": 258017
+  },
+  "edits_replayed": {
+    "cnn2": 98377,
+    "fullyconv2": 31775,
+    "random": 128099
+  },
+  "manifest_sha256": "813e6fd0af8e0b83d1358d3916ff7f6ecab9438829046a6c47c4fdbed16976d2",
+  "metrics_recomputed_from_trace": true,
+  "limitations": [
+    "CDF probabilities per action are not saved. Full trajectory replay verifies environment semantics, not a second inference for every PPO action.",
+    "runtime.pkl is verified by SHA-256 without deserialization. Wall times are metadata.",
+    "Exact BFS labels refer to ends of the upstream stopping process."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-11-13T12:36:32.414771+00:00",
+  "runs": [
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042"
+  ],
+  "total_budget": 61440000
+}

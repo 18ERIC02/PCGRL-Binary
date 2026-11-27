@@ -1,0 +1,10 @@
+representation,archive,sha256,total_parameters,active_parameters_excluding_q,unused_q,input_shape,input_channels,first_conv_shape,fc_shape,action_count,n_envs,n_steps,nminibatches,epochs,entropy,learning_rate_literals,clip_literals
+narrow,model_1.pkl,4d65f28f397b059b87cd60e189596e423e5117f69a87990bf7d65047b9655628,584135,582596,1539,"[28, 28, 1]",1,"[3, 3, 1, 32]","[1024, 512]",3,50,128,4,4,0.01,[0.00025],[0.2]
+narrow,model_2.pkl,21942f6da4d31becf11e07fd13a1e5f89cebf5d4c0f90bbed76bf6e56dd627fb,584135,582596,1539,"[28, 28, 1]",1,"[3, 3, 1, 32]","[1024, 512]",3,50,128,4,4,0.01,[0.00025],[0.2]
+narrow,model_3.pkl,600b4efa8d469bbedbd8ca88004c1950e34ed84fdb6bd4a5ed74f6077298e6af,584135,582596,1539,"[28, 28, 1]",1,"[3, 3, 1, 32]","[1024, 512]",3,50,128,4,4,0.01,[0.00025],[0.2]
+turtle,model_1.pkl,b8717a25d95f4dbe30d233d1502676ed4917afca9b3c1dab6d0d95444842d648,587213,584135,3078,"[28, 28, 1]",1,"[3, 3, 1, 32]","[1024, 512]",6,50,128,4,4,0.01,[0.00025],[0.2]
+turtle,model_2.pkl,a29ead464cb45dee05a88e81e76c218ad294e04a8e5cd4637768e8d8401d908b,587213,584135,3078,"[28, 28, 1]",1,"[3, 3, 1, 32]","[1024, 512]",6,50,128,4,4,0.01,[0.00025],[0.2]
+turtle,model_3.pkl,8ce6134191dcbd3290cfc43ed2581445aeb8e9ecf501a7e398d0ca4e9fdfa5e7,587213,584135,3078,"[28, 28, 1]",1,"[3, 3, 1, 32]","[1024, 512]",6,50,128,4,4,0.01,[0.00025],[0.2]
+wide,model_1.pkl,7fcb9747b38e8b4f1221e3af4fa055bcb035ce2ca5cc4f114a1c4da016e27696,247171,247171,0,"[14, 14, 1]",1,"[3, 3, 1, 32]",None,392,100,128,4,4,0.01,[0.00025],[0.2]
+wide,model_2.pkl,cf0c61f8e64e2cdafb59fa169d10104ff34c97df81a5229ca0326df91ca39d23,247171,247171,0,"[14, 14, 1]",1,"[3, 3, 1, 32]",None,392,100,128,4,4,0.01,[0.00025],[0.2]
+wide,model_3.pkl,76a8508652af3e6c60a69f05107f2e961fab94419e642a6e0cabe2e6fc9fd74d,247171,247171,0,"[14, 14, 1]",1,"[3, 3, 1, 32]",None,392,50,128,4,4,0.01,[0.00025],[0.2]

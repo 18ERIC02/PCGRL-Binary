@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "complete": true,
+  "completed": 1320,
+  "expected": 1320,
+  "weights_unchanged_all_seeds": true,
+  "manifest_sha256": "813e6fd0af8e0b83d1358d3916ff7f6ecab9438829046a6c47c4fdbed16976d2"
+}

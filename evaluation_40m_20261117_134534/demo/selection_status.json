@@ -1,0 +1,10 @@
+{
+  "selected": [
+    "mixed",
+    "all_success",
+    "all_failure"
+  ],
+  "unavailable": [],
+  "rule_sha256": "93636eb140976d3e09a5a0dbb3f1e62198b166ce76bb4c188453290f6772db85",
+  "replay_files": 12
+}

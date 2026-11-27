@@ -1,0 +1,18 @@
+{
+  "upstream_commit": "0385b2e7c20ad6726f9855eb83d033f08c6bac02",
+  "primary_profile": "snapshot",
+  "profiles": {
+    "snapshot": "Narrow/Turtle Cnn2 (source-confirmed strides 2,2,1); Wide FullyConv2",
+    "paper_candidate": "Narrow/Turtle Cnn1 (strides 1,1,1; inferred from paper Table 1, NOT uniquely confirmed); Wide same FullyConv2"
+  },
+  "smoke_timesteps_per_representation": 2048,
+  "benchmark_timesteps_per_configuration_device": 2048,
+  "benchmark_configs": [["narrow", "snapshot"], ["turtle", "snapshot"], ["wide", "snapshot"], ["narrow", "paper_candidate"], ["turtle", "paper_candidate"]],
+  "devices": ["cpu", "cuda"],
+  "torch_threads": 2,
+  "n_envs": 1,
+  "ppo": {"n_steps": 128, "batch_size": 32, "n_epochs": 4, "learning_rate": 0.00025,
+    "gamma": 0.99, "gae_lambda": 0.95, "ent_coef": 0.01, "vf_coef": 0.5, "max_grad_norm": 0.5,
+    "clip_range": 0.2, "clip_range_vf": 0.2, "normalize_advantage": true},
+  "notes": "Short engineering runs. PPO2 optimizer/loss not bitwise reproduced. One env, not snapshot's 50. No main experiment. Explicit common maps used for comparison tests/random episodes."
+}

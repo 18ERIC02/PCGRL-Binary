@@ -1,0 +1,165 @@
+{
+  "protocol_id": "binary-pinned-snapshot-sb3-v1",
+  "date": "2026-11-09",
+  "claim": "Controlled SB3 approximation of pinned author snapshot; not exact 2020 paper reproduction",
+  "upstream_commit": "0385b2e7c20ad6726f9855eb83d033f08c6bac02",
+  "run_authorized_now": false,
+  "training_timesteps_executed_this_task": 0,
+  "optimizer_steps_this_task": 0,
+  "policy": {
+    "class": "policies.PCGRLCNNPolicy",
+    "cnn_variant": "snapshot",
+    "narrow": "Cnn2",
+    "turtle": "Cnn2",
+    "wide": "FullyConv2",
+    "initialization": "fresh PyTorch orthogonal; no resume from pilot/smoke/author checkpoints",
+    "channels": 1,
+    "transport": "CHW float32 0..1",
+    "normalize_images": false,
+    "flatten": "NHWC y,x,channel",
+    "position": "translated solid-padded crop; no extra channels",
+    "optimizer_class": "torch.optim.Adam",
+    "optimizer_kwargs": {
+      "eps": 1e-05,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "weight_decay": 0
+    }
+  },
+  "environment": {
+    "factory": "environment.make_env",
+    "width": 14,
+    "height": 14,
+    "change_percentage": 0.2,
+    "max_changes": 39,
+    "max_iterations": 7644,
+    "target_path_increase": 20,
+    "random_tile": true,
+    "warp": false,
+    "random_start": true,
+    "random_probs": true,
+    "reward_weights": {
+      "regions": 5,
+      "path-length": 1
+    },
+    "metric": "unchanged upstream calc_longest_path",
+    "termination": "native goal OR edit cap OR iteration cap; terminated=True; truncated=False",
+    "map_pool_for_training": null,
+    "vec_normalize": false,
+    "reward_normalization": false
+  },
+  "ppo": {
+    "implementation": "stable_baselines3.PPO",
+    "version": "2.9.2",
+    "n_envs": 50,
+    "n_steps": 128,
+    "rollout_size": 6400,
+    "batch_size": 1600,
+    "n_epochs": 4,
+    "learning_rate": 0.00025,
+    "learning_rate_schedule": "constant",
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "clip_range": 0.2,
+    "clip_range_vf": 0.2,
+    "normalize_advantage": true,
+    "target_kl": null,
+    "use_sde": false,
+    "loss_status": "APPROXIMATION; standard SB3, not ported PPO2 objective"
+  },
+  "future_training_design": {
+    "seeds": [
+      42,
+      1042,
+      2042
+    ],
+    "environment_seed": "run_seed + worker_rank (0..49)",
+    "runs_per_representation": 3,
+    "planned_timesteps_per_run": 100000000,
+    "rollouts_per_run": 15625,
+    "epochs_counter_per_run": 62500,
+    "optimizer_steps_per_run": 250000,
+    "not_executed": true,
+    "checkpoint_selection": "terminal checkpoint for primary evaluation; no test-based best model"
+  },
+  "historical_author_parallelism": {
+    "narrow": [
+      50,
+      50,
+      50
+    ],
+    "turtle": [
+      50,
+      50,
+      50
+    ],
+    "wide": [
+      100,
+      100,
+      50
+    ]
+  },
+  "runtime": {
+    "vector_backend": "SubprocVecEnv, Windows spawn, 50 logical workers",
+    "learner_torch_threads": 2,
+    "worker_numeric_threads": 1,
+    "device": "UNRESOLVED: benchmark target 50-env/batch1600 workload before main training",
+    "target_workload_memory_and_throughput_validated": false,
+    "source_50_worker_feasibility_on_16GB_machine": "UNRESOLVED; do not silently reduce n_envs/batch"
+  },
+  "evaluation": {
+    "pool": "protocol_lock/final_evaluation_inputs.npz",
+    "maps_per_model": 40,
+    "pool_runs": 3,
+    "map_pool_sha256": "2f1c3364335f470e2709586199ec5598473eb276244c788c4b01bab2697f34b2",
+    "budgets": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "edit_limit": "max(int(p*196),1)",
+    "iteration_limit": "edit_limit*196",
+    "policy_sampling": "stochastic categorical, local seeded Generator inverse CDF; deterministic=False",
+    "one_episode_per_model_map_budget": true,
+    "narrow_random_tile": true,
+    "turtle_warp": false,
+    "paired": "same explicit maps/cursors/action seeds/trajectory seeds across reps and budgets within each run",
+    "action_uniforms": "pre-generate max_iterations_at_100pct uniforms per map and reuse prefix across budgets",
+    "trajectory_seeds": "4040000 + 1000*run_index + map_id",
+    "action_seeds": "3030000 + 1000*run_index + map_id",
+    "primary_success": "upstream regions==1 AND final_upstream_path-initial_upstream_path>=20",
+    "bfs_success": "regions==1 AND final_exact_diameter-initial_exact_diameter>=20; supplement only",
+    "aggregation": "mean and population std (ddof=0) of three per-run rates, not pooled binomial interval",
+    "random_agent": "uniform over 3/6/392 native wrapped actions; retain each rep, mean of three reps for paper-style line",
+    "zero_percent": "native min-one-edit semantics retained; exact paper zero endpoint unresolved",
+    "secondary_metrics": [
+      "reward_sum",
+      "regions",
+      "connected",
+      "upstream_path_initial_final_delta",
+      "exact_diameter_initial_final_delta",
+      "successful_edit_events",
+      "episode_steps",
+      "Hamming_final_initial/196",
+      "unique_edited_coordinates/196",
+      "termination_flags",
+      "map_and_checkpoint_hashes",
+      "wall_seconds"
+    ],
+    "outputs": "episode CSV; initial/final map arrays and PNG; action trace; per-run aggregate CSV; mean±SD Figure4a-style chart",
+    "statistical_status": "APPROXIMATION for new seed/coupling/sampling details; paper confirms high-level design only"
+  }
+}

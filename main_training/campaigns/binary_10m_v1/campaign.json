@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-11-09T19:47:26.855987+00:00",
+  "runs": [
+    "main_training/campaigns/binary_10m_v1/narrow_seed_42",
+    "main_training/campaigns/binary_10m_v1/narrow_seed_1042",
+    "main_training/campaigns/binary_10m_v1/narrow_seed_2042",
+    "main_training/campaigns/binary_10m_v1/turtle_seed_42",
+    "main_training/campaigns/binary_10m_v1/turtle_seed_1042",
+    "main_training/campaigns/binary_10m_v1/turtle_seed_2042",
+    "main_training/campaigns/binary_10m_v1/wide_seed_42",
+    "main_training/campaigns/binary_10m_v1/wide_seed_1042",
+    "main_training/campaigns/binary_10m_v1/wide_seed_2042"
+  ],
+  "total_budget": 92160000,
+  "authorized_action": "Prepared only; start is explicit"
+}

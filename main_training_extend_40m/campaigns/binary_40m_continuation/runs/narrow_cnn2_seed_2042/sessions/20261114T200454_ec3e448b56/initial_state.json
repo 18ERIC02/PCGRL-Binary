@@ -1,0 +1,69 @@
+{
+  "pid": 16736,
+  "utc": "2026-11-14T20:05:06.210109+00:00",
+  "source_checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/checkpoints/step_0020480000_20261112T004433_91a4c2ceee",
+  "from_20m_source": true,
+  "source_marker_sha256": "49e0301151101e7d561b9c0e6a75f05c53efc102301bae6c4bf7ad1c07932eba",
+  "signatures": {
+    "weights": "ea29a9993b7d2801e4a50a9f63582bce8016258394b23198ae304832b272239b",
+    "optimizer": "22197b59eb894207459f9cb0fa58fa8773bab31c17452cbef39bdd4bf7e60caf",
+    "rng": "3417a070f75efa2e27c6da685784348a78d3f6731e21e1d4cf51710dd19c87ed",
+    "environment": "dd6ba5e2699dc6816d8944b1d16af220aeb0118ec88eb1cd4efd4bc1486f38bb",
+    "model_runtime": "343f917e444e55915d3cc99f40539b1a28a43917fbe65ab910576985641b826c",
+    "trainer": "216641230088800023105fe81349e24c92772c08b4a70ebb4bd9749147a4d102",
+    "timesteps": 20480000,
+    "epochs": 12800,
+    "optimizer_steps": 51200
+  },
+  "policy": {
+    "representation": "narrow",
+    "cnn_variant": "snapshot",
+    "parameters_total": 584135,
+    "parameters_used_by_ppo": 582596,
+    "unused_aux_q_parameters": 1539,
+    "observation_shape": [
+      1,
+      28,
+      28
+    ],
+    "action_count": 3
+  },
+  "schedules": {
+    "progress_evaluated": [
+      0,
+      0.49984375,
+      0.5,
+      1
+    ],
+    "learning_rate": {
+      "class": "ConstantSchedule",
+      "values": [
+        0.00025,
+        0.00025,
+        0.00025,
+        0.00025
+      ]
+    },
+    "clip_range": {
+      "class": "ConstantSchedule",
+      "values": [
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    "clip_range_vf": {
+      "class": "ConstantSchedule",
+      "values": [
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ]
+    }
+  },
+  "old_total_timesteps": 20480000,
+  "new_total_timesteps": 40960000,
+  "progress_preserved_at_restore": 0.0
+}

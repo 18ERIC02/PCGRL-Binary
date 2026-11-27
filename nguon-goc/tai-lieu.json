@@ -1,0 +1,29 @@
+{
+  "Bao-cao-PCGRL.pdf": {
+    "source_filename": "BAO_CAO_CUOI_KY_PCGRL.pdf",
+    "verified_source_sha256": "fa7c10bf3ae29892c7fcb42f70ef0f913be9e00106f7d756b9ce521278357c00",
+    "submission_sha256": "fa7c10bf3ae29892c7fcb42f70ef0f913be9e00106f7d756b9ce521278357c00",
+    "git_sha256": "74c6f55ea8339ec12b30174cc89f5f702bc9641c675181a0573fa2a71701e5ba",
+    "git_change": "Đã bỏ tên tác giả trong metadata PDF công khai. Nội dung trang, hiển thị và liên kết trùng bản nộp."
+  },
+  "Slide-bao-ve-PCGRL.pptx": {
+    "source_filename": "BAO_CAO_CUOI_KY_PCGRL_BAO_VE.pptx",
+    "verified_source_sha256": "21e848bb816f1b1184d76002caeb83fac9343adc7f4e96ba1211cdfec6e873c8",
+    "submission_sha256": "21e848bb816f1b1184d76002caeb83fac9343adc7f4e96ba1211cdfec6e873c8"
+  },
+  "bao-cao/Bao-cao-PCGRL.doc": {
+    "source_filename": "BAO_CAO_CUOI_KY_PCGRL.doc",
+    "verified_source_sha256": "62116a73af43135fc2ba04c78748f4e64c80d1293661c627cc9e054bc9cfc220",
+    "submission_sha256": "62116a73af43135fc2ba04c78748f4e64c80d1293661c627cc9e054bc9cfc220"
+  },
+  "bao-cao/Bao-cao-PCGRL.docx": {
+    "source_filename": "BAO_CAO_CUOI_KY_PCGRL.docx",
+    "verified_source_sha256": "fb224695739212eef39fa5263002b9e4a8589cfb3f20eb44a10d2e0dc9c6082a",
+    "submission_sha256": "fb224695739212eef39fa5263002b9e4a8589cfb3f20eb44a10d2e0dc9c6082a"
+  },
+  "Binary-PCGRL.ipynb": {
+    "source_filename": "PCGRL_Binary_Bao_Ve.ipynb",
+    "verified_source_sha256": "b54fecc8c90c111e0d0447d036c182b170167b8c7cc8853c856ced4fe0199d89",
+    "distribution_sha256": "efd2e97c05f52e12c251003d134dfd325272c695c2271ca1aeed380911fdf512"
+  }
+}

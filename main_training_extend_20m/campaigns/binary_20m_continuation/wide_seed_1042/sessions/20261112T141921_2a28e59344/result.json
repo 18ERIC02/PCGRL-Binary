@@ -1,0 +1,57 @@
+{
+  "state": "COMPLETE",
+  "reason": "complete",
+  "utc": "2026-11-12T19:17:47.468335+00:00",
+  "timesteps": 20480000,
+  "rounds": 3200,
+  "optimizer_steps": 51200,
+  "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/checkpoints/step_0020480000_20261112T191747_982e6e5e00",
+  "init_seconds": 2.541255700001784,
+  "wall_seconds": 17892.6609876,
+  "signatures": {
+    "weights": "d3d5d756c3cde7dffe9bcc38f6139d6f56c071f564162b2e6c0c2de399eb4a19",
+    "optimizer": "0eecde8589d433c6e130b62f027f156e0e1012356ae58978b3227bac472edc1e",
+    "rng": "7de94d3979085fcaf025450142d8a41db388dd564da4c788d443107c4a3ff782",
+    "environment": "8f9066338b30dbccd66b5b7b351758919a3025ad33809fad7f9a6bc87b6c70f8",
+    "model_runtime": "db0fef2438b347515755658dcc4628001401f4c6102d27534509bba34ebd25be",
+    "trainer": "e3c2a957f2bfeacaca8c788e2e27c45ffca539c24f640be8c03563a2147f98aa",
+    "timesteps": 20480000,
+    "epochs": 12800,
+    "optimizer_steps": 51200
+  },
+  "telemetry": {
+    "samples": 8556,
+    "latest": {
+      "utc": "2026-11-12T19:17:47.075854+00:00",
+      "pid": 14184,
+      "process_memory": {
+        "pid": 14184,
+        "rss": 462196736,
+        "private_commit": 4383019008,
+        "peak_rss": 1619333120,
+        "peak_private_commit": 4383019008,
+        "page_fault_count": 14779339
+      },
+      "system": {
+        "physical_total": 16558243840,
+        "physical_available": 7993741312,
+        "commit_total": 16652263424,
+        "commit_limit": 31053758464
+      },
+      "cpu_temperature": "unavailable: no installed hardware sensor API; GPU temperature queried separately",
+      "gpu_raw": "66, 2455, 1481, 4, 16.87",
+      "gpu": {
+        "temperature_c": 66.0,
+        "used_mib": 2455.0,
+        "free_mib": 1481.0,
+        "utilization_pct": 4.0,
+        "power_w": 16.87
+      }
+    },
+    "sampled_peak_rss": 1615446016,
+    "sampled_peak_private_commit": 4383019008,
+    "retained_history_rows": 0
+  },
+  "cuda_peak_allocated": 1102204416,
+  "cuda_peak_reserved": 2193620992
+}

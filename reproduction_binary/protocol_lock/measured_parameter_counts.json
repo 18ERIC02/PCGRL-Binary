@@ -1,0 +1,82 @@
+[
+  {
+    "representation": "narrow",
+    "cnn_variant": "snapshot",
+    "parameters_total": 584135,
+    "parameters_used_by_ppo": 582596,
+    "unused_aux_q_parameters": 1539,
+    "observation_shape": [
+      1,
+      28,
+      28
+    ],
+    "action_count": 3,
+    "paper_nominal_parameters": 15918000,
+    "active_minus_paper": -15335404,
+    "total_minus_paper": -15333865
+  },
+  {
+    "representation": "narrow",
+    "cnn_variant": "paper_candidate",
+    "parameters_total": 15919559,
+    "parameters_used_by_ppo": 15918020,
+    "unused_aux_q_parameters": 1539,
+    "observation_shape": [
+      1,
+      28,
+      28
+    ],
+    "action_count": 3,
+    "paper_nominal_parameters": 15918000,
+    "active_minus_paper": 20,
+    "total_minus_paper": 1559
+  },
+  {
+    "representation": "turtle",
+    "cnn_variant": "snapshot",
+    "parameters_total": 587213,
+    "parameters_used_by_ppo": 584135,
+    "unused_aux_q_parameters": 3078,
+    "observation_shape": [
+      1,
+      28,
+      28
+    ],
+    "action_count": 6,
+    "paper_nominal_parameters": 15918000,
+    "active_minus_paper": -15333865,
+    "total_minus_paper": -15330787
+  },
+  {
+    "representation": "turtle",
+    "cnn_variant": "paper_candidate",
+    "parameters_total": 15922637,
+    "parameters_used_by_ppo": 15919559,
+    "unused_aux_q_parameters": 3078,
+    "observation_shape": [
+      1,
+      28,
+      28
+    ],
+    "action_count": 6,
+    "paper_nominal_parameters": 15918000,
+    "active_minus_paper": 1559,
+    "total_minus_paper": 4637
+  },
+  {
+    "representation": "wide",
+    "cnn_variant": "snapshot",
+    "parameters_total": 247171,
+    "parameters_used_by_ppo": 247171,
+    "unused_aux_q_parameters": 0,
+    "observation_shape": [
+      1,
+      14,
+      14
+    ],
+    "action_count": 392,
+    "paper_nominal_parameters": 246000,
+    "active_minus_paper": 1171,
+    "total_minus_paper": 1171
+  }
+]

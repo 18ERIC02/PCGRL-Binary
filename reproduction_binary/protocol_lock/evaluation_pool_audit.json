@@ -1,0 +1,36 @@
+{
+  "maps_shape": [
+    3,
+    40,
+    14,
+    14
+  ],
+  "cursors_shape": [
+    3,
+    40,
+    2
+  ],
+  "distinct_map_hashes": 120,
+  "overlap_with_reproduction_development_40": 0,
+  "duplicate_handling": [
+    {
+      "run": 1,
+      "attempts": 40,
+      "duplicate_rejections": 0
+    },
+    {
+      "run": 2,
+      "attempts": 40,
+      "duplicate_rejections": 0
+    },
+    {
+      "run": 3,
+      "attempts": 40,
+      "duplicate_rejections": 0
+    }
+  ],
+  "npz_sha256": "2f1c3364335f470e2709586199ec5598473eb276244c788c4b01bab2697f34b2",
+  "purpose": "frozen future evaluation inputs only; no policy evaluated",
+  "sampling_status": "APPROXIMATION: new seeds, Wide generator stream and explicit deduplication",
+  "generator_seeded_once_per_run": true
+}

@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-11-13T12:36:32.377419+00:00",
+  "campaign": "main_training_wide_cnn2/campaigns/wide_cnn2_20m",
+  "validation": false,
+  "config": {
+    "schema": 1,
+    "representation": "wide",
+    "seed": 2042,
+    "policy": "wide_cnn2.WideCnn2Policy",
+    "variant": "wide_cnn2_fixed_padding",
+    "observation_shape": [
+      1,
+      28,
+      28
+    ],
+    "wall_padding": 7,
+    "n_actions": 392,
+    "active_parameters": 782153,
+    "budget": 20480000,
+    "checkpoint_interval": 256000,
+    "review_steps": [
+      1024000,
+      10240000,
+      20480000
+    ],
+    "learner_torch_threads": 2,
+    "runtime": "DummyVecEnv",
+    "device": "cuda",
+    "n_envs": 50,
+    "ppo": {
+      "n_steps": 128,
+      "batch_size": 1600,
+      "n_epochs": 4,
+      "learning_rate": 0.00025,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "ent_coef": 0.01,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5,
+      "clip_range": 0.2,
+      "clip_range_vf": 0.2,
+      "normalize_advantage": true,
+      "target_kl": null,
+      "use_sde": false
+    },
+    "adam": {
+      "eps": 1e-05,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "weight_decay": 0
+    },
+    "fresh_initialization": true,
+    "baseline_manifest_sha256": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383"
+  }
+}

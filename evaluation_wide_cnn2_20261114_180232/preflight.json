@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "expected_new_episodes": 1320,
+  "paired_legacy_episodes": 2640,
+  "manifest_sha256": "813e6fd0af8e0b83d1358d3916ff7f6ecab9438829046a6c47c4fdbed16976d2"
+}

@@ -1,0 +1,18 @@
+commit 6c2584d61f7f73e9af7f7cd789432912284c11b1
+Author:     Ahmed Abdel Samea Khalifa <amidos2002@hotmail.com>
+AuthorDate: Wed Jan 22 15:52:57 2020 -0500
+Commit:     Ahmed Abdel Samea Khalifa <amidos2002@hotmail.com>
+CommitDate: Wed Jan 22 15:52:57 2020 -0500
+
+    summer cleaning + adding models
+
+ models/binary/narrow/model_1.pkl | Bin 0 -> 2394202 bytes
+ models/binary/narrow/model_2.pkl | Bin 0 -> 2394202 bytes
+ models/binary/narrow/model_3.pkl | Bin 0 -> 2394202 bytes
+ models/binary/turtle/model_1.pkl | Bin 0 -> 2406681 bytes
+ models/binary/turtle/model_2.pkl | Bin 0 -> 2406681 bytes
+ models/binary/turtle/model_3.pkl | Bin 0 -> 2406681 bytes
+ models/binary/wide/model_1.pkl   | Bin 0 -> 1017317 bytes
+ models/binary/wide/model_2.pkl   | Bin 0 -> 1017317 bytes
+ models/binary/wide/model_3.pkl   | Bin 0 -> 1017184 bytes
+ 9 files changed, 0 insertions(+), 0 deletions(-)

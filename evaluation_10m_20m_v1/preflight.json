@@ -1,0 +1,273 @@
+{
+  "status": "PASS",
+  "checkpoints": [
+    {
+      "rep": "narrow",
+      "seed": 42,
+      "step": 10240000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/checkpoints/step_0010240000_20261109T213543_4868bffdc6",
+      "model_sha": "db6867eee4dc6444ed70eae10d6629331c231f95a7a28f719295b783d509dc50",
+      "marker_sha": "b3151347bdda4db01fa878bce5c10346e467025714445419d9da8ee573b253dd",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "narrow",
+      "seed": 42,
+      "step": 20480000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/checkpoints/step_0020480000_20261111T201505_1bb85f9549",
+      "model_sha": "ccd8cf4488975b922efa218df5d3c1cbe1739594cf58f757327804d342d2ded4",
+      "marker_sha": "da9eb251964b114fca93c75bef1fe236caff10f94e90fcfcd263203616cc3fba",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "narrow",
+      "seed": 1042,
+      "step": 10240000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/checkpoints/step_0010240000_20261110T011014_e7ba703ddf",
+      "model_sha": "5c3413f9d29b8a3850544365aef34e55cfa51bf3d7e12cc95dc713205b2e0eb2",
+      "marker_sha": "daa7781402943eb60ad382b7aef8a442145f39c0dbc7f6a713a571e52725a38f",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "narrow",
+      "seed": 1042,
+      "step": 20480000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/checkpoints/step_0020480000_20261111T230700_9831a11b2e",
+      "model_sha": "d8a318ee284fa51ed0ff2971b71d18523e4c680445a0f41ee8a4332b2ab6b334",
+      "marker_sha": "dec74058e647bd642f7b2b0224fe35db3e71a51d90473072b23c6318671740f9",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "narrow",
+      "seed": 2042,
+      "step": 10240000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/checkpoints/step_0010240000_20261110T060002_0c197ed52c",
+      "model_sha": "933e2a8dfef32fdaf55572f74b91540bc9de81ba752a645f7d1a6198d8ed8da3",
+      "marker_sha": "2767b16fce8b3800aaf261f454b094975ef6b6f42f7991cfffb81e0d01d53919",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "narrow",
+      "seed": 2042,
+      "step": 20480000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/checkpoints/step_0020480000_20261112T004433_91a4c2ceee",
+      "model_sha": "a0cdf97abf073d64f2f15de3970ecdc9368c5e20fd7304274904a6b6ebd0a485",
+      "marker_sha": "49e0301151101e7d561b9c0e6a75f05c53efc102301bae6c4bf7ad1c07932eba",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "turtle",
+      "seed": 42,
+      "step": 10240000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/checkpoints/step_0010240000_20261110T150206_2fa297f2aa",
+      "model_sha": "d6e3e9112aac739d080460d9d9490962fb1e9356662d8693d9373054604d99ce",
+      "marker_sha": "a76f2b0c384f3dc8deaa2a99670cc13c3e2f9af3f670a337016ea8ab6cd3e84c",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "turtle",
+      "seed": 42,
+      "step": 20480000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/checkpoints/step_0020480000_20261112T070744_b5c133fc28",
+      "model_sha": "74347e9b7414d067649b0c720b8b9533ca97fe8bf7c7218a56fa7845d30bbb5c",
+      "marker_sha": "dfba75eef30a2e4c42c41fa50099dd0eec9d3b58a468a477dc5dc394702498f3",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "turtle",
+      "seed": 1042,
+      "step": 10240000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/checkpoints/step_0010240000_20261110T161236_dfe5e8922d",
+      "model_sha": "b9ccb63feaa69ca0cdd544cb01164a52874bb919a09213bdb99e5222f2fa1eaf",
+      "marker_sha": "48b4590cc5fb3894c26fd6f36799d2d7dcf7a6ec14cf6e00b5a4365e406f2b67",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "turtle",
+      "seed": 1042,
+      "step": 20480000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/checkpoints/step_0020480000_20261112T081344_cd76c1a0c4",
+      "model_sha": "812a14cca8b4ffd1b677616f0449279e4623bd5faa77992c843233aa8bfa0549",
+      "marker_sha": "42edc4eba247e7079117b793ab8d795095682c7c8ecc992ac69354a2bdff166c",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "turtle",
+      "seed": 2042,
+      "step": 10240000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/checkpoints/step_0010240000_20261110T172712_35272dfb65",
+      "model_sha": "e27912e74c5d9150d1377bc3a052a857d76de9858768e683b6aaf21e77fba12a",
+      "marker_sha": "3efa66a26ab3aeee164604d613f89daa302e1c0396708c51895b0aa978eff971",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "turtle",
+      "seed": 2042,
+      "step": 20480000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/checkpoints/step_0020480000_20261112T092453_a55ee64d1d",
+      "model_sha": "b212d64cfefb10735b0d2ab736673f874ad1bec781646ec0a93e76d5ca5d3d17",
+      "marker_sha": "228bc3a31607df73c3f829a60ee5383794a736746cc00da5d480824dc864094e",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "wide",
+      "seed": 42,
+      "step": 10240000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/checkpoints/step_0010240000_20261110T214740_fc23c5a226",
+      "model_sha": "a274d21cb8d5eca206ce6fb34e35007c9381ac945ed10ce4b3cfa815c69e1bb6",
+      "marker_sha": "843060493e5d3e65b20809421c765d651d27b0b6135da9ee44fe8f7f46db150f",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "wide",
+      "seed": 42,
+      "step": 20480000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/checkpoints/step_0020480000_20261112T141917_bc627f3e29",
+      "model_sha": "b49b178f733c3f347a0bc37f803e261b82db99f19629744a2cf1a8023ffb973a",
+      "marker_sha": "5aec43c60c730024c3d7b642851139597498ebac4add984820a2cfe21692051b",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "wide",
+      "seed": 1042,
+      "step": 10240000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/checkpoints/step_0010240000_20261111T021303_ac0b2db8e4",
+      "model_sha": "f63d57a0aef3ea3f254a66654551837b6f6b85c6d05e742684631b89fd8d55ad",
+      "marker_sha": "d0f708c1c0ec221ad3750b6204ff618eeb012ae2d9ce188e734a61923682a256",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "wide",
+      "seed": 1042,
+      "step": 20480000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/checkpoints/step_0020480000_20261112T191747_982e6e5e00",
+      "model_sha": "609878727309930040d3f7354f0d050df39f2fe5672b6dae08cf2b776c7d957a",
+      "marker_sha": "799c8ac891dea3b53dee1455f8e13e8022f622434b0ea944c97688a83d325ee1",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "wide",
+      "seed": 2042,
+      "step": 10240000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/checkpoints/step_0010240000_20261111T064305_1d59f4fb4b",
+      "model_sha": "c04ec78609695d65e00f16a0c110d2a20081467dfd2bffd5eace9c9e929a68c0",
+      "marker_sha": "c45b9f49d8ef3a0d40961ba2603f506078846b90de38860bc8c0879f3b411722",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    {
+      "rep": "wide",
+      "seed": 2042,
+      "step": 20480000,
+      "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/checkpoints/step_0020480000_20261113T000600_5826f48557",
+      "model_sha": "356c262fb52fa0cfb428fda9f13f2d1f7fa7e4fdcb8d0cc21a540b5df23307a1",
+      "marker_sha": "a5deafb503171dfab8ddc85b80e63e32d03720087513a750426312524b1061cd",
+      "training_versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    }
+  ],
+  "source_hashes": {
+    "environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+    "policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+    "protocol_lock/locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+    "protocol_lock/final_evaluation_inputs.npz": "2f1c3364335f470e2709586199ec5598473eb276244c788c4b01bab2697f34b2",
+    "ported/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ported/binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+    "ported/helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+    "ported/narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+    "ported/pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+    "ported/problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+    "ported/representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+    "ported/turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+    "ported/wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a"
+  },
+  "note": "Byte verification only; no model loaded"
+}

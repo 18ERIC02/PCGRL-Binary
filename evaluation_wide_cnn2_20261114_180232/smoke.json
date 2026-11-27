@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "813e6fd0af8e0b83d1358d3916ff7f6ecab9438829046a6c47c4fdbed16976d2",
+  "results": [
+    {
+      "seed": 42,
+      "status": "PASS",
+      "cnn2_parameters": 782153,
+      "fullyconv2_parameters": 247171,
+      "legacy_probe": "ppo_20480000_wide_42_b020_m00",
+      "legacy_trace_exact": true,
+      "cnn2_repeatable": true,
+      "cnn2_smoke_steps": 161,
+      "weight_sha": "c751d3c3f45779e5e83ce96ad8853359e6812daa25d73856cc50a97210605c0f"
+    },
+    {
+      "seed": 1042,
+      "status": "PASS",
+      "cnn2_parameters": 782153,
+      "fullyconv2_parameters": 247171,
+      "legacy_probe": "ppo_20480000_wide_1042_b020_m00",
+      "legacy_trace_exact": true,
+      "cnn2_repeatable": true,
+      "cnn2_smoke_steps": 126,
+      "weight_sha": "a7a321cf190539f6f751b57480232092b431aa4a14834a501b1410dc2687a489"
+    },
+    {
+      "seed": 2042,
+      "status": "PASS",
+      "cnn2_parameters": 782153,
+      "fullyconv2_parameters": 247171,
+      "legacy_probe": "ppo_20480000_wide_2042_b020_m00",
+      "legacy_trace_exact": true,
+      "cnn2_repeatable": true,
+      "cnn2_smoke_steps": 83,
+      "weight_sha": "73cf2e9104ea6b28f70e70e78d2dcc738c72320f0157b2f2bba40c422d64ae63"
+    }
+  ]
+}

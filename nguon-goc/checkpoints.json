@@ -1,0 +1,299 @@
+[
+  {
+    "profile": "narrow_cnn2",
+    "seed": 42,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_42/checkpoints/step_0040960000_20261114T173013_4083e3ebc0",
+    "model_sha": "20d3d7d3d62af057d3e11714a9cbad515c7b3f32313d457b9d03920360f6e582",
+    "runtime_sha": "179390b93939cdf4f59f1e8ed150aa0ea5d8f80386f646632dc7bc3303789e89",
+    "marker_sha": "5906d4559e569468d2ffc1d19bbaa06506dadcc489a62f06f77d337fc60f6c90"
+  },
+  {
+    "profile": "narrow_cnn2",
+    "seed": 1042,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_1042/checkpoints/step_0040960000_20261114T200450_d4b383885e",
+    "model_sha": "fdeddf0047f1151762b234ee4ae1b30f2ee3c796bd48b58344321a8e7a507fee",
+    "runtime_sha": "3df92c1511f6ec8c1d25cb1e03a7fc441470c404a5576972cf1707284058417a",
+    "marker_sha": "8239d0216cd42ccb7ebd4b42b4924a2d7da9cc0a445797effc7d21b3af2c1208"
+  },
+  {
+    "profile": "narrow_cnn2",
+    "seed": 2042,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_2042/checkpoints/step_0040960000_20261114T223356_1afddbf19c",
+    "model_sha": "0991210f41e475b505050ba7764de691220f178578306c201f84a56b05d87658",
+    "runtime_sha": "e0253cdd9a7a7b2d503c2e67a6a73ce7fb46e2084ab30b5ed4ff6e9da6210e05",
+    "marker_sha": "9c3922fc5f804b41d0632438a963e540c34c6d7f85cdcf2d6f6953d2c45fc695"
+  },
+  {
+    "profile": "turtle_cnn2",
+    "seed": 42,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/turtle_cnn2_seed_42/checkpoints/step_0040960000_20261115T010221_f674f08635",
+    "model_sha": "8a41b2fa19f033776de7dad9734098889b68faf59993b963455ed361439bc341",
+    "runtime_sha": "567cd5876fb319d46c649f83a74f3bca12cf2fe92a4b667faba69012f892d44e",
+    "marker_sha": "a267903026abf2e9e67bd200bd9a0714905eba61acad9660c127b0b69f1ae7ec"
+  },
+  {
+    "profile": "turtle_cnn2",
+    "seed": 1042,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/turtle_cnn2_seed_1042/checkpoints/step_0040960000_20261115T032342_295c6cffc7",
+    "model_sha": "b7530e1e1cb05ea890ff9ee2de48985577c32550dd9144af22cb0017c8f2c4e1",
+    "runtime_sha": "00bfd8ae5cb5232fc84507d426042c35dada9da1d5a977ab9ac5da979d3ff950",
+    "marker_sha": "d5e8675d84ae38ddbad52d587b3150c1d3872b8130d3d8a1cb80aef3a82567ae"
+  },
+  {
+    "profile": "turtle_cnn2",
+    "seed": 2042,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/turtle_cnn2_seed_2042/checkpoints/step_0040960000_20261115T054104_41648ee0f1",
+    "model_sha": "8cca6dde81636eacca4214e430f742b8443a1c342bdb2584ea5e02bacbd2a4ff",
+    "runtime_sha": "039e7f43d6703d83c9a55e7c2248f8213211f1bbd3e282fcf324398248a434e7",
+    "marker_sha": "a52019be6d033d4c01dea18921f7dff83df8ed2291bf1615078b9d90d40fd971"
+  },
+  {
+    "profile": "wide_fullyconv2",
+    "seed": 42,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_fullyconv2_seed_42/checkpoints/step_0040960000_20261115T162738_fe692ed1b5",
+    "model_sha": "ce460e29fc61a278abca6ac56909abad97ea3b478f254aee95f6ac1b890d8f59",
+    "runtime_sha": "137739ed758395190cf59cbda28b8da426a0ff09ae83efcc54c15be2ef52a959",
+    "marker_sha": "97b6175c1580fae87a62cf28e581d3a75c938c96f8e1036876606dc778fff201"
+  },
+  {
+    "profile": "wide_fullyconv2",
+    "seed": 1042,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_fullyconv2_seed_1042/checkpoints/step_0040960000_20261116T032616_2df0cca77a",
+    "model_sha": "3da710250c2452af68548a49c729f7ccf132f2d1e6a50119157dbf76bec8e5ce",
+    "runtime_sha": "bacb7c2fe6b76b7a1e5fb8a46eccf2572c4a320984aa02a8650d17c7095257fd",
+    "marker_sha": "0706517d0faedc5a72e24ffdfee318b1d4cb5deeca146829afc6894be49753ec"
+  },
+  {
+    "profile": "wide_fullyconv2",
+    "seed": 2042,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_fullyconv2_seed_2042/checkpoints/step_0040960000_20261116T142721_86976b370e",
+    "model_sha": "9ab0accc0284c50b7e8fce267f9b17e29033234d091160c3aa3f519875ffdc63",
+    "runtime_sha": "9b5ab54f530001d3b470e5bb6933ceca5991c03e1cecdc7863ce075ecf7b96e5",
+    "marker_sha": "c5211b13bb72355497ce690179cea51d79ea88f61df89cdc0c79a41821e86db0"
+  },
+  {
+    "profile": "wide_cnn2",
+    "seed": 42,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_cnn2_seed_42/checkpoints/step_0040960000_20261116T180212_0ad92943d9",
+    "model_sha": "59ba90c856b7f683149ce2fddd02369230907a7b463aad65a706b34fafac3b8b",
+    "runtime_sha": "917c730ed0d5ee2e30c1badbbb40e179dc4582e0cea3e043e0b55f64ae009b75",
+    "marker_sha": "d485ea097ec984000319e1d4c2471e8fc13cf4d02d2deb5f2d777b08b02bf364"
+  },
+  {
+    "profile": "wide_cnn2",
+    "seed": 1042,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_cnn2_seed_1042/checkpoints/step_0040960000_20261116T220302_c736d3a0b3",
+    "model_sha": "cc4258780dc92d033b0f0030a69e2648dcfbfc36770a03c09b62444125c917cd",
+    "runtime_sha": "2416574936106e5b4b4ff92356feaf61e0218ae27e8aedbafb53d27eeaabf7d0",
+    "marker_sha": "6a7dd72b7d64e581338f2ef246ea7c3aa65825fbb4b48372cc6c51b96080de3f"
+  },
+  {
+    "profile": "wide_cnn2",
+    "seed": 2042,
+    "step": 40960000,
+    "path": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/wide_cnn2_seed_2042/checkpoints/step_0040960000_20261117T011348_26eee59f53",
+    "model_sha": "acc2b481e1728d36ae239d9fa82a441d1591c74a1c34276f3e3de78072915cea",
+    "runtime_sha": "57d64d4c7945bbb2c8dbcc67cbe60ed1a60b5082a77df737b1ebc70dd3b9dea6",
+    "marker_sha": "6de536e72ce455a9fc0dbc20eda79bad5ebde319bd1ef1b74d9caa3862108dfe"
+  },
+  {
+    "profile": "narrow_cnn2",
+    "seed": 42,
+    "step": 10240000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/checkpoints/step_0010240000_20261109T213543_4868bffdc6",
+    "model_sha": "db6867eee4dc6444ed70eae10d6629331c231f95a7a28f719295b783d509dc50",
+    "runtime_sha": "fc0c4a788a044f22c780818d940d9f2ac39b0824242a25b907cd970dc1faf68f",
+    "marker_sha": "b3151347bdda4db01fa878bce5c10346e467025714445419d9da8ee573b253dd"
+  },
+  {
+    "profile": "narrow_cnn2",
+    "seed": 42,
+    "step": 20480000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/checkpoints/step_0020480000_20261111T201505_1bb85f9549",
+    "model_sha": "ccd8cf4488975b922efa218df5d3c1cbe1739594cf58f757327804d342d2ded4",
+    "runtime_sha": "341e23489ec0825691bb3972096755f797fa05f45c58d44006813618963e05e6",
+    "marker_sha": "da9eb251964b114fca93c75bef1fe236caff10f94e90fcfcd263203616cc3fba"
+  },
+  {
+    "profile": "narrow_cnn2",
+    "seed": 1042,
+    "step": 10240000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/checkpoints/step_0010240000_20261110T011014_e7ba703ddf",
+    "model_sha": "5c3413f9d29b8a3850544365aef34e55cfa51bf3d7e12cc95dc713205b2e0eb2",
+    "runtime_sha": "6b52ac0d87e5a86ede324f9bca5df2b0c7f3f4f97912d369b7ba6b20b2a7552e",
+    "marker_sha": "daa7781402943eb60ad382b7aef8a442145f39c0dbc7f6a713a571e52725a38f"
+  },
+  {
+    "profile": "narrow_cnn2",
+    "seed": 1042,
+    "step": 20480000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/checkpoints/step_0020480000_20261111T230700_9831a11b2e",
+    "model_sha": "d8a318ee284fa51ed0ff2971b71d18523e4c680445a0f41ee8a4332b2ab6b334",
+    "runtime_sha": "12f12ec44c9daeb60723fec1ef8fe8bc855f542f68b6e9908a6f811c0c2c4614",
+    "marker_sha": "dec74058e647bd642f7b2b0224fe35db3e71a51d90473072b23c6318671740f9"
+  },
+  {
+    "profile": "narrow_cnn2",
+    "seed": 2042,
+    "step": 10240000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/checkpoints/step_0010240000_20261110T060002_0c197ed52c",
+    "model_sha": "933e2a8dfef32fdaf55572f74b91540bc9de81ba752a645f7d1a6198d8ed8da3",
+    "runtime_sha": "752bdd5cca4ea481e5b7c96774131abf55670b8b4c122aaa5f658d9103465b01",
+    "marker_sha": "2767b16fce8b3800aaf261f454b094975ef6b6f42f7991cfffb81e0d01d53919"
+  },
+  {
+    "profile": "narrow_cnn2",
+    "seed": 2042,
+    "step": 20480000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/checkpoints/step_0020480000_20261112T004433_91a4c2ceee",
+    "model_sha": "a0cdf97abf073d64f2f15de3970ecdc9368c5e20fd7304274904a6b6ebd0a485",
+    "runtime_sha": "f82c0d120b473eef8e007e891e96d708353e4031868d70388c0d7da309a9117a",
+    "marker_sha": "49e0301151101e7d561b9c0e6a75f05c53efc102301bae6c4bf7ad1c07932eba"
+  },
+  {
+    "profile": "turtle_cnn2",
+    "seed": 42,
+    "step": 10240000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/checkpoints/step_0010240000_20261110T150206_2fa297f2aa",
+    "model_sha": "d6e3e9112aac739d080460d9d9490962fb1e9356662d8693d9373054604d99ce",
+    "runtime_sha": "6bc61cd486c713d628b855cafa63aac26d19c1754dfcadcb9b9164e3174a8eb5",
+    "marker_sha": "a76f2b0c384f3dc8deaa2a99670cc13c3e2f9af3f670a337016ea8ab6cd3e84c"
+  },
+  {
+    "profile": "turtle_cnn2",
+    "seed": 42,
+    "step": 20480000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/checkpoints/step_0020480000_20261112T070744_b5c133fc28",
+    "model_sha": "74347e9b7414d067649b0c720b8b9533ca97fe8bf7c7218a56fa7845d30bbb5c",
+    "runtime_sha": "1b8653bd0fb5f3f10e4d3a5303872f26e4a0d4b68d17e69d45c2c0070cf0033c",
+    "marker_sha": "dfba75eef30a2e4c42c41fa50099dd0eec9d3b58a468a477dc5dc394702498f3"
+  },
+  {
+    "profile": "turtle_cnn2",
+    "seed": 1042,
+    "step": 10240000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/checkpoints/step_0010240000_20261110T161236_dfe5e8922d",
+    "model_sha": "b9ccb63feaa69ca0cdd544cb01164a52874bb919a09213bdb99e5222f2fa1eaf",
+    "runtime_sha": "0b515baf277d5e9fd5c4e0324ac0dba330142b9dc142a03600d4ca227b62506b",
+    "marker_sha": "48b4590cc5fb3894c26fd6f36799d2d7dcf7a6ec14cf6e00b5a4365e406f2b67"
+  },
+  {
+    "profile": "turtle_cnn2",
+    "seed": 1042,
+    "step": 20480000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/checkpoints/step_0020480000_20261112T081344_cd76c1a0c4",
+    "model_sha": "812a14cca8b4ffd1b677616f0449279e4623bd5faa77992c843233aa8bfa0549",
+    "runtime_sha": "c6dc64cf24c920345eaffc7d020fdb035c2ee46997e584c14eb722965d943c1e",
+    "marker_sha": "42edc4eba247e7079117b793ab8d795095682c7c8ecc992ac69354a2bdff166c"
+  },
+  {
+    "profile": "turtle_cnn2",
+    "seed": 2042,
+    "step": 10240000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/checkpoints/step_0010240000_20261110T172712_35272dfb65",
+    "model_sha": "e27912e74c5d9150d1377bc3a052a857d76de9858768e683b6aaf21e77fba12a",
+    "runtime_sha": "c0c0897bfab48dec82cfdf9fb669b76b19d0fa84ea96db075e6398f4acd74cf1",
+    "marker_sha": "3efa66a26ab3aeee164604d613f89daa302e1c0396708c51895b0aa978eff971"
+  },
+  {
+    "profile": "turtle_cnn2",
+    "seed": 2042,
+    "step": 20480000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/checkpoints/step_0020480000_20261112T092453_a55ee64d1d",
+    "model_sha": "b212d64cfefb10735b0d2ab736673f874ad1bec781646ec0a93e76d5ca5d3d17",
+    "runtime_sha": "237ac31491bd48061ccd2f991a4a59af1cbe6f044a6f976585b5a07e21bb10f0",
+    "marker_sha": "228bc3a31607df73c3f829a60ee5383794a736746cc00da5d480824dc864094e"
+  },
+  {
+    "profile": "wide_cnn2",
+    "seed": 42,
+    "step": 20480000,
+    "path": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/checkpoints/step_0020480000_20261113T161140_d18794ac21",
+    "model_sha": "5c0bb68cbbab02f8e9d9205bed9c068d499f940dcba58a096daf1684e7d43b36",
+    "runtime_sha": "ea41f876f11e86b3203a26691773238591b3d0d5a25151f2d900d9db023e3386",
+    "marker_sha": "6d3b790a0b39dfda74692474b6f8455754c5390c70b0816dc2be93c74b32120f"
+  },
+  {
+    "profile": "wide_cnn2",
+    "seed": 1042,
+    "step": 20480000,
+    "path": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042/checkpoints/step_0020480000_20261113T211226_66bba546f6",
+    "model_sha": "b2567e53ecf807a30084333f058702b9e80c2f747d92e4e8c2454db2c1352615",
+    "runtime_sha": "9e3392d48a459470250be8101b310f73768e04a8a99698d1142a41ce624ba1a3",
+    "marker_sha": "55f0e6135853a750269657e149b01e71ef94784223bb7057e9d02a09e4ef1ba7"
+  },
+  {
+    "profile": "wide_cnn2",
+    "seed": 2042,
+    "step": 20480000,
+    "path": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042/checkpoints/step_0020480000_20261114T083548_b8ce6c2cac",
+    "model_sha": "8e7a792d823b9ad62e13e4eccc7b42e2ff7554f9825c23e553b58d34a5a9a286",
+    "runtime_sha": "f31478fd8430d3d4b186d1375441c2d0d0770163fadbf043c49652cb2583c673",
+    "marker_sha": "0e6d0a42b05161bc08a0086b3f3bd8583a27eca7aeb6f3039f3d0933ee0b860c"
+  },
+  {
+    "profile": "wide_fullyconv2",
+    "seed": 42,
+    "step": 10240000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/checkpoints/step_0010240000_20261110T214740_fc23c5a226",
+    "model_sha": "a274d21cb8d5eca206ce6fb34e35007c9381ac945ed10ce4b3cfa815c69e1bb6",
+    "runtime_sha": "150d7f8fc714bf205126c51c91e2ee4a2bb2e141b2aaed210738d851b502eae1",
+    "marker_sha": "843060493e5d3e65b20809421c765d651d27b0b6135da9ee44fe8f7f46db150f"
+  },
+  {
+    "profile": "wide_fullyconv2",
+    "seed": 42,
+    "step": 20480000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/checkpoints/step_0020480000_20261112T141917_bc627f3e29",
+    "model_sha": "b49b178f733c3f347a0bc37f803e261b82db99f19629744a2cf1a8023ffb973a",
+    "runtime_sha": "0de333c4c9a4c9d73ff1ea10c50baaa4f9c1c24087271fa45930fb6b616a73eb",
+    "marker_sha": "5aec43c60c730024c3d7b642851139597498ebac4add984820a2cfe21692051b"
+  },
+  {
+    "profile": "wide_fullyconv2",
+    "seed": 1042,
+    "step": 10240000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/checkpoints/step_0010240000_20261111T021303_ac0b2db8e4",
+    "model_sha": "f63d57a0aef3ea3f254a66654551837b6f6b85c6d05e742684631b89fd8d55ad",
+    "runtime_sha": "90e37a2cbaf2c1c8e6824df3bb59c6481771315b9184fd01da920970e7fbd90b",
+    "marker_sha": "d0f708c1c0ec221ad3750b6204ff618eeb012ae2d9ce188e734a61923682a256"
+  },
+  {
+    "profile": "wide_fullyconv2",
+    "seed": 1042,
+    "step": 20480000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/checkpoints/step_0020480000_20261112T191747_982e6e5e00",
+    "model_sha": "609878727309930040d3f7354f0d050df39f2fe5672b6dae08cf2b776c7d957a",
+    "runtime_sha": "245dffebea656eb5103a5c23db3334f3754e8a1245377e3ca4dd2b6a3700496e",
+    "marker_sha": "799c8ac891dea3b53dee1455f8e13e8022f622434b0ea944c97688a83d325ee1"
+  },
+  {
+    "profile": "wide_fullyconv2",
+    "seed": 2042,
+    "step": 10240000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/checkpoints/step_0010240000_20261111T064305_1d59f4fb4b",
+    "model_sha": "c04ec78609695d65e00f16a0c110d2a20081467dfd2bffd5eace9c9e929a68c0",
+    "runtime_sha": "8cb4ac092dab88369cbeb2c4822dcc452f35548137c09cfe21374fc7ed942ebd",
+    "marker_sha": "c45b9f49d8ef3a0d40961ba2603f506078846b90de38860bc8c0879f3b411722"
+  },
+  {
+    "profile": "wide_fullyconv2",
+    "seed": 2042,
+    "step": 20480000,
+    "path": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/checkpoints/step_0020480000_20261113T000600_5826f48557",
+    "model_sha": "356c262fb52fa0cfb428fda9f13f2d1f7fa7e4fdcb8d0cc21a540b5df23307a1",
+    "runtime_sha": "835b8e5baadb4f0183428d1f7a5617798a954adfb0d6a4bfe2f246394f472217",
+    "marker_sha": "a5deafb503171dfab8ddc85b80e63e32d03720087513a750426312524b1061cd"
+  }
+]

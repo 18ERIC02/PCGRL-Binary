@@ -1,0 +1,58 @@
+{
+  "state": "COMPLETE",
+  "reason": "complete",
+  "utc": "2026-11-13T16:11:40.875453+00:00",
+  "pid": 30796,
+  "timesteps": 20480000,
+  "rounds": 3200,
+  "checkpoint": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/checkpoints/step_0020480000_20261113T161140_d18794ac21",
+  "init_seconds": 2.839109500000177,
+  "wall_seconds": 12758.4004846,
+  "telemetry": {
+    "samples": 6177,
+    "latest": {
+      "utc": "2026-11-13T16:11:38.883596+00:00",
+      "pid": 30796,
+      "process_memory": {
+        "pid": 30796,
+        "rss": 529027072,
+        "private_commit": 2545545216,
+        "peak_rss": 1629995008,
+        "peak_private_commit": 2570805248,
+        "page_fault_count": 114890517
+      },
+      "system": {
+        "physical_total": 16558243840,
+        "physical_available": 4973285376,
+        "commit_total": 20611448832,
+        "commit_limit": 29980016640
+      },
+      "cpu_temperature": "unavailable: no installed hardware sensor API; GPU temperature queried separately",
+      "gpu_query_error": "CalledProcessError(255, ['nvidia-smi', '--query-gpu=temperature.gpu,memory.used,memory.free,utilization.gpu,power.draw', '--format=csv,noheader,nounits'])"
+    },
+    "sampled_peak_rss": 1629954048,
+    "sampled_peak_private_commit": 2570690560,
+    "retained_history_rows": 0
+  },
+  "process_memory": {
+    "pid": 30796,
+    "rss": 529219584,
+    "private_commit": 2545545216,
+    "peak_rss": 1629995008,
+    "peak_private_commit": 2570805248,
+    "page_fault_count": 114896801
+  },
+  "cuda_peak_allocated": 232398336,
+  "cuda_peak_reserved": 371195904,
+  "signatures": {
+    "weights": "5737a0b0e23fe195261301745d4826729b91848dcd8d5cf7b09e18171fa0ecef",
+    "optimizer": "978300f2134e43db5e10df554d583ccd5d1ffd06c01feb03e909f712b5ab65b1",
+    "rng": "94163cb9f7607ab0ae34a6f3c38d174646ba0647a4bd0f40ea45cf97f086303f",
+    "environment": "9ae81f6e541542723e2888983d986e2d6d3edfc4d2e0c86d83a27fee94ba416f",
+    "model_runtime": "61ecaf6b23cf7648035a7fe6f065d77cffc3b007c6c0ce1a06920403d8ff23cd",
+    "trainer": "5be2d5a05d65f171aed29ace3e96feae231840e0eeea20b0cb5e2da3ff363b01",
+    "timesteps": 20480000,
+    "epochs": 12800,
+    "optimizer_steps": 51200
+  }
+}

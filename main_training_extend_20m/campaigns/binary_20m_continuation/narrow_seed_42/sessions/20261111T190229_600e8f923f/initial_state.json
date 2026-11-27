@@ -1,0 +1,59 @@
+{
+  "pid": 32876,
+  "resumed": true,
+  "source_checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/checkpoints/step_0010240000_20261109T213543_4868bffdc6",
+  "signatures": {
+    "weights": "3122011bcf9af50e8077755548a3802650f9518cd0d837f62dd258f41ea8013b",
+    "optimizer": "9215db1bd537c603ccc07215ccb1d22ad61f42e406887235ac2beae58e60aca1",
+    "rng": "5fab966f07251b4ebc9bb54715b67a2cee515547d05e6f96c3c5855460cb4034",
+    "environment": "51e97cc39d1eb147ef9730883e5c6ce26b487790bdca6bb5c78c381a09c56d47",
+    "model_runtime": "12838518e44518f526cabe151ab9fdea20a740bfc0bd669a18415465079c0def",
+    "trainer": "76011488ba6fa1083f5477697ec53b51ae0aca93121fe2dc34c444d9df843657",
+    "timesteps": 10240000,
+    "epochs": 6400,
+    "optimizer_steps": 25600
+  },
+  "policy": {
+    "representation": "narrow",
+    "cnn_variant": "snapshot",
+    "parameters_total": 584135,
+    "parameters_used_by_ppo": 582596,
+    "unused_aux_q_parameters": 1539,
+    "observation_shape": [
+      1,
+      28,
+      28
+    ],
+    "action_count": 3
+  },
+  "config_hash": "90a398656ab781dd164724f5db0f8cdc999baec2111300ee03611b858b345cca",
+  "fingerprint": {
+    "files": {
+      "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+      "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+      "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+      "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+      "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+      "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+      "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+      "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+      "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+      "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+      "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+      "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+      "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+      "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+      "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+      "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+      "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+    },
+    "python": "3.11.3",
+    "versions": {
+      "torch": "2.13.0+cu126",
+      "numpy": "2.4.6",
+      "gymnasium": "1.4.0",
+      "stable-baselines3": "2.9.2"
+    }
+  }
+}

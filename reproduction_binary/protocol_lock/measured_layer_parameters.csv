@@ -1,0 +1,81 @@
+representation,variant,tensor,shape,parameters,active_in_ppo
+narrow,snapshot,network.convs.c1.weight,"[32, 1, 3, 3]",288,True
+narrow,snapshot,network.convs.c1.bias,[32],32,True
+narrow,snapshot,network.convs.c2.weight,"[64, 32, 3, 3]",18432,True
+narrow,snapshot,network.convs.c2.bias,[64],64,True
+narrow,snapshot,network.convs.c3.weight,"[64, 64, 3, 3]",36864,True
+narrow,snapshot,network.convs.c3.bias,[64],64,True
+narrow,snapshot,network.fc.weight,"[512, 1024]",524288,True
+narrow,snapshot,network.fc.bias,[512],512,True
+narrow,snapshot,network.pi.weight,"[3, 512]",1536,True
+narrow,snapshot,network.pi.bias,[3],3,True
+narrow,snapshot,network.vf.weight,"[1, 512]",512,True
+narrow,snapshot,network.vf.bias,[1],1,True
+narrow,snapshot,network.q.weight,"[3, 512]",1536,False
+narrow,snapshot,network.q.bias,[3],3,False
+narrow,paper_candidate,network.convs.c1.weight,"[32, 1, 3, 3]",288,True
+narrow,paper_candidate,network.convs.c1.bias,[32],32,True
+narrow,paper_candidate,network.convs.c2.weight,"[64, 32, 3, 3]",18432,True
+narrow,paper_candidate,network.convs.c2.bias,[64],64,True
+narrow,paper_candidate,network.convs.c3.weight,"[64, 64, 3, 3]",36864,True
+narrow,paper_candidate,network.convs.c3.bias,[64],64,True
+narrow,paper_candidate,network.fc.weight,"[512, 30976]",15859712,True
+narrow,paper_candidate,network.fc.bias,[512],512,True
+narrow,paper_candidate,network.pi.weight,"[3, 512]",1536,True
+narrow,paper_candidate,network.pi.bias,[3],3,True
+narrow,paper_candidate,network.vf.weight,"[1, 512]",512,True
+narrow,paper_candidate,network.vf.bias,[1],1,True
+narrow,paper_candidate,network.q.weight,"[3, 512]",1536,False
+narrow,paper_candidate,network.q.bias,[3],3,False
+turtle,snapshot,network.convs.c1.weight,"[32, 1, 3, 3]",288,True
+turtle,snapshot,network.convs.c1.bias,[32],32,True
+turtle,snapshot,network.convs.c2.weight,"[64, 32, 3, 3]",18432,True
+turtle,snapshot,network.convs.c2.bias,[64],64,True
+turtle,snapshot,network.convs.c3.weight,"[64, 64, 3, 3]",36864,True
+turtle,snapshot,network.convs.c3.bias,[64],64,True
+turtle,snapshot,network.fc.weight,"[512, 1024]",524288,True
+turtle,snapshot,network.fc.bias,[512],512,True
+turtle,snapshot,network.pi.weight,"[6, 512]",3072,True
+turtle,snapshot,network.pi.bias,[6],6,True
+turtle,snapshot,network.vf.weight,"[1, 512]",512,True
+turtle,snapshot,network.vf.bias,[1],1,True
+turtle,snapshot,network.q.weight,"[6, 512]",3072,False
+turtle,snapshot,network.q.bias,[6],6,False
+turtle,paper_candidate,network.convs.c1.weight,"[32, 1, 3, 3]",288,True
+turtle,paper_candidate,network.convs.c1.bias,[32],32,True
+turtle,paper_candidate,network.convs.c2.weight,"[64, 32, 3, 3]",18432,True
+turtle,paper_candidate,network.convs.c2.bias,[64],64,True
+turtle,paper_candidate,network.convs.c3.weight,"[64, 64, 3, 3]",36864,True
+turtle,paper_candidate,network.convs.c3.bias,[64],64,True
+turtle,paper_candidate,network.fc.weight,"[512, 30976]",15859712,True
+turtle,paper_candidate,network.fc.bias,[512],512,True
+turtle,paper_candidate,network.pi.weight,"[6, 512]",3072,True
+turtle,paper_candidate,network.pi.bias,[6],6,True
+turtle,paper_candidate,network.vf.weight,"[1, 512]",512,True
+turtle,paper_candidate,network.vf.bias,[1],1,True
+turtle,paper_candidate,network.q.weight,"[6, 512]",3072,False
+turtle,paper_candidate,network.q.bias,[6],6,False
+wide,snapshot,network.convs.c1.weight,"[32, 1, 3, 3]",288,True
+wide,snapshot,network.convs.c1.bias,[32],32,True
+wide,snapshot,network.convs.c2.weight,"[64, 32, 3, 3]",18432,True
+wide,snapshot,network.convs.c2.bias,[64],64,True
+wide,snapshot,network.convs.c3.weight,"[64, 64, 3, 3]",36864,True
+wide,snapshot,network.convs.c3.bias,[64],64,True
+wide,snapshot,network.convs.c4.weight,"[64, 64, 3, 3]",36864,True
+wide,snapshot,network.convs.c4.bias,[64],64,True
+wide,snapshot,network.convs.c5.weight,"[64, 64, 3, 3]",36864,True
+wide,snapshot,network.convs.c5.bias,[64],64,True
+wide,snapshot,network.convs.c6.weight,"[64, 64, 3, 3]",36864,True
+wide,snapshot,network.convs.c6.bias,[64],64,True
+wide,snapshot,network.convs.c7.weight,"[64, 64, 3, 3]",36864,True
+wide,snapshot,network.convs.c7.bias,[64],64,True
+wide,snapshot,network.convs.c8.weight,"[2, 64, 3, 3]",1152,True
+wide,snapshot,network.convs.c8.bias,[2],2,True
+wide,snapshot,network.critic.v1.weight,"[64, 2, 3, 3]",1152,True
+wide,snapshot,network.critic.v1.bias,[64],64,True
+wide,snapshot,network.critic.v2.weight,"[64, 64, 3, 3]",36864,True
+wide,snapshot,network.critic.v2.bias,[64],64,True
+wide,snapshot,network.critic.v4.weight,"[64, 64, 1, 1]",4096,True
+wide,snapshot,network.critic.v4.bias,[64],64,True
+wide,snapshot,network.vf.weight,"[1, 256]",256,True
+wide,snapshot,network.vf.bias,[1],1,True

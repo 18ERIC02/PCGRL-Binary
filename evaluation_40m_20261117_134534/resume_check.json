@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "manifest_sha256": "53b7499768e5e0ed9143b143c3c418b3c835c0d4fc86a8279b8907e9e2a9468b",
+  "utc": "2026-11-17T07:04:36.610920+00:00",
+  "episode_key": "narrow_cnn2/ppo_40960000_narrow_42_b000_m00",
+  "valid_atomic_commit_reused": true,
+  "uncommitted_staging_not_visible": true,
+  "corrupt_payload_rejected": true,
+  "scope": "Isolated copy of an existing episode; no interruption or regeneration of the main evaluation."
+}

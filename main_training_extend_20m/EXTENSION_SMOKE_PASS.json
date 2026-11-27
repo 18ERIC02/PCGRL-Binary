@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "fingerprint": {
+    "files": {
+      "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+      "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+      "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+      "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+      "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+      "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f",
+      "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+      "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+      "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+      "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+      "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+      "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+      "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+      "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+      "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+      "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+      "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a"
+    },
+    "python": "3.11.3",
+    "versions": {
+      "gymnasium": "1.4.0",
+      "numpy": "2.4.6",
+      "stable-baselines3": "2.9.2",
+      "torch": "2.13.0+cu126"
+    }
+  },
+  "tests": [
+    {
+      "representation": "narrow",
+      "session": "main_training_extend_20m/validation/budget_extension_20261111T184938_0c59635fc8/narrow_seed_42/sessions/20261111T184938_2eb23c2fcd",
+      "checkpoint": "main_training_extend_20m/validation/budget_extension_20261111T184938_0c59635fc8/narrow_seed_42/checkpoints/step_0010246400_20261111T185013_36a4cb7a76",
+      "timesteps": 10246400,
+      "optimizer_steps": 25616
+    },
+    {
+      "representation": "turtle",
+      "session": "main_training_extend_20m/validation/budget_extension_20261111T184938_0c59635fc8/turtle_seed_42/sessions/20261111T185014_2fa4747b49",
+      "checkpoint": "main_training_extend_20m/validation/budget_extension_20261111T184938_0c59635fc8/turtle_seed_42/checkpoints/step_0010246400_20261111T185024_958c0e67da",
+      "timesteps": 10246400,
+      "optimizer_steps": 25616
+    },
+    {
+      "representation": "wide",
+      "session": "main_training_extend_20m/validation/budget_extension_20261111T184938_0c59635fc8/wide_seed_42/sessions/20261111T185026_f65cba8444",
+      "checkpoint": "main_training_extend_20m/validation/budget_extension_20261111T184938_0c59635fc8/wide_seed_42/checkpoints/step_0010246400_20261111T185044_8be5e6d536",
+      "timesteps": 10246400,
+      "optimizer_steps": 25616
+    }
+  ],
+  "purpose": "3 one-update continuation tests; main campaign not started"
+}

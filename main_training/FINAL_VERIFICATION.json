@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "production_source_fingerprint_matches": true,
+  "local_report_links_checked": 5,
+  "validated_final_checkpoints": 6,
+  "validation_processes_exited": 12,
+  "main_runs_not_started": 9,
+  "main_training_timesteps": 0,
+  "development_isolation_cases": 3,
+  "report_sha256": "f0b40be4e74c97a69695c95c7fe77b5caac3804f69c4c48d079274a98b5bdf1c",
+  "commands_sha256": "3bea016c48471369e7d608851f5c948a8f97a9dc5a6bc2e8bf805fc3a8cabdf6"
+}

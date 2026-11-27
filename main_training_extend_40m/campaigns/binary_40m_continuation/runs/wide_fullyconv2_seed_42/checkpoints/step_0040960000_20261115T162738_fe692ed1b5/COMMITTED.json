@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "run_id": "wide_fullyconv2_seed_42",
+  "reason": "complete",
+  "created_utc": "2026-11-15T16:27:38.661241+00:00",
+  "config_hash": "c687a09ffa59e6c0f463c56cfb49cae334a0cfd5435a421764cdede4bd9f0700",
+  "manifest_sha256": "fd69155db7a50c12ed46a0f70cef86644fe095a9e346dc47c56614a49dd00de9",
+  "source_marker_sha256": "5aec43c60c730024c3d7b642851139597498ebac4add984820a2cfe21692051b",
+  "fingerprint": {
+    "files": {
+      "hardware_benchmark/resources.py": "2f4287e21c1556f741df797f7ffe6682396b3d7f7e5f146e307d532d573cf999",
+      "main_training_wide_cnn2/pcgrl_checkpoint.py": "7537ade96e7ba2ea578bcc9a9269654d17411012eb227eacef32b7d03a20e9a9",
+      "main_training_wide_cnn2/pcgrl_config.py": "62554758995e7aa082c223bed0da75628770fcfabcec8f0d423e85e87b10f17d",
+      "main_training_wide_cnn2/pcgrl_development.py": "8ee05ea2d4d572c4f391d0e03c3a12a9e651aefb1c423f3cbe6c5603bce34081",
+      "main_training_wide_cnn2/pcgrl_runtime_io.py": "5187ab1e607e3e48a0a2d7b828854f55228d02ccb12a3bfa396878a3e0efeab9",
+      "main_training_wide_cnn2/wide_cnn2.py": "fcf483ac72ae42a211584ac22ade9560c750447adbad2e3af6288bf539cb2287",
+      "reproduction_binary/environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+      "reproduction_binary/inputs/initial_maps.npz": "fe51245493fa31dda4228dfc0089c0c17f1548a9e86b444addff748ad5a7a1a9",
+      "reproduction_binary/policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+      "reproduction_binary/ported/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reproduction_binary/ported/binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+      "reproduction_binary/ported/helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+      "reproduction_binary/ported/narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+      "reproduction_binary/ported/pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+      "reproduction_binary/ported/problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+      "reproduction_binary/ported/representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+      "reproduction_binary/ported/turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+      "reproduction_binary/ported/wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+      "reproduction_binary/protocol_lock/locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+      "main_training_extend_40m/campaign_io.py": "62a1794401a030819537d13de27bf2c721ef11d104cc78ed38344eaec7536d70",
+      "main_training_extend_40m/checkpoint.py": "d5e6481e8ba5b5d441b0f26db2d1dc82cbdc0c533f732ecd60d356b4bd004c13",
+      "main_training_extend_40m/development.py": "d3eee12011d7b42d5a8c378ccd5836e54c6ab3d7b872f21ed36f84abc188f486",
+      "main_training_extend_40m/estimate.py": "772fcc619b09096c69b8b986e0f233fa4b2845d3f7bc950429562d0bb9f248a2",
+      "main_training_extend_40m/hardware.py": "9de06cd4ad77edfd98bad44ed2da49f38ea3ac586aae6d9ab3947220ee63572f",
+      "main_training_extend_40m/identity.py": "2d612af24152f0366a9703a0124c0eab207983aedd49f104a97bab615ca642a1",
+      "main_training_extend_40m/learner.py": "12f37b7452839d51548c40a6c60ccfadf9791733b49e8d38f297596361b45e43",
+      "main_training_extend_40m/plan.py": "4896bf369ce6149d83f8023c2d165645341eb0444ad591289268e586a026fab6",
+      "main_training_extend_40m/queue_runs.py": "eb95abc89669fc54cb099229dac84ca1971fa9e835fb6b251be746628114deb8",
+      "main_training_extend_40m/validate.py": "f67d453b4a4996ac93345b8c65461d0beb3536cd2d34b826e16fcb2474c5a9f5",
+      "main_training_extend_40m/Run-40M.ps1": "75edc8ac85b290d359ad6b9e93b783e37b3a58ba8fce989de125c3598d9e057b"
+    },
+    "python": "3.11.3",
+    "versions": {
+      "torch": "2.13.0+cu126",
+      "numpy": "2.4.6",
+      "gymnasium": "1.4.0",
+      "stable-baselines3": "2.9.2"
+    }
+  },
+  "signatures": {
+    "weights": "1bc499d7dc65b2290c382b80074772d57b3a7f504f13c5bb78814103ff0486ca",
+    "optimizer": "cf559d3716f96c74b06f5ba40c06177444a11b73b6346bdf0e4e9b6b4589005a",
+    "rng": "7e78079c02ba11e8102b451b61253d1d10cb084c9100116351cc23ce73250ac4",
+    "environment": "f0f897bfc74c83f7bc7622ee7f371c705cfa161d6e826a373aa0fb0b047e6bf1",
+    "model_runtime": "ac7d3e0ec4b6f5b2b886b4887bdae2cac17a2d802a9db18595060064a1e22220",
+    "trainer": "1e2ca05195719aa953aa5a7b342b0f4bcb18726b85b00adda7c40cdb0f9d03b5",
+    "timesteps": 40960000,
+    "epochs": 25600,
+    "optimizer_steps": 102400
+  },
+  "files": {
+    "model.zip": "ce460e29fc61a278abca6ac56909abad97ea3b478f254aee95f6ac1b890d8f59",
+    "runtime.pkl": "137739ed758395190cf59cbda28b8da426a0ff09ae83efcc54c15be2ef52a959"
+  }
+}

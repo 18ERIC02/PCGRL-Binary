@@ -1,0 +1,39 @@
+{
+  "created_utc": "prepared extension from verified checkpoint",
+  "campaign": "main_training_extend_20m/campaigns/binary_20m_continuation",
+  "validation": false,
+  "config": {
+    "schema": 1,
+    "representation": "turtle",
+    "seed": 2042,
+    "runtime": "DummyVecEnv",
+    "n_envs": 50,
+    "device": "cuda",
+    "policy": "PCGRLCNNPolicy",
+    "variant": "snapshot",
+    "budget": 20480000,
+    "checkpoint_interval": 256000,
+    "review_steps": [
+      1024000,
+      20480000
+    ],
+    "ppo": {
+      "n_steps": 128,
+      "batch_size": 1600,
+      "n_epochs": 4,
+      "learning_rate": 0.00025,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "ent_coef": 0.01,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5,
+      "clip_range": 0.2,
+      "clip_range_vf": 0.2,
+      "normalize_advantage": true,
+      "target_kl": null,
+      "use_sde": false
+    },
+    "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+    "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "source": "reproduction_binary/inputs/initial_maps.npz",
+  "sha256": "fe51245493fa31dda4228dfc0089c0c17f1548a9e86b444addff748ad5a7a1a9",
+  "map_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "review_step": 1024000,
+  "change_percentage": 0.2,
+  "final_maps_used": false,
+  "schedule": [
+    {
+      "representation": "narrow",
+      "seed": 42,
+      "step": 1024000,
+      "map_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "representation": "narrow",
+      "seed": 1042,
+      "step": 1024000,
+      "map_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "representation": "narrow",
+      "seed": 2042,
+      "step": 1024000,
+      "map_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "representation": "turtle",
+      "seed": 42,
+      "step": 1024000,
+      "map_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "representation": "turtle",
+      "seed": 1042,
+      "step": 1024000,
+      "map_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "representation": "turtle",
+      "seed": 2042,
+      "step": 1024000,
+      "map_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "representation": "wide",
+      "seed": 42,
+      "step": 1024000,
+      "map_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "representation": "wide",
+      "seed": 1042,
+      "step": 1024000,
+      "map_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "representation": "wide",
+      "seed": 2042,
+      "step": 1024000,
+      "map_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "pid": 27348,
+  "utc": "2026-11-14T22:34:11.692961+00:00",
+  "source_checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/checkpoints/step_0020480000_20261112T070744_b5c133fc28",
+  "from_20m_source": true,
+  "source_marker_sha256": "dfba75eef30a2e4c42c41fa50099dd0eec9d3b58a468a477dc5dc394702498f3",
+  "signatures": {
+    "weights": "b81f844a604a8daaf2ed59fd71d2306902044659c64fb6c7a421ac55162b7643",
+    "optimizer": "61d05c2bbe67f0c23011c127d8369e14759982e32dcee85b3e7b6963bc87a75a",
+    "rng": "893c6420cdc02ddba235f24ca7488c25162734a52ce475e2f5fd997867d4eb5b",
+    "environment": "02fc238fb81d64d72f2573f9cb5dd06649f253a8aa849780b99a9bba6f2bd814",
+    "model_runtime": "e53dcc6305e2f6548fcca72c5ea188f8a56f27589afd8994d66bcd324d16dc44",
+    "trainer": "2225e606a42d5f53b9d12577f0a6db24ec1f61d53e862fec9227b35d37ce5c4f",
+    "timesteps": 20480000,
+    "epochs": 12800,
+    "optimizer_steps": 51200
+  },
+  "policy": {
+    "representation": "turtle",
+    "cnn_variant": "snapshot",
+    "parameters_total": 587213,
+    "parameters_used_by_ppo": 584135,
+    "unused_aux_q_parameters": 3078,
+    "observation_shape": [
+      1,
+      28,
+      28
+    ],
+    "action_count": 6
+  },
+  "schedules": {
+    "progress_evaluated": [
+      0,
+      0.49984375,
+      0.5,
+      1
+    ],
+    "learning_rate": {
+      "class": "ConstantSchedule",
+      "values": [
+        0.00025,
+        0.00025,
+        0.00025,
+        0.00025
+      ]
+    },
+    "clip_range": {
+      "class": "ConstantSchedule",
+      "values": [
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    "clip_range_vf": {
+      "class": "ConstantSchedule",
+      "values": [
+        0.2,
+        0.2,
+        0.2,
+        0.2
+      ]
+    }
+  },
+  "old_total_timesteps": 20480000,
+  "new_total_timesteps": 40960000,
+  "progress_preserved_at_restore": 0.0
+}

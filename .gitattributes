@@ -1,0 +1,3 @@
+# Preserve the exact on-disk bytes used by the experimental hash manifests, also on Windows.
+* -text
+

@@ -1,0 +1,72 @@
+{
+  "state": "COMPLETE",
+  "reason": "complete",
+  "pid": 27032,
+  "utc": "2026-11-14T17:30:13.418378+00:00",
+  "start_step": 20480000,
+  "timesteps": 40960000,
+  "rounds": 6400,
+  "updates_in_session": 3200,
+  "added_transitions": 20480000,
+  "checkpoint": "main_training_extend_40m/campaigns/binary_40m_continuation/runs/narrow_cnn2_seed_42/checkpoints/step_0040960000_20261114T173013_4083e3ebc0",
+  "signatures": {
+    "weights": "a7663ab7d385c64f6b2b0716efe12c916cf3d49632ecea9bbe96e48fbe059953",
+    "optimizer": "5ba94fb7e5568dc6d535aaad2edadcf1b5f74e49d04440ca777b607de055c425",
+    "rng": "02b8a67ca0412235b2df9c88a51fa7dfa944b550312602d0b56b9c1106d7f3f1",
+    "environment": "5a9217eca85ac26434b8be0c7a7dd68a2729f6938199650e19bd7b4134d7a85a",
+    "model_runtime": "c378151cb384c46c296d54d5f514880eb6389e1f39b28a45cc33d7a2f26066b9",
+    "trainer": "d9dc77c28e2c9c327470e8847e2fbf306b03b6dfebd6046386b86c97599a5fa0",
+    "timesteps": 40960000,
+    "epochs": 25600,
+    "optimizer_steps": 102400
+  },
+  "init_seconds": 30.606498499997542,
+  "wall_seconds": 9359.3670069,
+  "rollout_seconds": 7408.112048599891,
+  "optimizer_seconds": 1362.8920424001772,
+  "checkpoint_seconds": 35.171508300016285,
+  "development_seconds": 4.758254400003352,
+  "telemetry": {
+    "samples": 4471,
+    "latest": {
+      "utc": "2026-11-14T17:30:11.330628+00:00",
+      "pid": 27032,
+      "process_memory": {
+        "pid": 27032,
+        "rss": 541044736,
+        "private_commit": 2564710400,
+        "peak_rss": 1632735232,
+        "peak_private_commit": 2577022976,
+        "page_fault_count": 114588369
+      },
+      "system": {
+        "physical_total": 16558243840,
+        "physical_available": 6563323904,
+        "commit_total": 19422392320,
+        "commit_limit": 29980016640
+      },
+      "cpu_temperature": "unavailable: no installed hardware sensor API; GPU temperature queried separately",
+      "gpu_raw": "67, 1213, 2723, 6, 17.16",
+      "gpu": {
+        "temperature_c": 67.0,
+        "used_mib": 1213.0,
+        "free_mib": 2723.0,
+        "utilization_pct": 6.0,
+        "power_w": 17.16
+      }
+    },
+    "sampled_peak_rss": 1631883264,
+    "sampled_peak_private_commit": 2575863808,
+    "retained_history_rows": 0
+  },
+  "process_memory": {
+    "pid": 27032,
+    "rss": 542240768,
+    "private_commit": 2565308416,
+    "peak_rss": 1632735232,
+    "peak_private_commit": 2577022976,
+    "page_fault_count": 114592314
+  },
+  "cuda_peak_allocated": 222722048,
+  "cuda_peak_reserved": 387973120
+}

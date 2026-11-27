@@ -1,0 +1,13 @@
+{
+  "numpy": "2.4.6",
+  "torch": "2.13.0+cu126",
+  "gymnasium": "1.4.0",
+  "stable-baselines3": "2.9.2",
+  "pillow": "13.0.0",
+  "matplotlib": "3.11.2",
+  "legacy_packages_installed": {
+    "gym": false,
+    "tensorflow": false,
+    "stable_baselines": false
+  }
+}

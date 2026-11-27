@@ -1,0 +1,133 @@
+{
+  "run_id": "wide_fullyconv2_seed_42",
+  "profile": "wide_fullyconv2",
+  "seed": 42,
+  "end_step": 40960000,
+  "config": {
+    "schema": 1,
+    "representation": "wide",
+    "seed": 42,
+    "runtime": "DummyVecEnv",
+    "n_envs": 50,
+    "device": "cuda",
+    "policy": "PCGRLCNNPolicy",
+    "variant": "snapshot",
+    "budget": 40960000,
+    "checkpoint_interval": 256000,
+    "review_steps": [
+      1024000,
+      20480000,
+      40960000
+    ],
+    "ppo": {
+      "n_steps": 128,
+      "batch_size": 1600,
+      "n_epochs": 4,
+      "learning_rate": 0.00025,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "ent_coef": 0.01,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5,
+      "clip_range": 0.2,
+      "clip_range_vf": 0.2,
+      "normalize_advantage": true,
+      "target_kl": null,
+      "use_sde": false
+    },
+    "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+    "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+  },
+  "source": {
+    "run": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42",
+    "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/checkpoints/step_0020480000_20261112T141917_bc627f3e29",
+    "marker_sha256": "5aec43c60c730024c3d7b642851139597498ebac4add984820a2cfe21692051b",
+    "model_sha256": "b49b178f733c3f347a0bc37f803e261b82db99f19629744a2cf1a8023ffb973a",
+    "runtime_sha256": "0de333c4c9a4c9d73ff1ea10c50baaa4f9c1c24087271fa45930fb6b616a73eb",
+    "weights_and_runtime_signatures": {
+      "weights": "c7bf14d02b6badfea15ad7415d326169dfa6b862d8d4d3542279acb363f6e509",
+      "optimizer": "5f0c6aee32000a6fae1f477ef5a48ee6d9aa7521751b24e43d75029c16c5b3ee",
+      "rng": "799cc9d265754b372d8196fa038016c5e872a12ea458a1792d7f343890992071",
+      "environment": "f46c455133d1bcf76adfab21c741ab0fe37b4a40870326b1858d5ffbe47d6e74",
+      "model_runtime": "52bebbafc07d254c9ab2de061ae655f2e21987372e4eef4664179f3c21a7c3bc",
+      "trainer": "10373a7336638888ebb87dd0ef69a55f91766b61d90b4e9374a8a56174ab0228",
+      "timesteps": 20480000,
+      "epochs": 12800,
+      "optimizer_steps": 51200
+    },
+    "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/sessions/20261112T092455_ffa63207c5/result.json",
+    "source_config": {
+      "schema": 1,
+      "representation": "wide",
+      "seed": 42,
+      "runtime": "DummyVecEnv",
+      "n_envs": 50,
+      "device": "cuda",
+      "policy": "PCGRLCNNPolicy",
+      "variant": "snapshot",
+      "budget": 20480000,
+      "checkpoint_interval": 256000,
+      "review_steps": [
+        1024000,
+        20480000
+      ],
+      "ppo": {
+        "n_steps": 128,
+        "batch_size": 1600,
+        "n_epochs": 4,
+        "learning_rate": 0.00025,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.01,
+        "vf_coef": 0.5,
+        "max_grad_norm": 0.5,
+        "clip_range": 0.2,
+        "clip_range_vf": 0.2,
+        "normalize_advantage": true,
+        "target_kl": null,
+        "use_sde": false
+      },
+      "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+      "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+    },
+    "source_config_hash": "6557d9745cb431b4d92ca59507caa19da9769beddf10946abf4ad392a78e35d8",
+    "source_fingerprint": {
+      "files": {
+        "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+        "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+        "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+        "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+        "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+        "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+        "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+        "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+        "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+        "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+        "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+        "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+        "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+        "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+        "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+        "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+      },
+      "python": "3.11.3",
+      "versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      }
+    },
+    "adam": {
+      "eps": 1e-05,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "weight_decay": 0
+    },
+    "supervisor_exit_code": 0
+  }
+}

@@ -1,0 +1,1818 @@
+{
+  "schema": 1,
+  "mode": "production",
+  "created_utc": "2026-11-14T12:30:18.574746+00:00",
+  "starting_step": 20480000,
+  "target_step": 40960000,
+  "added_per_run": 20480000,
+  "total_added_transitions": 245760000,
+  "selection": "Unique matching COMPLETE session, COMMITTED.json, and evaluated model identity",
+  "extension_decided_after_viewing_20m_evaluation": true,
+  "final_test_pool_loaded": false,
+  "source_sha256": {
+    "reproduction_binary/protocol_lock/locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+    "reproduction_binary/inputs/initial_maps.npz": "fe51245493fa31dda4228dfc0089c0c17f1548a9e86b444addff748ad5a7a1a9",
+    "main_training_extend_20m/inputs/development_maps.npz": "fe51245493fa31dda4228dfc0089c0c17f1548a9e86b444addff748ad5a7a1a9",
+    "evaluation_10m_20m_v1/manifest.json": "55787ec25d51a46ce08579cf96d768ab587265f195fed3fcc312a730beff6998",
+    "evaluation_wide_cnn2_20261114_180232/manifest.json": "813e6fd0af8e0b83d1358d3916ff7f6ecab9438829046a6c47c4fdbed16976d2",
+    "reproduction_binary/environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+    "reproduction_binary/policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+    "reproduction_binary/ported/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reproduction_binary/ported/binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+    "reproduction_binary/ported/helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+    "reproduction_binary/ported/narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+    "reproduction_binary/ported/pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+    "reproduction_binary/ported/problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+    "reproduction_binary/ported/representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+    "reproduction_binary/ported/turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+    "reproduction_binary/ported/wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+    "main_training_extend_20m/pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+    "main_training_extend_20m/pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+    "main_training_extend_20m/pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+    "main_training_extend_20m/pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+    "main_training_extend_20m/pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+    "main_training_extend_20m/train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/campaign.json": "086db83835a56a4bbd8fe6393435447a2b9006737855435260ad3141bc836fea",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/run.json": "756b5ebc5e0521171b1ef20cfac270f4fb102a79eb6450e265b99ef2d25653f2",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/sessions/20261111T190229_600e8f923f/result.json": "3e1d69a5d0ab2738ae9ac74dd55907be007875942754f14fa873296a5f3d2ab0",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/checkpoints/step_0020480000_20261111T201505_1bb85f9549/COMMITTED.json": "da9eb251964b114fca93c75bef1fe236caff10f94e90fcfcd263203616cc3fba",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/sessions/20261111T190229_600e8f923f/supervisor.json": "d42971d567b0a364491a8afb7063e1278a602e905bc74d68d6bab609abc67a5c",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/run.json": "a5aaa65682221d30c1bd92b7ed2095294cf866d1debf5780df583c713505da6b",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/sessions/20261111T225336_a73f6ff740/result.json": "1d0ae867c89015cc6c3850e681365bc67da06fbffd3165ea381aa30aa63630ae",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/checkpoints/step_0020480000_20261111T230700_9831a11b2e/COMMITTED.json": "dec74058e647bd642f7b2b0224fe35db3e71a51d90473072b23c6318671740f9",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/sessions/20261111T225336_a73f6ff740/supervisor.json": "23b30a91a24d2fd1cd28c45f4936e4f08403231c753a80a3bfbfed177b4c46de",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/run.json": "f91ff066d058a2e576ddbb2a5f628faa9b83a1c74ec3dd5c0b244e00a9523c1c",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/sessions/20261111T233230_26c176abf9/result.json": "67220dc42ec88d64d71b9e5b708ce72aa43c39cf5ee0a71273f913b19266f17a",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/checkpoints/step_0020480000_20261112T004433_91a4c2ceee/COMMITTED.json": "49e0301151101e7d561b9c0e6a75f05c53efc102301bae6c4bf7ad1c07932eba",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/sessions/20261111T233230_26c176abf9/supervisor.json": "13e87caeafe97d048de8bdf94f81c07d06404df5c2bd92851bf6d1191ecbc2f5",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/run.json": "7f6210bf28c477e269eaba116c240cd347f9965eddf0c0c94aacb2f0ef574423",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/sessions/20261112T065755_052d61459d/result.json": "1fa9f11c2234f846d3b8b0e9745a242233240c8d8d6c2c45cdf506b3a55dd93e",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/checkpoints/step_0020480000_20261112T070744_b5c133fc28/COMMITTED.json": "dfba75eef30a2e4c42c41fa50099dd0eec9d3b58a468a477dc5dc394702498f3",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/sessions/20261112T065755_052d61459d/supervisor.json": "46c183ff01ba2a4de7a7c859a3c82dcd55c22ed48a40071e546fb9f2aee7cf45",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/run.json": "7d88242bb7062312ce958febfeed9d90d5bdaa2025380d2e6bad7f49af70302e",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/sessions/20261112T070748_059700fd31/result.json": "3d346682f8fc72fc54ae2bbf6c00bbe72b4ad75f8e80454d7c527e6088df60f3",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/checkpoints/step_0020480000_20261112T081344_cd76c1a0c4/COMMITTED.json": "42edc4eba247e7079117b793ab8d795095682c7c8ecc992ac69354a2bdff166c",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/sessions/20261112T070748_059700fd31/supervisor.json": "300d6d896082a7c4aa4a707b6ba1935aeb71fbfe613ab6509c88427069637dcb",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/run.json": "c3f3611952134ef109b382596cff77b679cdab0f5471dbc12e2664d81dc99ea3",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/sessions/20261112T081347_1e168d415a/result.json": "cb7e0480da8bf021704a2d00f529469d379c1ae00354ffed84183379beca8f17",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/checkpoints/step_0020480000_20261112T092453_a55ee64d1d/COMMITTED.json": "228bc3a31607df73c3f829a60ee5383794a736746cc00da5d480824dc864094e",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/sessions/20261112T081347_1e168d415a/supervisor.json": "e3cff0b4d9fedbcbaca9b2b7e6429ddfb994ad296feea76c716ffbc46451f98a",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/run.json": "2e2c7e1f35db481226389955ec295733e84929785699b29f91a8a213dd37fff7",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/sessions/20261112T092455_ffa63207c5/result.json": "a7abf78296070f7e10e2fdc11f54b815e2788137d1bc17c593266ed8f5aaef89",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/checkpoints/step_0020480000_20261112T141917_bc627f3e29/COMMITTED.json": "5aec43c60c730024c3d7b642851139597498ebac4add984820a2cfe21692051b",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/sessions/20261112T092455_ffa63207c5/supervisor.json": "7dc540d2c7040570a01301ec8df8b13bf367bcbc91a4ace2831a220e7edbf2bb",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/run.json": "ddb6b2d99c56d83c4ee9fead3942e357e23a9afeb1a52ae4b68fa3d728457e1f",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/sessions/20261112T141921_2a28e59344/result.json": "c5ea760d501543906fdba660de3816d0d7e8576ee978b64e87a23df6f042594b",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/checkpoints/step_0020480000_20261112T191747_982e6e5e00/COMMITTED.json": "799c8ac891dea3b53dee1455f8e13e8022f622434b0ea944c97688a83d325ee1",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/sessions/20261112T141921_2a28e59344/supervisor.json": "d812fecf59087f45cb52fa90c72e76ee8af43f340f69ec7f05cf939e5d628d78",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/run.json": "b829d130d90f22de3dcd2938633a4c9137f9ed4a752d7072da094bb221448b80",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/sessions/20261112T191748_15c432a243/result.json": "073a5716c51242d16c71402b0e43d4840cd436937f8923d3f823e576b2865a9e",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/checkpoints/step_0020480000_20261113T000600_5826f48557/COMMITTED.json": "a5deafb503171dfab8ddc85b80e63e32d03720087513a750426312524b1061cd",
+    "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/sessions/20261112T191748_15c432a243/supervisor.json": "9ffb14c52c3b8e5b595de15a688ff6dc2eb05b15495295dba585dd687be0944c",
+    "hardware_benchmark/resources.py": "2f4287e21c1556f741df797f7ffe6682396b3d7f7e5f146e307d532d573cf999",
+    "main_training_wide_cnn2/BASELINE.json": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383",
+    "main_training_wide_cnn2/pcgrl_runtime_io.py": "5187ab1e607e3e48a0a2d7b828854f55228d02ccb12a3bfa396878a3e0efeab9",
+    "main_training_wide_cnn2/pcgrl_config.py": "62554758995e7aa082c223bed0da75628770fcfabcec8f0d423e85e87b10f17d",
+    "main_training_wide_cnn2/pcgrl_checkpoint.py": "7537ade96e7ba2ea578bcc9a9269654d17411012eb227eacef32b7d03a20e9a9",
+    "main_training_wide_cnn2/pcgrl_development.py": "8ee05ea2d4d572c4f391d0e03c3a12a9e651aefb1c423f3cbe6c5603bce34081",
+    "main_training_wide_cnn2/train_run.py": "c89d9ffa46b43b3002e94a18599dd8ee2eec8f2ed8b22ef54a6bb4d68181c324",
+    "main_training_wide_cnn2/wide_cnn2.py": "fcf483ac72ae42a211584ac22ade9560c750447adbad2e3af6288bf539cb2287",
+    "main_training_wide_cnn2/pcgrl_engine.py": "f4705a29f8593a942848d7a8280b595eb834a8fb11e07678473caa3f6b6f8f48",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/campaign.json": "24ac9fa1a18c0583ade87c9a3ef2b52ba6c38a2e43623370cda3da3e85f65038",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/run.json": "b49fb6879c71aceb1c3c282d74946c1a485fe860391cc0a1633f40235912881e",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/sessions/20261113T123858_4d5827210b/result.json": "79968af10cf95f63dfc6116a8bef4ea1f5325801c77ad184ae49aba027666f12",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/checkpoints/step_0020480000_20261113T161140_d18794ac21/COMMITTED.json": "6d3b790a0b39dfda74692474b6f8455754c5390c70b0816dc2be93c74b32120f",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042/run.json": "093c715ed89b37f4845f2c6181f0378d7cd094da0f21168011cd7a2c170531ca",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042/sessions/20261113T172914_9a7ef6b898/result.json": "cdb2731df30a44596f738aa95179184ff112b4fcc9ac2eea9ff96b6ce2b54779",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042/checkpoints/step_0020480000_20261113T211226_66bba546f6/COMMITTED.json": "55f0e6135853a750269657e149b01e71ef94784223bb7057e9d02a09e4ef1ba7",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042/run.json": "5bf69d329b866edcb5618e87403a4412358868ce36742b63c4134c3932d3ed61",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042/sessions/20261114T054116_f364e0a985/result.json": "0528f9557821c7f9295bab5fcfb03a1132ca152225c48082a66be3939dae5489",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042/checkpoints/step_0020480000_20261114T083548_b8ce6c2cac/COMMITTED.json": "0e6d0a42b05161bc08a0086b3f3bd8583a27eca7aeb6f3039f3d0933ee0b860c",
+    "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042/sessions/20261114T054116_f364e0a985/supervisor.json": "78fbabf954f2e12f0a683fa8bd1376d622b46ea2bef92bcb15ccaac534fc4ee1"
+  },
+  "python": "3.11.3",
+  "versions": {
+    "torch": "2.13.0+cu126",
+    "numpy": "2.4.6",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2"
+  },
+  "jobs": [
+    {
+      "run_id": "narrow_cnn2_seed_42",
+      "profile": "narrow_cnn2",
+      "seed": 42,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "narrow",
+        "seed": 42,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000,
+          40960000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+      },
+      "source": {
+        "run": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42",
+        "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/checkpoints/step_0020480000_20261111T201505_1bb85f9549",
+        "marker_sha256": "da9eb251964b114fca93c75bef1fe236caff10f94e90fcfcd263203616cc3fba",
+        "model_sha256": "ccd8cf4488975b922efa218df5d3c1cbe1739594cf58f757327804d342d2ded4",
+        "runtime_sha256": "341e23489ec0825691bb3972096755f797fa05f45c58d44006813618963e05e6",
+        "weights_and_runtime_signatures": {
+          "weights": "668a023d5bfa6e90f05d3964ce450eca6f56c9f40841684d0b7110028fe2df9e",
+          "optimizer": "dce7545d2212bc016872bae67cc8922cc61132a43f93beb1dcd10fe876ab9c0e",
+          "rng": "faf4a1d97f4a36a70f4a57fdac4df4d4c2543d699a0cc53826a61f67a8ca7481",
+          "environment": "510ac6e9686a80af96c71cf4f658c9a95dcf57659cbfbccb63de046684935bba",
+          "model_runtime": "5d4ffc6ea2997d2d8e104e65a4e8ce00e54ef538ece8e8bc1c096d6a9921c1f0",
+          "trainer": "67430d466b4cd43e310ecaea7a8a75d9a5adea9f341eb02e3a0437a16702ad8a",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_42/sessions/20261111T190229_600e8f923f/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "narrow",
+          "seed": 42,
+          "runtime": "DummyVecEnv",
+          "n_envs": 50,
+          "device": "cuda",
+          "policy": "PCGRLCNNPolicy",
+          "variant": "snapshot",
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            20480000
+          ],
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+          "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+        },
+        "source_config_hash": "90a398656ab781dd164724f5db0f8cdc999baec2111300ee03611b858b345cca",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+            "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+            "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+            "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+            "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+            "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    },
+    {
+      "run_id": "narrow_cnn2_seed_1042",
+      "profile": "narrow_cnn2",
+      "seed": 1042,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "narrow",
+        "seed": 1042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000,
+          40960000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+      },
+      "source": {
+        "run": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042",
+        "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/checkpoints/step_0020480000_20261111T230700_9831a11b2e",
+        "marker_sha256": "dec74058e647bd642f7b2b0224fe35db3e71a51d90473072b23c6318671740f9",
+        "model_sha256": "d8a318ee284fa51ed0ff2971b71d18523e4c680445a0f41ee8a4332b2ab6b334",
+        "runtime_sha256": "12f12ec44c9daeb60723fec1ef8fe8bc855f542f68b6e9908a6f811c0c2c4614",
+        "weights_and_runtime_signatures": {
+          "weights": "8561e1f2a189f23914dbaa0d310f4ed0ff2f9a705c02c7e504fb8d708082dc83",
+          "optimizer": "45ad9378d07672cfc3370cd59659832c46fab96a2bbd57727cd8af9e71fa7fc8",
+          "rng": "3857c8117e6d3056d453e5cb7b294dba343c0375833fbd385f5f6bd47df01673",
+          "environment": "35e7d9e8b804c247248c1106fc186db7e16219ae04fa333016e7b98af7390ffe",
+          "model_runtime": "93cd2126e324a924ec81e29516d8fc32b4bb5596874ec75d72c26462306f17c3",
+          "trainer": "bcc4f5b0b29bca0b4bb1ec12c4464a28e89a9962b7a6992104cfd9e13e0f951a",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_1042/sessions/20261111T225336_a73f6ff740/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "narrow",
+          "seed": 1042,
+          "runtime": "DummyVecEnv",
+          "n_envs": 50,
+          "device": "cuda",
+          "policy": "PCGRLCNNPolicy",
+          "variant": "snapshot",
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            20480000
+          ],
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+          "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+        },
+        "source_config_hash": "63a1a286554f8823b17af408decfe4544af82d5e01eeaf40ad5de266c532cca8",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+            "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+            "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+            "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+            "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+            "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    },
+    {
+      "run_id": "narrow_cnn2_seed_2042",
+      "profile": "narrow_cnn2",
+      "seed": 2042,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "narrow",
+        "seed": 2042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000,
+          40960000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+      },
+      "source": {
+        "run": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042",
+        "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/checkpoints/step_0020480000_20261112T004433_91a4c2ceee",
+        "marker_sha256": "49e0301151101e7d561b9c0e6a75f05c53efc102301bae6c4bf7ad1c07932eba",
+        "model_sha256": "a0cdf97abf073d64f2f15de3970ecdc9368c5e20fd7304274904a6b6ebd0a485",
+        "runtime_sha256": "f82c0d120b473eef8e007e891e96d708353e4031868d70388c0d7da309a9117a",
+        "weights_and_runtime_signatures": {
+          "weights": "ea29a9993b7d2801e4a50a9f63582bce8016258394b23198ae304832b272239b",
+          "optimizer": "22197b59eb894207459f9cb0fa58fa8773bab31c17452cbef39bdd4bf7e60caf",
+          "rng": "3417a070f75efa2e27c6da685784348a78d3f6731e21e1d4cf51710dd19c87ed",
+          "environment": "dd6ba5e2699dc6816d8944b1d16af220aeb0118ec88eb1cd4efd4bc1486f38bb",
+          "model_runtime": "a3c9665d7b813a8330409f6fc4b567d6d80336270d857a105711c1e1687b8a7a",
+          "trainer": "216641230088800023105fe81349e24c92772c08b4a70ebb4bd9749147a4d102",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/narrow_seed_2042/sessions/20261111T233230_26c176abf9/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "narrow",
+          "seed": 2042,
+          "runtime": "DummyVecEnv",
+          "n_envs": 50,
+          "device": "cuda",
+          "policy": "PCGRLCNNPolicy",
+          "variant": "snapshot",
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            20480000
+          ],
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+          "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+        },
+        "source_config_hash": "c3c00fc1e3dca411293922c9899c20cb82f22434f5ec22495b5413d1d24b26dd",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+            "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+            "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+            "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+            "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+            "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    },
+    {
+      "run_id": "turtle_cnn2_seed_42",
+      "profile": "turtle_cnn2",
+      "seed": 42,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "turtle",
+        "seed": 42,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000,
+          40960000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+      },
+      "source": {
+        "run": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42",
+        "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/checkpoints/step_0020480000_20261112T070744_b5c133fc28",
+        "marker_sha256": "dfba75eef30a2e4c42c41fa50099dd0eec9d3b58a468a477dc5dc394702498f3",
+        "model_sha256": "74347e9b7414d067649b0c720b8b9533ca97fe8bf7c7218a56fa7845d30bbb5c",
+        "runtime_sha256": "1b8653bd0fb5f3f10e4d3a5303872f26e4a0d4b68d17e69d45c2c0070cf0033c",
+        "weights_and_runtime_signatures": {
+          "weights": "b81f844a604a8daaf2ed59fd71d2306902044659c64fb6c7a421ac55162b7643",
+          "optimizer": "61d05c2bbe67f0c23011c127d8369e14759982e32dcee85b3e7b6963bc87a75a",
+          "rng": "893c6420cdc02ddba235f24ca7488c25162734a52ce475e2f5fd997867d4eb5b",
+          "environment": "02fc238fb81d64d72f2573f9cb5dd06649f253a8aa849780b99a9bba6f2bd814",
+          "model_runtime": "b530685042a1bbb7097d118fd90750671f8879e42263dc0bb7606339c5e47b9e",
+          "trainer": "2225e606a42d5f53b9d12577f0a6db24ec1f61d53e862fec9227b35d37ce5c4f",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_42/sessions/20261112T065755_052d61459d/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "turtle",
+          "seed": 42,
+          "runtime": "DummyVecEnv",
+          "n_envs": 50,
+          "device": "cuda",
+          "policy": "PCGRLCNNPolicy",
+          "variant": "snapshot",
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            20480000
+          ],
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+          "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+        },
+        "source_config_hash": "651c398b8c70443c57cd9bb36c2b2c0eff8e4ee7e6fab6cf8d2bccbac25ef518",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+            "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+            "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+            "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+            "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+            "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    },
+    {
+      "run_id": "turtle_cnn2_seed_1042",
+      "profile": "turtle_cnn2",
+      "seed": 1042,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "turtle",
+        "seed": 1042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000,
+          40960000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+      },
+      "source": {
+        "run": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042",
+        "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/checkpoints/step_0020480000_20261112T081344_cd76c1a0c4",
+        "marker_sha256": "42edc4eba247e7079117b793ab8d795095682c7c8ecc992ac69354a2bdff166c",
+        "model_sha256": "812a14cca8b4ffd1b677616f0449279e4623bd5faa77992c843233aa8bfa0549",
+        "runtime_sha256": "c6dc64cf24c920345eaffc7d020fdb035c2ee46997e584c14eb722965d943c1e",
+        "weights_and_runtime_signatures": {
+          "weights": "828022086edc3674fd59f8a19e5bcffd13668dc4cfdabe3ac1dcb9de3e413a84",
+          "optimizer": "21e0b6ed3f9b8d471fd1a9f693ba58fc1b2c6ca8d59bdfc523b92ee252429ac6",
+          "rng": "6329820b33ca75ed408ebf89853dbb3edc65abb986776b2addd655d3ab0c64ef",
+          "environment": "2acaf6a727ecbe1a4dfb7b92fcdf19c1e48ee87a5141af1e9329dd1c14b0e915",
+          "model_runtime": "39f62354448006f3fc86d3f4f61065ec1bd98571ca6c3b2285ed73f9d302b108",
+          "trainer": "4502f859bac3ec88337b615ef8133ca83710948726c71e4f4d984ad15f652c6e",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_1042/sessions/20261112T070748_059700fd31/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "turtle",
+          "seed": 1042,
+          "runtime": "DummyVecEnv",
+          "n_envs": 50,
+          "device": "cuda",
+          "policy": "PCGRLCNNPolicy",
+          "variant": "snapshot",
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            20480000
+          ],
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+          "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+        },
+        "source_config_hash": "8914d0d3e575390d8ac93bde708032cafed1b6cc0185b737f98fff607fd3e180",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+            "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+            "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+            "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+            "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+            "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    },
+    {
+      "run_id": "turtle_cnn2_seed_2042",
+      "profile": "turtle_cnn2",
+      "seed": 2042,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "turtle",
+        "seed": 2042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000,
+          40960000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+      },
+      "source": {
+        "run": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042",
+        "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/checkpoints/step_0020480000_20261112T092453_a55ee64d1d",
+        "marker_sha256": "228bc3a31607df73c3f829a60ee5383794a736746cc00da5d480824dc864094e",
+        "model_sha256": "b212d64cfefb10735b0d2ab736673f874ad1bec781646ec0a93e76d5ca5d3d17",
+        "runtime_sha256": "237ac31491bd48061ccd2f991a4a59af1cbe6f044a6f976585b5a07e21bb10f0",
+        "weights_and_runtime_signatures": {
+          "weights": "5b8f7287d86770500edb573b9ca511d243b69d98114aeaaf0715d49ea49d9a0d",
+          "optimizer": "7f67b22a0c5efe824d02273233cd10ff3e2eecf315a0cfda492c9c86576536a0",
+          "rng": "dbaad75e2eaa59e3d27843603d01465c47b27f5578049741b8359d6ff67931cd",
+          "environment": "3eefd35aab9341d77b34ed0839ee586a1eb27f0f0b1187cac189609296162419",
+          "model_runtime": "310e1e9dcb874547a4f96c3ba16e782bb939cfd78d6f56459544ca4f60a68342",
+          "trainer": "bc693c9ef650402ff652636a71262f7c440c651b70bf33019811e04fa7497c1a",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/turtle_seed_2042/sessions/20261112T081347_1e168d415a/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "turtle",
+          "seed": 2042,
+          "runtime": "DummyVecEnv",
+          "n_envs": 50,
+          "device": "cuda",
+          "policy": "PCGRLCNNPolicy",
+          "variant": "snapshot",
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            20480000
+          ],
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+          "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+        },
+        "source_config_hash": "63193d03023f3e4e24006afe811a4d825e8ceecd4f3259b88a75a69013c88af0",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+            "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+            "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+            "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+            "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+            "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    },
+    {
+      "run_id": "wide_fullyconv2_seed_42",
+      "profile": "wide_fullyconv2",
+      "seed": 42,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 42,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000,
+          40960000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+      },
+      "source": {
+        "run": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42",
+        "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/checkpoints/step_0020480000_20261112T141917_bc627f3e29",
+        "marker_sha256": "5aec43c60c730024c3d7b642851139597498ebac4add984820a2cfe21692051b",
+        "model_sha256": "b49b178f733c3f347a0bc37f803e261b82db99f19629744a2cf1a8023ffb973a",
+        "runtime_sha256": "0de333c4c9a4c9d73ff1ea10c50baaa4f9c1c24087271fa45930fb6b616a73eb",
+        "weights_and_runtime_signatures": {
+          "weights": "c7bf14d02b6badfea15ad7415d326169dfa6b862d8d4d3542279acb363f6e509",
+          "optimizer": "5f0c6aee32000a6fae1f477ef5a48ee6d9aa7521751b24e43d75029c16c5b3ee",
+          "rng": "799cc9d265754b372d8196fa038016c5e872a12ea458a1792d7f343890992071",
+          "environment": "f46c455133d1bcf76adfab21c741ab0fe37b4a40870326b1858d5ffbe47d6e74",
+          "model_runtime": "52bebbafc07d254c9ab2de061ae655f2e21987372e4eef4664179f3c21a7c3bc",
+          "trainer": "10373a7336638888ebb87dd0ef69a55f91766b61d90b4e9374a8a56174ab0228",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_42/sessions/20261112T092455_ffa63207c5/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "wide",
+          "seed": 42,
+          "runtime": "DummyVecEnv",
+          "n_envs": 50,
+          "device": "cuda",
+          "policy": "PCGRLCNNPolicy",
+          "variant": "snapshot",
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            20480000
+          ],
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+          "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+        },
+        "source_config_hash": "6557d9745cb431b4d92ca59507caa19da9769beddf10946abf4ad392a78e35d8",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+            "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+            "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+            "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+            "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+            "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    },
+    {
+      "run_id": "wide_fullyconv2_seed_1042",
+      "profile": "wide_fullyconv2",
+      "seed": 1042,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 1042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000,
+          40960000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+      },
+      "source": {
+        "run": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042",
+        "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/checkpoints/step_0020480000_20261112T191747_982e6e5e00",
+        "marker_sha256": "799c8ac891dea3b53dee1455f8e13e8022f622434b0ea944c97688a83d325ee1",
+        "model_sha256": "609878727309930040d3f7354f0d050df39f2fe5672b6dae08cf2b776c7d957a",
+        "runtime_sha256": "245dffebea656eb5103a5c23db3334f3754e8a1245377e3ca4dd2b6a3700496e",
+        "weights_and_runtime_signatures": {
+          "weights": "d3d5d756c3cde7dffe9bcc38f6139d6f56c071f564162b2e6c0c2de399eb4a19",
+          "optimizer": "0eecde8589d433c6e130b62f027f156e0e1012356ae58978b3227bac472edc1e",
+          "rng": "7de94d3979085fcaf025450142d8a41db388dd564da4c788d443107c4a3ff782",
+          "environment": "8f9066338b30dbccd66b5b7b351758919a3025ad33809fad7f9a6bc87b6c70f8",
+          "model_runtime": "db0fef2438b347515755658dcc4628001401f4c6102d27534509bba34ebd25be",
+          "trainer": "e3c2a957f2bfeacaca8c788e2e27c45ffca539c24f640be8c03563a2147f98aa",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_1042/sessions/20261112T141921_2a28e59344/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "wide",
+          "seed": 1042,
+          "runtime": "DummyVecEnv",
+          "n_envs": 50,
+          "device": "cuda",
+          "policy": "PCGRLCNNPolicy",
+          "variant": "snapshot",
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            20480000
+          ],
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+          "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+        },
+        "source_config_hash": "77f52773639b49a10bab8b6309d0d25fb5eedd816c54eda22862024a5dde5f42",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+            "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+            "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+            "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+            "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+            "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    },
+    {
+      "run_id": "wide_fullyconv2_seed_2042",
+      "profile": "wide_fullyconv2",
+      "seed": 2042,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 2042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000,
+          40960000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Resume 20.48M to 40.96M, unchanged PPO and environment"
+      },
+      "source": {
+        "run": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042",
+        "checkpoint": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/checkpoints/step_0020480000_20261113T000600_5826f48557",
+        "marker_sha256": "a5deafb503171dfab8ddc85b80e63e32d03720087513a750426312524b1061cd",
+        "model_sha256": "356c262fb52fa0cfb428fda9f13f2d1f7fa7e4fdcb8d0cc21a540b5df23307a1",
+        "runtime_sha256": "835b8e5baadb4f0183428d1f7a5617798a954adfb0d6a4bfe2f246394f472217",
+        "weights_and_runtime_signatures": {
+          "weights": "0980d78676dd56bc2cb49f1a4ffd2e9c379eb26a1cf0893a102af66746c0994d",
+          "optimizer": "145cd1fba56d06effb003d3cc577aa0dcef3fafc4857c29024b35f6919d4ca61",
+          "rng": "acb433f521da36c63e72ac2245dbbb786e359601df8755290f3941975972cc5a",
+          "environment": "a369ffe8a95f6fc058055d567fe2835ba7c16ba7fae98005fd317b0ab94073ff",
+          "model_runtime": "7582cfbf29bc253decc12b0735b2f27d0ab0601d140ef677245c4af309f3741a",
+          "trainer": "b8bc7a8c601758c1af103476e0a6aae60b64d8144ae23a04cda64ec1089067c9",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_extend_20m/campaigns/binary_20m_continuation/wide_seed_2042/sessions/20261112T191748_15c432a243/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "wide",
+          "seed": 2042,
+          "runtime": "DummyVecEnv",
+          "n_envs": 50,
+          "device": "cuda",
+          "policy": "PCGRLCNNPolicy",
+          "variant": "snapshot",
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            20480000
+          ],
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+          "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+        },
+        "source_config_hash": "e286e1f9175453b032eb6861e44212bd7f180a14c3359df3c5bc66343068d967",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "main_training_extend_20m\\pcgrl_runtime_io.py": "a1ac719e70c9ab2ebd56e9878a7e5dc45316c861ae00344acd0fd36f81698fd4",
+            "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+            "main_training_extend_20m\\pcgrl_checkpoint.py": "42372a104c1cee6913818103dc2e66cb05cb956a5ca418e8fa21a2004196e50d",
+            "main_training_extend_20m\\pcgrl_development.py": "d9dd94f90cf6bfcaac658e51d8c9c3394201fdaa0d7335fec7d1f6377a860d6d",
+            "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+            "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    },
+    {
+      "run_id": "wide_cnn2_seed_42",
+      "profile": "wide_cnn2",
+      "seed": 42,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 42,
+        "policy": "wide_cnn2.WideCnn2Policy",
+        "variant": "wide_cnn2_fixed_padding",
+        "observation_shape": [
+          1,
+          28,
+          28
+        ],
+        "wall_padding": 7,
+        "n_actions": 392,
+        "active_parameters": 782153,
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          10240000,
+          20480000,
+          40960000
+        ],
+        "learner_torch_threads": 2,
+        "runtime": "DummyVecEnv",
+        "device": "cuda",
+        "n_envs": 50,
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "fresh_initialization": false,
+        "baseline_manifest_sha256": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383"
+      },
+      "source": {
+        "run": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42",
+        "checkpoint": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/checkpoints/step_0020480000_20261113T161140_d18794ac21",
+        "marker_sha256": "6d3b790a0b39dfda74692474b6f8455754c5390c70b0816dc2be93c74b32120f",
+        "model_sha256": "5c0bb68cbbab02f8e9d9205bed9c068d499f940dcba58a096daf1684e7d43b36",
+        "runtime_sha256": "ea41f876f11e86b3203a26691773238591b3d0d5a25151f2d900d9db023e3386",
+        "weights_and_runtime_signatures": {
+          "weights": "5737a0b0e23fe195261301745d4826729b91848dcd8d5cf7b09e18171fa0ecef",
+          "optimizer": "978300f2134e43db5e10df554d583ccd5d1ffd06c01feb03e909f712b5ab65b1",
+          "rng": "94163cb9f7607ab0ae34a6f3c38d174646ba0647a4bd0f40ea45cf97f086303f",
+          "environment": "9ae81f6e541542723e2888983d986e2d6d3edfc4d2e0c86d83a27fee94ba416f",
+          "model_runtime": "61ecaf6b23cf7648035a7fe6f065d77cffc3b007c6c0ce1a06920403d8ff23cd",
+          "trainer": "5be2d5a05d65f171aed29ace3e96feae231840e0eeea20b0cb5e2da3ff363b01",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/sessions/20261113T123858_4d5827210b/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "wide",
+          "seed": 42,
+          "policy": "wide_cnn2.WideCnn2Policy",
+          "variant": "wide_cnn2_fixed_padding",
+          "observation_shape": [
+            1,
+            28,
+            28
+          ],
+          "wall_padding": 7,
+          "n_actions": 392,
+          "active_parameters": 782153,
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            10240000,
+            20480000
+          ],
+          "learner_torch_threads": 2,
+          "runtime": "DummyVecEnv",
+          "device": "cuda",
+          "n_envs": 50,
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "adam": {
+            "eps": 1e-05,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "weight_decay": 0
+          },
+          "fresh_initialization": true,
+          "baseline_manifest_sha256": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383"
+        },
+        "source_config_hash": "5f61a81825b3df60d1a285161c20d19a2bacb1aafb5f3f6312e8b1afebfc7a91",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "hardware_benchmark\\resources.py": "2f4287e21c1556f741df797f7ffe6682396b3d7f7e5f146e307d532d573cf999",
+            "reproduction_binary\\inputs\\initial_maps.npz": "fe51245493fa31dda4228dfc0089c0c17f1548a9e86b444addff748ad5a7a1a9",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "main_training_wide_cnn2\\BASELINE.json": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383",
+            "main_training_wide_cnn2\\pcgrl_runtime_io.py": "5187ab1e607e3e48a0a2d7b828854f55228d02ccb12a3bfa396878a3e0efeab9",
+            "main_training_wide_cnn2\\pcgrl_config.py": "62554758995e7aa082c223bed0da75628770fcfabcec8f0d423e85e87b10f17d",
+            "main_training_wide_cnn2\\pcgrl_checkpoint.py": "7537ade96e7ba2ea578bcc9a9269654d17411012eb227eacef32b7d03a20e9a9",
+            "main_training_wide_cnn2\\pcgrl_development.py": "8ee05ea2d4d572c4f391d0e03c3a12a9e651aefb1c423f3cbe6c5603bce34081",
+            "main_training_wide_cnn2\\train_run.py": "c89d9ffa46b43b3002e94a18599dd8ee2eec8f2ed8b22ef54a6bb4d68181c324",
+            "main_training_wide_cnn2\\wide_cnn2.py": "fcf483ac72ae42a211584ac22ade9560c750447adbad2e3af6288bf539cb2287",
+            "main_training_wide_cnn2\\pcgrl_engine.py": "f4705a29f8593a942848d7a8280b595eb834a8fb11e07678473caa3f6b6f8f48"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": null
+      }
+    },
+    {
+      "run_id": "wide_cnn2_seed_1042",
+      "profile": "wide_cnn2",
+      "seed": 1042,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 1042,
+        "policy": "wide_cnn2.WideCnn2Policy",
+        "variant": "wide_cnn2_fixed_padding",
+        "observation_shape": [
+          1,
+          28,
+          28
+        ],
+        "wall_padding": 7,
+        "n_actions": 392,
+        "active_parameters": 782153,
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          10240000,
+          20480000,
+          40960000
+        ],
+        "learner_torch_threads": 2,
+        "runtime": "DummyVecEnv",
+        "device": "cuda",
+        "n_envs": 50,
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "fresh_initialization": false,
+        "baseline_manifest_sha256": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383"
+      },
+      "source": {
+        "run": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042",
+        "checkpoint": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042/checkpoints/step_0020480000_20261113T211226_66bba546f6",
+        "marker_sha256": "55f0e6135853a750269657e149b01e71ef94784223bb7057e9d02a09e4ef1ba7",
+        "model_sha256": "b2567e53ecf807a30084333f058702b9e80c2f747d92e4e8c2454db2c1352615",
+        "runtime_sha256": "9e3392d48a459470250be8101b310f73768e04a8a99698d1142a41ce624ba1a3",
+        "weights_and_runtime_signatures": {
+          "weights": "6bd393dc75383d37de699b4edef849fe83ad8e2699267768f2f48bf1352e0b3e",
+          "optimizer": "5d42149b1524bbd981873b1c2ec541117f24d02608f0d35b5f9a958c6e32ceb8",
+          "rng": "fafe8bea693e0fbb888425bcc00c5b084961161b6de2e92a8ba363e02f642432",
+          "environment": "d0cc7e8b1edb78e78b9aa692d333a3fa20e3aa8da472dd0ac9f31da74e85e671",
+          "model_runtime": "a4a2d58f6640de190384de26d8d3934bbc4fc6f1f4da22547f39981c5985966a",
+          "trainer": "66452f6e74c1e4a216a568ca2d6db5fc7c7f7ddd12353e1cd2d24e3003b17bb1",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_1042/sessions/20261113T172914_9a7ef6b898/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "wide",
+          "seed": 1042,
+          "policy": "wide_cnn2.WideCnn2Policy",
+          "variant": "wide_cnn2_fixed_padding",
+          "observation_shape": [
+            1,
+            28,
+            28
+          ],
+          "wall_padding": 7,
+          "n_actions": 392,
+          "active_parameters": 782153,
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            10240000,
+            20480000
+          ],
+          "learner_torch_threads": 2,
+          "runtime": "DummyVecEnv",
+          "device": "cuda",
+          "n_envs": 50,
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "adam": {
+            "eps": 1e-05,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "weight_decay": 0
+          },
+          "fresh_initialization": true,
+          "baseline_manifest_sha256": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383"
+        },
+        "source_config_hash": "f17cf69e025e557948020b83eb03ab5d8224bf6997f733b417df7d9b04fcddd6",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "hardware_benchmark\\resources.py": "2f4287e21c1556f741df797f7ffe6682396b3d7f7e5f146e307d532d573cf999",
+            "reproduction_binary\\inputs\\initial_maps.npz": "fe51245493fa31dda4228dfc0089c0c17f1548a9e86b444addff748ad5a7a1a9",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "main_training_wide_cnn2\\BASELINE.json": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383",
+            "main_training_wide_cnn2\\pcgrl_runtime_io.py": "5187ab1e607e3e48a0a2d7b828854f55228d02ccb12a3bfa396878a3e0efeab9",
+            "main_training_wide_cnn2\\pcgrl_config.py": "62554758995e7aa082c223bed0da75628770fcfabcec8f0d423e85e87b10f17d",
+            "main_training_wide_cnn2\\pcgrl_checkpoint.py": "7537ade96e7ba2ea578bcc9a9269654d17411012eb227eacef32b7d03a20e9a9",
+            "main_training_wide_cnn2\\pcgrl_development.py": "8ee05ea2d4d572c4f391d0e03c3a12a9e651aefb1c423f3cbe6c5603bce34081",
+            "main_training_wide_cnn2\\train_run.py": "c89d9ffa46b43b3002e94a18599dd8ee2eec8f2ed8b22ef54a6bb4d68181c324",
+            "main_training_wide_cnn2\\wide_cnn2.py": "fcf483ac72ae42a211584ac22ade9560c750447adbad2e3af6288bf539cb2287",
+            "main_training_wide_cnn2\\pcgrl_engine.py": "f4705a29f8593a942848d7a8280b595eb834a8fb11e07678473caa3f6b6f8f48"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": null
+      }
+    },
+    {
+      "run_id": "wide_cnn2_seed_2042",
+      "profile": "wide_cnn2",
+      "seed": 2042,
+      "end_step": 40960000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 2042,
+        "policy": "wide_cnn2.WideCnn2Policy",
+        "variant": "wide_cnn2_fixed_padding",
+        "observation_shape": [
+          1,
+          28,
+          28
+        ],
+        "wall_padding": 7,
+        "n_actions": 392,
+        "active_parameters": 782153,
+        "budget": 40960000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          10240000,
+          20480000,
+          40960000
+        ],
+        "learner_torch_threads": 2,
+        "runtime": "DummyVecEnv",
+        "device": "cuda",
+        "n_envs": 50,
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "fresh_initialization": false,
+        "baseline_manifest_sha256": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383"
+      },
+      "source": {
+        "run": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042",
+        "checkpoint": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042/checkpoints/step_0020480000_20261114T083548_b8ce6c2cac",
+        "marker_sha256": "0e6d0a42b05161bc08a0086b3f3bd8583a27eca7aeb6f3039f3d0933ee0b860c",
+        "model_sha256": "8e7a792d823b9ad62e13e4eccc7b42e2ff7554f9825c23e553b58d34a5a9a286",
+        "runtime_sha256": "f31478fd8430d3d4b186d1375441c2d0d0770163fadbf043c49652cb2583c673",
+        "weights_and_runtime_signatures": {
+          "weights": "edce4ed61e5f00671a2b466034a186b9a6f4d79acc84de516f0af7b07d6c1224",
+          "optimizer": "57a8fc8c02be112d2dafb5e92984c72d65fb1620f26bae0149c7a2245f97f5bb",
+          "rng": "a76f1c5a14726566569a7e3a09b7205a3c143b82cc7deb71b0e1f4936f0a1e2c",
+          "environment": "190ebf4581e4eebd46199ad68d006d03db26ab37eafd9c9f4c57c98db86a1d91",
+          "model_runtime": "2200fb988e427622d70bc34fa5bdd9735f8fc165331627df347690be25630340",
+          "trainer": "5e7f76ae1b4c31ab4c7376a0771d7e44ccd5b519b29596461fae5a0843afc222",
+          "timesteps": 20480000,
+          "epochs": 12800,
+          "optimizer_steps": 51200
+        },
+        "terminal_result": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_2042/sessions/20261114T054116_f364e0a985/result.json",
+        "source_config": {
+          "schema": 1,
+          "representation": "wide",
+          "seed": 2042,
+          "policy": "wide_cnn2.WideCnn2Policy",
+          "variant": "wide_cnn2_fixed_padding",
+          "observation_shape": [
+            1,
+            28,
+            28
+          ],
+          "wall_padding": 7,
+          "n_actions": 392,
+          "active_parameters": 782153,
+          "budget": 20480000,
+          "checkpoint_interval": 256000,
+          "review_steps": [
+            1024000,
+            10240000,
+            20480000
+          ],
+          "learner_torch_threads": 2,
+          "runtime": "DummyVecEnv",
+          "device": "cuda",
+          "n_envs": 50,
+          "ppo": {
+            "n_steps": 128,
+            "batch_size": 1600,
+            "n_epochs": 4,
+            "learning_rate": 0.00025,
+            "gamma": 0.99,
+            "gae_lambda": 0.95,
+            "ent_coef": 0.01,
+            "vf_coef": 0.5,
+            "max_grad_norm": 0.5,
+            "clip_range": 0.2,
+            "clip_range_vf": 0.2,
+            "normalize_advantage": true,
+            "target_kl": null,
+            "use_sde": false
+          },
+          "adam": {
+            "eps": 1e-05,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "weight_decay": 0
+          },
+          "fresh_initialization": true,
+          "baseline_manifest_sha256": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383"
+        },
+        "source_config_hash": "492cfca77e6e5dbff52f807bb4c03d8d1452735421c3f754ebc4771a47d0c5f5",
+        "source_fingerprint": {
+          "files": {
+            "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+            "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+            "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+            "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+            "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+            "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+            "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+            "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+            "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+            "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+            "hardware_benchmark\\resources.py": "2f4287e21c1556f741df797f7ffe6682396b3d7f7e5f146e307d532d573cf999",
+            "reproduction_binary\\inputs\\initial_maps.npz": "fe51245493fa31dda4228dfc0089c0c17f1548a9e86b444addff748ad5a7a1a9",
+            "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+            "main_training_wide_cnn2\\BASELINE.json": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383",
+            "main_training_wide_cnn2\\pcgrl_runtime_io.py": "5187ab1e607e3e48a0a2d7b828854f55228d02ccb12a3bfa396878a3e0efeab9",
+            "main_training_wide_cnn2\\pcgrl_config.py": "62554758995e7aa082c223bed0da75628770fcfabcec8f0d423e85e87b10f17d",
+            "main_training_wide_cnn2\\pcgrl_checkpoint.py": "7537ade96e7ba2ea578bcc9a9269654d17411012eb227eacef32b7d03a20e9a9",
+            "main_training_wide_cnn2\\pcgrl_development.py": "8ee05ea2d4d572c4f391d0e03c3a12a9e651aefb1c423f3cbe6c5603bce34081",
+            "main_training_wide_cnn2\\train_run.py": "c89d9ffa46b43b3002e94a18599dd8ee2eec8f2ed8b22ef54a6bb4d68181c324",
+            "main_training_wide_cnn2\\wide_cnn2.py": "fcf483ac72ae42a211584ac22ade9560c750447adbad2e3af6288bf539cb2287",
+            "main_training_wide_cnn2\\pcgrl_engine.py": "f4705a29f8593a942848d7a8280b595eb834a8fb11e07678473caa3f6b6f8f48"
+          },
+          "python": "3.11.3",
+          "versions": {
+            "torch": "2.13.0+cu126",
+            "numpy": "2.4.6",
+            "gymnasium": "1.4.0",
+            "stable-baselines3": "2.9.2"
+          }
+        },
+        "adam": {
+          "eps": 1e-05,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0
+        },
+        "supervisor_exit_code": 0
+      }
+    }
+  ]
+}

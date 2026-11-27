@@ -1,0 +1,17 @@
+{
+  "verified_utc": "2026-11-13T12:45:39.577503+00:00",
+  "status_output": "wide_seed_42 RUNNING steps=531200 committed=512000 learner_pid=30796 session=.\\main_training_wide_cnn2\\campaigns\\wide_cnn2_20m\\wide_seed_42\\sessions\\20261113T123858_4d5827210b\nwide_seed_1042 QUEUED committed=0\nwide_seed_2042 QUEUED committed=0\nsupervisor_active=True pid=29996 log=.\\main_training_wide_cnn2\\campaigns\\wide_cnn2_20m\\supervisors\\20261113T123854_8332542325\\supervisor.log\n",
+  "learner_pid": 30796,
+  "supervisor_pid": 29996,
+  "session": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/sessions/20261113T123858_4d5827210b",
+  "last_checkpoint_verified": "main_training_wide_cnn2/campaigns/wide_cnn2_20m/wide_seed_42/checkpoints/step_0000512000_20261113T124525_9094373018",
+  "committed_step": 512000,
+  "checkpoint_integrity": true,
+  "fresh_start": true,
+  "console_tail": [
+    "update=80 timesteps=512000 loss=23.486511 fps=1401.3",
+    "update=81 timesteps=518400 loss=18.454660 fps=1622.1",
+    "update=82 timesteps=524800 loss=17.980438 fps=1538.4",
+    "update=83 timesteps=531200 loss=16.750261 fps=1404.4"
+  ]
+}

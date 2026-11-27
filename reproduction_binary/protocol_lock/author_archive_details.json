@@ -1,0 +1,2188 @@
+[
+  {
+    "archive": "gym-pcgrl\\models\\binary\\narrow\\model_1.pkl",
+    "metadata_scalars": {
+      "gamma": 0.99,
+      "n_steps": 128,
+      "vf_coef": 0.5,
+      "ent_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "lam": 0.95,
+      "nminibatches": 4,
+      "noptepochs": 4,
+      "cliprange_vf": 0.2,
+      "verbose": 1,
+      "n_envs": 50,
+      "_vectorize_action": false
+    },
+    "observation_space": {
+      "shape": [
+        28,
+        28,
+        1
+      ],
+      "dtype": "float32",
+      "low_min": 0.0,
+      "high_max": 1.0
+    },
+    "action_space": {
+      "n": 3
+    },
+    "parameter_shapes": {
+      "model/c1/w:0": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "model/c1/b:0": [
+        1,
+        32,
+        1,
+        1
+      ],
+      "model/c2/w:0": [
+        3,
+        3,
+        32,
+        64
+      ],
+      "model/c2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c3/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c3/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/fc1/w:0": [
+        1024,
+        512
+      ],
+      "model/fc1/b:0": [
+        512
+      ],
+      "model/vf/w:0": [
+        512,
+        1
+      ],
+      "model/vf/b:0": [
+        1
+      ],
+      "model/pi/w:0": [
+        512,
+        3
+      ],
+      "model/pi/b:0": [
+        3
+      ],
+      "model/q/w:0": [
+        512,
+        3
+      ],
+      "model/q/b:0": [
+        3
+      ]
+    },
+    "learning_rate_static_literals": {
+      "floats": [
+        0.00025
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/envs/pcgrl/lib/python3.7/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "annotations",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "clip_static_literals": {
+      "floats": [
+        0.2
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/envs/pcgrl/lib/python3.7/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "annotations",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "policy_static_strings": [
+      "cloudpickle.cloudpickle",
+      "_rehydrate_skeleton_class",
+      "_make_skeleton_class",
+      "abc",
+      "ABCMeta",
+      "CustomPolicy",
+      "stable_baselines.common.policies",
+      "FeedForwardPolicy",
+      "__doc__",
+      "__slots__",
+      "3abb639b11db43838e4ffa81087a23ea",
+      "__module__",
+      "__main__",
+      "__init__",
+      "_fill_function",
+      "_make_skel_func",
+      "_builtin_type",
+      "CodeType",
+      "cnn",
+      "cnn_extractor",
+      "feature_extraction",
+      "super",
+      "Cnn",
+      "self",
+      "args",
+      "kwargs",
+      "train.py",
+      "__class__",
+      "__package__",
+      "__name__",
+      "__file__",
+      "train.py",
+      "globals",
+      "c1",
+      "n_filters",
+      "filter_size",
+      "stride",
+      "init_scale",
+      "c2",
+      "c3",
+      "fc1",
+      "n_hidden",
+      "tf",
+      "nn",
+      "relu",
+      "conv",
+      "np",
+      "sqrt",
+      "conv_to_fc",
+      "linear",
+      "image",
+      "activ",
+      "layer_1",
+      "layer_2",
+      "layer_3",
+      "subimport",
+      "numpy",
+      "tensorflow.python.util.module_wrapper",
+      "TFModuleWrapper",
+      "tensorflow",
+      "stable_baselines.a2c.utils",
+      "defaults",
+      "dict",
+      "closure_values",
+      "module",
+      "name",
+      "doc",
+      "_cloudpickle_submodules",
+      "annotations",
+      "qualname",
+      "kwdefaults",
+      "CustomPolicy.__init__",
+      "__abstractmethods__",
+      "_abc_impl"
+    ],
+    "policy_kwargs": {},
+    "policy_unpickled_or_executed": false
+  },
+  {
+    "archive": "gym-pcgrl\\models\\binary\\narrow\\model_2.pkl",
+    "metadata_scalars": {
+      "gamma": 0.99,
+      "n_steps": 128,
+      "vf_coef": 0.5,
+      "ent_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "lam": 0.95,
+      "nminibatches": 4,
+      "noptepochs": 4,
+      "cliprange_vf": 0.2,
+      "verbose": 1,
+      "n_envs": 50,
+      "_vectorize_action": false
+    },
+    "observation_space": {
+      "shape": [
+        28,
+        28,
+        1
+      ],
+      "dtype": "float32",
+      "low_min": 0.0,
+      "high_max": 1.0
+    },
+    "action_space": {
+      "n": 3
+    },
+    "parameter_shapes": {
+      "model/c1/w:0": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "model/c1/b:0": [
+        1,
+        32,
+        1,
+        1
+      ],
+      "model/c2/w:0": [
+        3,
+        3,
+        32,
+        64
+      ],
+      "model/c2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c3/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c3/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/fc1/w:0": [
+        1024,
+        512
+      ],
+      "model/fc1/b:0": [
+        512
+      ],
+      "model/vf/w:0": [
+        512,
+        1
+      ],
+      "model/vf/b:0": [
+        1
+      ],
+      "model/pi/w:0": [
+        512,
+        3
+      ],
+      "model/pi/b:0": [
+        3
+      ],
+      "model/q/w:0": [
+        512,
+        3
+      ],
+      "model/q/b:0": [
+        3
+      ]
+    },
+    "learning_rate_static_literals": {
+      "floats": [
+        0.00025
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/envs/pcgrl/lib/python3.7/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "annotations",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "clip_static_literals": {
+      "floats": [
+        0.2
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/envs/pcgrl/lib/python3.7/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "annotations",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "policy_static_strings": [
+      "cloudpickle.cloudpickle",
+      "_rehydrate_skeleton_class",
+      "_make_skeleton_class",
+      "abc",
+      "ABCMeta",
+      "CustomPolicy",
+      "stable_baselines.common.policies",
+      "FeedForwardPolicy",
+      "__doc__",
+      "__slots__",
+      "949456db83e14793bb989566e69bf400",
+      "__module__",
+      "__main__",
+      "__init__",
+      "_fill_function",
+      "_make_skel_func",
+      "_builtin_type",
+      "CodeType",
+      "cnn",
+      "cnn_extractor",
+      "feature_extraction",
+      "super",
+      "Cnn",
+      "self",
+      "args",
+      "kwargs",
+      "train.py",
+      "__class__",
+      "__package__",
+      "__name__",
+      "__file__",
+      "train.py",
+      "globals",
+      "c1",
+      "n_filters",
+      "filter_size",
+      "stride",
+      "init_scale",
+      "c2",
+      "c3",
+      "fc1",
+      "n_hidden",
+      "tf",
+      "nn",
+      "relu",
+      "conv",
+      "np",
+      "sqrt",
+      "conv_to_fc",
+      "linear",
+      "image",
+      "activ",
+      "layer_1",
+      "layer_2",
+      "layer_3",
+      "tensorflow.python.util.module_wrapper",
+      "TFModuleWrapper",
+      "tensorflow",
+      "subimport",
+      "numpy",
+      "stable_baselines.a2c.utils",
+      "defaults",
+      "dict",
+      "closure_values",
+      "module",
+      "name",
+      "doc",
+      "_cloudpickle_submodules",
+      "annotations",
+      "qualname",
+      "kwdefaults",
+      "CustomPolicy.__init__",
+      "__abstractmethods__",
+      "_abc_impl"
+    ],
+    "policy_kwargs": {},
+    "policy_unpickled_or_executed": false
+  },
+  {
+    "archive": "gym-pcgrl\\models\\binary\\narrow\\model_3.pkl",
+    "metadata_scalars": {
+      "gamma": 0.99,
+      "n_steps": 128,
+      "vf_coef": 0.5,
+      "ent_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "lam": 0.95,
+      "nminibatches": 4,
+      "noptepochs": 4,
+      "cliprange_vf": 0.2,
+      "verbose": 1,
+      "n_envs": 50,
+      "_vectorize_action": false
+    },
+    "observation_space": {
+      "shape": [
+        28,
+        28,
+        1
+      ],
+      "dtype": "float32",
+      "low_min": 0.0,
+      "high_max": 1.0
+    },
+    "action_space": {
+      "n": 3
+    },
+    "parameter_shapes": {
+      "model/c1/w:0": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "model/c1/b:0": [
+        1,
+        32,
+        1,
+        1
+      ],
+      "model/c2/w:0": [
+        3,
+        3,
+        32,
+        64
+      ],
+      "model/c2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c3/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c3/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/fc1/w:0": [
+        1024,
+        512
+      ],
+      "model/fc1/b:0": [
+        512
+      ],
+      "model/vf/w:0": [
+        512,
+        1
+      ],
+      "model/vf/b:0": [
+        1
+      ],
+      "model/pi/w:0": [
+        512,
+        3
+      ],
+      "model/pi/b:0": [
+        3
+      ],
+      "model/q/w:0": [
+        512,
+        3
+      ],
+      "model/q/b:0": [
+        3
+      ]
+    },
+    "learning_rate_static_literals": {
+      "floats": [
+        0.00025
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/envs/pcgrl/lib/python3.7/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "annotations",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "clip_static_literals": {
+      "floats": [
+        0.2
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/envs/pcgrl/lib/python3.7/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "annotations",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "policy_static_strings": [
+      "cloudpickle.cloudpickle",
+      "_rehydrate_skeleton_class",
+      "_make_skeleton_class",
+      "abc",
+      "ABCMeta",
+      "CustomPolicy",
+      "stable_baselines.common.policies",
+      "FeedForwardPolicy",
+      "__doc__",
+      "__slots__",
+      "42d22dfafeb14048bd65c0422e06e81f",
+      "__module__",
+      "__main__",
+      "__init__",
+      "_fill_function",
+      "_make_skel_func",
+      "_builtin_type",
+      "CodeType",
+      "cnn",
+      "cnn_extractor",
+      "feature_extraction",
+      "super",
+      "Cnn",
+      "self",
+      "args",
+      "kwargs",
+      "train.py",
+      "__class__",
+      "__package__",
+      "__name__",
+      "__file__",
+      "train.py",
+      "globals",
+      "c1",
+      "n_filters",
+      "filter_size",
+      "stride",
+      "init_scale",
+      "c2",
+      "c3",
+      "fc1",
+      "n_hidden",
+      "tf",
+      "nn",
+      "relu",
+      "conv",
+      "np",
+      "sqrt",
+      "conv_to_fc",
+      "linear",
+      "image",
+      "activ",
+      "layer_1",
+      "layer_2",
+      "layer_3",
+      "stable_baselines.a2c.utils",
+      "subimport",
+      "numpy",
+      "tensorflow.python.util.module_wrapper",
+      "TFModuleWrapper",
+      "tensorflow",
+      "defaults",
+      "dict",
+      "closure_values",
+      "module",
+      "name",
+      "doc",
+      "_cloudpickle_submodules",
+      "annotations",
+      "qualname",
+      "kwdefaults",
+      "CustomPolicy.__init__",
+      "__abstractmethods__",
+      "_abc_impl"
+    ],
+    "policy_kwargs": {},
+    "policy_unpickled_or_executed": false
+  },
+  {
+    "archive": "gym-pcgrl\\models\\binary\\turtle\\model_1.pkl",
+    "metadata_scalars": {
+      "gamma": 0.99,
+      "n_steps": 128,
+      "vf_coef": 0.5,
+      "ent_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "lam": 0.95,
+      "nminibatches": 4,
+      "noptepochs": 4,
+      "cliprange_vf": 0.2,
+      "verbose": 1,
+      "n_envs": 50,
+      "_vectorize_action": false
+    },
+    "observation_space": {
+      "shape": [
+        28,
+        28,
+        1
+      ],
+      "dtype": "float32",
+      "low_min": 0.0,
+      "high_max": 1.0
+    },
+    "action_space": {
+      "n": 6
+    },
+    "parameter_shapes": {
+      "model/c1/w:0": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "model/c1/b:0": [
+        1,
+        32,
+        1,
+        1
+      ],
+      "model/c2/w:0": [
+        3,
+        3,
+        32,
+        64
+      ],
+      "model/c2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c3/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c3/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/fc1/w:0": [
+        1024,
+        512
+      ],
+      "model/fc1/b:0": [
+        512
+      ],
+      "model/vf/w:0": [
+        512,
+        1
+      ],
+      "model/vf/b:0": [
+        1
+      ],
+      "model/pi/w:0": [
+        512,
+        6
+      ],
+      "model/pi/b:0": [
+        6
+      ],
+      "model/q/w:0": [
+        512,
+        6
+      ],
+      "model/q/b:0": [
+        6
+      ]
+    },
+    "learning_rate_static_literals": {
+      "floats": [
+        0.00025
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/lib/python3.6/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "clip_static_literals": {
+      "floats": [
+        0.2
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/lib/python3.6/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "policy_static_strings": [
+      "cloudpickle.cloudpickle",
+      "_rehydrate_skeleton_class",
+      "_make_skeleton_class",
+      "abc",
+      "ABCMeta",
+      "CustomPolicy",
+      "stable_baselines.common.policies",
+      "FeedForwardPolicy",
+      "__doc__",
+      "c71396ad398e4fc49483687727633084",
+      "__module__",
+      "__main__",
+      "__init__",
+      "_fill_function",
+      "_make_skel_func",
+      "_builtin_type",
+      "CodeType",
+      "cnn",
+      "cnn_extractor",
+      "feature_extraction",
+      "super",
+      "Cnn",
+      "self",
+      "args",
+      "kwargs",
+      "train.py",
+      "__class__",
+      "__package__",
+      "__name__",
+      "__file__",
+      "train.py",
+      "globals",
+      "c1",
+      "n_filters",
+      "filter_size",
+      "stride",
+      "init_scale",
+      "c2",
+      "c3",
+      "fc1",
+      "n_hidden",
+      "tf",
+      "nn",
+      "relu",
+      "conv",
+      "np",
+      "sqrt",
+      "conv_to_fc",
+      "linear",
+      "image",
+      "activ",
+      "layer_1",
+      "layer_2",
+      "layer_3",
+      "subimport",
+      "numpy",
+      "stable_baselines.a2c.utils",
+      "tensorflow.python.util.module_wrapper",
+      "TFModuleWrapper",
+      "tensorflow",
+      "defaults",
+      "dict",
+      "closure_values",
+      "module",
+      "name",
+      "doc",
+      "_cloudpickle_submodules",
+      "qualname",
+      "kwdefaults",
+      "CustomPolicy.__init__",
+      "_abc_registry",
+      "_weakrefset",
+      "WeakSet",
+      "_abc_cache",
+      "_abc_negative_cache"
+    ],
+    "policy_kwargs": {},
+    "policy_unpickled_or_executed": false
+  },
+  {
+    "archive": "gym-pcgrl\\models\\binary\\turtle\\model_2.pkl",
+    "metadata_scalars": {
+      "gamma": 0.99,
+      "n_steps": 128,
+      "vf_coef": 0.5,
+      "ent_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "lam": 0.95,
+      "nminibatches": 4,
+      "noptepochs": 4,
+      "cliprange_vf": 0.2,
+      "verbose": 1,
+      "n_envs": 50,
+      "_vectorize_action": false
+    },
+    "observation_space": {
+      "shape": [
+        28,
+        28,
+        1
+      ],
+      "dtype": "float32",
+      "low_min": 0.0,
+      "high_max": 1.0
+    },
+    "action_space": {
+      "n": 6
+    },
+    "parameter_shapes": {
+      "model/c1/w:0": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "model/c1/b:0": [
+        1,
+        32,
+        1,
+        1
+      ],
+      "model/c2/w:0": [
+        3,
+        3,
+        32,
+        64
+      ],
+      "model/c2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c3/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c3/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/fc1/w:0": [
+        1024,
+        512
+      ],
+      "model/fc1/b:0": [
+        512
+      ],
+      "model/vf/w:0": [
+        512,
+        1
+      ],
+      "model/vf/b:0": [
+        1
+      ],
+      "model/pi/w:0": [
+        512,
+        6
+      ],
+      "model/pi/b:0": [
+        6
+      ],
+      "model/q/w:0": [
+        512,
+        6
+      ],
+      "model/q/b:0": [
+        6
+      ]
+    },
+    "learning_rate_static_literals": {
+      "floats": [
+        0.00025
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/lib/python3.6/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "clip_static_literals": {
+      "floats": [
+        0.2
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/lib/python3.6/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "policy_static_strings": [
+      "cloudpickle.cloudpickle",
+      "_rehydrate_skeleton_class",
+      "_make_skeleton_class",
+      "abc",
+      "ABCMeta",
+      "CustomPolicy",
+      "stable_baselines.common.policies",
+      "FeedForwardPolicy",
+      "__doc__",
+      "cf4d43a33e9f4d0f836ec8915048782a",
+      "__module__",
+      "__main__",
+      "__init__",
+      "_fill_function",
+      "_make_skel_func",
+      "_builtin_type",
+      "CodeType",
+      "cnn",
+      "cnn_extractor",
+      "feature_extraction",
+      "super",
+      "Cnn",
+      "self",
+      "args",
+      "kwargs",
+      "train.py",
+      "__class__",
+      "__package__",
+      "__name__",
+      "__file__",
+      "train.py",
+      "globals",
+      "c1",
+      "n_filters",
+      "filter_size",
+      "stride",
+      "init_scale",
+      "c2",
+      "c3",
+      "fc1",
+      "n_hidden",
+      "tf",
+      "nn",
+      "relu",
+      "conv",
+      "np",
+      "sqrt",
+      "conv_to_fc",
+      "linear",
+      "image",
+      "activ",
+      "layer_1",
+      "layer_2",
+      "layer_3",
+      "tensorflow.python.util.module_wrapper",
+      "TFModuleWrapper",
+      "tensorflow",
+      "subimport",
+      "numpy",
+      "stable_baselines.a2c.utils",
+      "defaults",
+      "dict",
+      "closure_values",
+      "module",
+      "name",
+      "doc",
+      "_cloudpickle_submodules",
+      "qualname",
+      "kwdefaults",
+      "CustomPolicy.__init__",
+      "_abc_registry",
+      "_weakrefset",
+      "WeakSet",
+      "_abc_cache",
+      "_abc_negative_cache"
+    ],
+    "policy_kwargs": {},
+    "policy_unpickled_or_executed": false
+  },
+  {
+    "archive": "gym-pcgrl\\models\\binary\\turtle\\model_3.pkl",
+    "metadata_scalars": {
+      "gamma": 0.99,
+      "n_steps": 128,
+      "vf_coef": 0.5,
+      "ent_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "lam": 0.95,
+      "nminibatches": 4,
+      "noptepochs": 4,
+      "cliprange_vf": 0.2,
+      "verbose": 1,
+      "n_envs": 50,
+      "_vectorize_action": false
+    },
+    "observation_space": {
+      "shape": [
+        28,
+        28,
+        1
+      ],
+      "dtype": "float32",
+      "low_min": 0.0,
+      "high_max": 1.0
+    },
+    "action_space": {
+      "n": 6
+    },
+    "parameter_shapes": {
+      "model/c1/w:0": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "model/c1/b:0": [
+        1,
+        32,
+        1,
+        1
+      ],
+      "model/c2/w:0": [
+        3,
+        3,
+        32,
+        64
+      ],
+      "model/c2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c3/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c3/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/fc1/w:0": [
+        1024,
+        512
+      ],
+      "model/fc1/b:0": [
+        512
+      ],
+      "model/vf/w:0": [
+        512,
+        1
+      ],
+      "model/vf/b:0": [
+        1
+      ],
+      "model/pi/w:0": [
+        512,
+        6
+      ],
+      "model/pi/b:0": [
+        6
+      ],
+      "model/q/w:0": [
+        512,
+        6
+      ],
+      "model/q/b:0": [
+        6
+      ]
+    },
+    "learning_rate_static_literals": {
+      "floats": [
+        0.00025
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/lib/python3.6/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "clip_static_literals": {
+      "floats": [
+        0.2
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/lib/python3.6/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "policy_static_strings": [
+      "cloudpickle.cloudpickle",
+      "_rehydrate_skeleton_class",
+      "_make_skeleton_class",
+      "abc",
+      "ABCMeta",
+      "CustomPolicy",
+      "stable_baselines.common.policies",
+      "FeedForwardPolicy",
+      "__doc__",
+      "0e252049b6f048419318926c7e1d2fea",
+      "__module__",
+      "__main__",
+      "__init__",
+      "_fill_function",
+      "_make_skel_func",
+      "_builtin_type",
+      "CodeType",
+      "cnn",
+      "cnn_extractor",
+      "feature_extraction",
+      "super",
+      "Cnn",
+      "self",
+      "args",
+      "kwargs",
+      "train.py",
+      "__class__",
+      "__package__",
+      "__name__",
+      "__file__",
+      "train.py",
+      "globals",
+      "c1",
+      "n_filters",
+      "filter_size",
+      "stride",
+      "init_scale",
+      "c2",
+      "c3",
+      "fc1",
+      "n_hidden",
+      "tf",
+      "nn",
+      "relu",
+      "conv",
+      "np",
+      "sqrt",
+      "conv_to_fc",
+      "linear",
+      "image",
+      "activ",
+      "layer_1",
+      "layer_2",
+      "layer_3",
+      "tensorflow.python.util.module_wrapper",
+      "TFModuleWrapper",
+      "tensorflow",
+      "stable_baselines.a2c.utils",
+      "subimport",
+      "numpy",
+      "defaults",
+      "dict",
+      "closure_values",
+      "module",
+      "name",
+      "doc",
+      "_cloudpickle_submodules",
+      "qualname",
+      "kwdefaults",
+      "CustomPolicy.__init__",
+      "_abc_registry",
+      "_weakrefset",
+      "WeakSet",
+      "_abc_cache",
+      "_abc_negative_cache"
+    ],
+    "policy_kwargs": {},
+    "policy_unpickled_or_executed": false
+  },
+  {
+    "archive": "gym-pcgrl\\models\\binary\\wide\\model_1.pkl",
+    "metadata_scalars": {
+      "gamma": 0.99,
+      "n_steps": 128,
+      "vf_coef": 0.5,
+      "ent_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "lam": 0.95,
+      "nminibatches": 4,
+      "noptepochs": 4,
+      "cliprange_vf": 0.2,
+      "verbose": 1,
+      "n_envs": 100,
+      "n_cpu_tf_sess": null,
+      "seed": null,
+      "_vectorize_action": false
+    },
+    "observation_space": {
+      "shape": [
+        14,
+        14,
+        1
+      ],
+      "dtype": "float32",
+      "low_min": 0.0,
+      "high_max": 1.0
+    },
+    "action_space": {
+      "n": 392
+    },
+    "parameter_shapes": {
+      "model/c1/w:0": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "model/c1/b:0": [
+        1,
+        32,
+        1,
+        1
+      ],
+      "model/c2/w:0": [
+        3,
+        3,
+        32,
+        64
+      ],
+      "model/c2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c3/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c3/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c4/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c4/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c5/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c5/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c6/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c6/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c7/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c7/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c8/w:0": [
+        3,
+        3,
+        64,
+        2
+      ],
+      "model/c8/b:0": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "model/v1/w:0": [
+        3,
+        3,
+        2,
+        64
+      ],
+      "model/v1/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/v2/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/v2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/v4/w:0": [
+        1,
+        1,
+        64,
+        64
+      ],
+      "model/v4/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/vf/w:0": [
+        256,
+        1
+      ],
+      "model/vf/b:0": [
+        1
+      ]
+    },
+    "learning_rate_static_literals": {
+      "floats": [
+        0.00025
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/sme/stable-baselines/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "/home/sme/stable-baselines/stable_baselines/ppo2/ppo2.py",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "clip_static_literals": {
+      "floats": [
+        0.2
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/sme/stable-baselines/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "/home/sme/stable-baselines/stable_baselines/ppo2/ppo2.py",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "policy_static_strings": [
+      "model",
+      "FullyConvPolicy"
+    ],
+    "policy_kwargs": {},
+    "policy_unpickled_or_executed": false
+  },
+  {
+    "archive": "gym-pcgrl\\models\\binary\\wide\\model_2.pkl",
+    "metadata_scalars": {
+      "gamma": 0.99,
+      "n_steps": 128,
+      "vf_coef": 0.5,
+      "ent_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "lam": 0.95,
+      "nminibatches": 4,
+      "noptepochs": 4,
+      "cliprange_vf": 0.2,
+      "verbose": 1,
+      "n_envs": 100,
+      "n_cpu_tf_sess": null,
+      "seed": null,
+      "_vectorize_action": false
+    },
+    "observation_space": {
+      "shape": [
+        14,
+        14,
+        1
+      ],
+      "dtype": "float32",
+      "low_min": 0.0,
+      "high_max": 1.0
+    },
+    "action_space": {
+      "n": 392
+    },
+    "parameter_shapes": {
+      "model/c1/w:0": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "model/c1/b:0": [
+        1,
+        32,
+        1,
+        1
+      ],
+      "model/c2/w:0": [
+        3,
+        3,
+        32,
+        64
+      ],
+      "model/c2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c3/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c3/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c4/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c4/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c5/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c5/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c6/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c6/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c7/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c7/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c8/w:0": [
+        3,
+        3,
+        64,
+        2
+      ],
+      "model/c8/b:0": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "model/v1/w:0": [
+        3,
+        3,
+        2,
+        64
+      ],
+      "model/v1/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/v2/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/v2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/v4/w:0": [
+        1,
+        1,
+        64,
+        64
+      ],
+      "model/v4/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/vf/w:0": [
+        256,
+        1
+      ],
+      "model/vf/b:0": [
+        1
+      ]
+    },
+    "learning_rate_static_literals": {
+      "floats": [
+        0.00025
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/sme/stable-baselines/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "/home/sme/stable-baselines/stable_baselines/ppo2/ppo2.py",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "clip_static_literals": {
+      "floats": [
+        0.2
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/sme/stable-baselines/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "/home/sme/stable-baselines/stable_baselines/ppo2/ppo2.py",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "policy_static_strings": [
+      "model",
+      "FullyConvPolicy"
+    ],
+    "policy_kwargs": {},
+    "policy_unpickled_or_executed": false
+  },
+  {
+    "archive": "gym-pcgrl\\models\\binary\\wide\\model_3.pkl",
+    "metadata_scalars": {
+      "gamma": 0.99,
+      "n_steps": 128,
+      "vf_coef": 0.5,
+      "ent_coef": 0.01,
+      "max_grad_norm": 0.5,
+      "lam": 0.95,
+      "nminibatches": 4,
+      "noptepochs": 4,
+      "cliprange_vf": 0.2,
+      "verbose": 1,
+      "n_envs": 50,
+      "_vectorize_action": false
+    },
+    "observation_space": {
+      "shape": [
+        14,
+        14,
+        1
+      ],
+      "dtype": "float32",
+      "low_min": 0.0,
+      "high_max": 1.0
+    },
+    "action_space": {
+      "n": 392
+    },
+    "parameter_shapes": {
+      "model/c1/w:0": [
+        3,
+        3,
+        1,
+        32
+      ],
+      "model/c1/b:0": [
+        1,
+        32,
+        1,
+        1
+      ],
+      "model/c2/w:0": [
+        3,
+        3,
+        32,
+        64
+      ],
+      "model/c2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c3/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c3/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c4/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c4/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c5/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c5/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c6/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c6/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c7/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/c7/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/c8/w:0": [
+        3,
+        3,
+        64,
+        2
+      ],
+      "model/c8/b:0": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "model/v1/w:0": [
+        3,
+        3,
+        2,
+        64
+      ],
+      "model/v1/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/v2/w:0": [
+        3,
+        3,
+        64,
+        64
+      ],
+      "model/v2/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/v4/w:0": [
+        1,
+        1,
+        64,
+        64
+      ],
+      "model/v4/b:0": [
+        1,
+        64,
+        1,
+        1
+      ],
+      "model/vf/w:0": [
+        256,
+        1
+      ],
+      "model/vf/b:0": [
+        1
+      ]
+    },
+    "learning_rate_static_literals": {
+      "floats": [
+        0.00025
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/lib/python3.6/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "clip_static_literals": {
+      "floats": [
+        0.2
+      ],
+      "strings": [
+        "cloudpickle.cloudpickle",
+        "_fill_function",
+        "_make_skel_func",
+        "_builtin_type",
+        "CodeType",
+        "_",
+        "/home/jupyter/anaconda3/lib/python3.6/site-packages/stable_baselines/ppo2/ppo2.py",
+        "func",
+        "val",
+        "__package__",
+        "stable_baselines.ppo2",
+        "__name__",
+        "stable_baselines.ppo2.ppo2",
+        "__file__",
+        "globals",
+        "defaults",
+        "dict",
+        "closure_values",
+        "module",
+        "name",
+        "doc",
+        "_cloudpickle_submodules",
+        "qualname",
+        "constfn.<locals>.func",
+        "kwdefaults"
+      ],
+      "executed": false
+    },
+    "policy_static_strings": [
+      "model",
+      "FullyConvPolicy"
+    ],
+    "policy_kwargs": {},
+    "policy_unpickled_or_executed": false
+  }
+]

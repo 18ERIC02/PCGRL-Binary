@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "validation": "main_training_wide_cnn2/validation/20261113T123337_81a2dc27d6",
+  "fingerprint": {
+    "files": {
+      "reproduction_binary\\environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+      "reproduction_binary\\policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+      "reproduction_binary\\ported\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reproduction_binary\\ported\\binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+      "reproduction_binary\\ported\\helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+      "reproduction_binary\\ported\\narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+      "reproduction_binary\\ported\\pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+      "reproduction_binary\\ported\\problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+      "reproduction_binary\\ported\\representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+      "reproduction_binary\\ported\\turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+      "reproduction_binary\\ported\\wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+      "hardware_benchmark\\resources.py": "2f4287e21c1556f741df797f7ffe6682396b3d7f7e5f146e307d532d573cf999",
+      "reproduction_binary\\inputs\\initial_maps.npz": "fe51245493fa31dda4228dfc0089c0c17f1548a9e86b444addff748ad5a7a1a9",
+      "reproduction_binary\\protocol_lock\\locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+      "main_training_wide_cnn2\\BASELINE.json": "608a7f03fffafbb13fa6408e5400943e20ec36e269d15efac14089955e49c383",
+      "main_training_wide_cnn2\\pcgrl_runtime_io.py": "5187ab1e607e3e48a0a2d7b828854f55228d02ccb12a3bfa396878a3e0efeab9",
+      "main_training_wide_cnn2\\pcgrl_config.py": "62554758995e7aa082c223bed0da75628770fcfabcec8f0d423e85e87b10f17d",
+      "main_training_wide_cnn2\\pcgrl_checkpoint.py": "7537ade96e7ba2ea578bcc9a9269654d17411012eb227eacef32b7d03a20e9a9",
+      "main_training_wide_cnn2\\pcgrl_development.py": "8ee05ea2d4d572c4f391d0e03c3a12a9e651aefb1c423f3cbe6c5603bce34081",
+      "main_training_wide_cnn2\\train_run.py": "c89d9ffa46b43b3002e94a18599dd8ee2eec8f2ed8b22ef54a6bb4d68181c324",
+      "main_training_wide_cnn2\\wide_cnn2.py": "fcf483ac72ae42a211584ac22ade9560c750447adbad2e3af6288bf539cb2287",
+      "main_training_wide_cnn2\\pcgrl_engine.py": "f4705a29f8593a942848d7a8280b595eb834a8fb11e07678473caa3f6b6f8f48"
+    },
+    "python": "3.11.3",
+    "versions": {
+      "torch": "2.13.0+cu126",
+      "numpy": "2.4.6",
+      "gymnasium": "1.4.0",
+      "stable-baselines3": "2.9.2"
+    }
+  },
+  "launcher_sha256": "b238064f3af2b37f020f6440380f02c9c5a3a056d1e47a31d6459be0fbe62f9d",
+  "preflight_minimum_bytes": {
+    "available_ram": 2638946304,
+    "commit_headroom": 4987027456,
+    "cuda_free": 1082130432.0,
+    "disk_free": 10737418240
+  },
+  "benchmark": {
+    "workload": "50 DummyVecEnv, 128 steps/environment, 1600 minibatch, 4 epochs, CUDA",
+    "updates": 8,
+    "transitions": 51200,
+    "rollout_and_update_seconds": 59.2483143999998,
+    "fps_rollout_and_update": 864.1596055262658,
+    "fps_excluding_init": 853.578685990831,
+    "hours_per_run": 6.6647504000000275,
+    "hours_three_runs": 19.994251200000082,
+    "rss_peak_bytes": 1625686016,
+    "private_commit_peak_bytes": 2571108352,
+    "available_ram_min_bytes": 1742147584,
+    "commit_headroom_min_bytes": 7535312896,
+    "cuda_allocated_peak_bytes": 232398336,
+    "cuda_reserved_peak_bytes": 392167424,
+    "gpu_total_used_peak_mib": 957.0,
+    "gpu_free_min_bytes": 3123707904.0,
+    "starting_resources": {
+      "available_ram": 3307352064,
+      "commit_headroom": 10062356480,
+      "cuda_free": 3668967424,
+      "disk_free": 805901848576
+    },
+    "continuous_session": "main_training_wide_cnn2/validation/20261113T123337_81a2dc27d6/continuous/sessions/20261113T123351_ae8195e90f"
+  },
+  "resume": {
+    "processes": [
+      31612,
+      31472,
+      18352
+    ],
+    "restored_boundary_bitwise": true,
+    "final_state_bitwise": {
+      "weights": true,
+      "optimizer": true,
+      "rng": true,
+      "environment": true,
+      "model_runtime": true,
+      "trainer": true,
+      "timesteps": true,
+      "epochs": true,
+      "optimizer_steps": true
+    },
+    "equal_updates": true,
+    "stop_reason": "safe_stop",
+    "stop_step": 12800,
+    "final_step": 51200,
+    "final_optimizer_steps": 128
+  },
+  "checkpoint_checksum_rejection": true,
+  "duplicate_learner_and_supervisor_rejected": true,
+  "baseline_hashes_unchanged": 50,
+  "background_preflight_evidence": "validation/preflight_cuda_fallback.log"
+}

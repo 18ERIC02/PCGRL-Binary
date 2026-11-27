@@ -1,0 +1,410 @@
+{
+  "reference_runs": [
+    {
+      "seed": 42,
+      "timesteps": 10240000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 42,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 10240000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          10240000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 10.24M budget; reference protocol remains unchanged"
+      },
+      "adam": {
+        "eps": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0
+      },
+      "versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      },
+      "terminal": "main_training\\campaigns\\binary_10m_v1\\wide_seed_42\\checkpoints\\step_0010240000_20261110T214740_fc23c5a226"
+    },
+    {
+      "seed": 1042,
+      "timesteps": 10240000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 1042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 10240000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          10240000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 10.24M budget; reference protocol remains unchanged"
+      },
+      "adam": {
+        "eps": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0
+      },
+      "versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      },
+      "terminal": "main_training\\campaigns\\binary_10m_v1\\wide_seed_1042\\checkpoints\\step_0010240000_20261111T021303_ac0b2db8e4"
+    },
+    {
+      "seed": 2042,
+      "timesteps": 10240000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 2042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 10240000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          10240000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 10.24M budget; reference protocol remains unchanged"
+      },
+      "adam": {
+        "eps": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0
+      },
+      "versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      },
+      "terminal": "main_training\\campaigns\\binary_10m_v1\\wide_seed_2042\\checkpoints\\step_0010240000_20261111T064305_1d59f4fb4b"
+    },
+    {
+      "seed": 42,
+      "timesteps": 20480000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 42,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 20480000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+      },
+      "adam": {
+        "eps": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0
+      },
+      "versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      },
+      "terminal": "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_42\\checkpoints\\step_0020480000_20261112T141917_bc627f3e29"
+    },
+    {
+      "seed": 1042,
+      "timesteps": 20480000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 1042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 20480000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+      },
+      "adam": {
+        "eps": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0
+      },
+      "versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      },
+      "terminal": "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_1042\\checkpoints\\step_0020480000_20261112T191747_982e6e5e00"
+    },
+    {
+      "seed": 2042,
+      "timesteps": 20480000,
+      "config": {
+        "schema": 1,
+        "representation": "wide",
+        "seed": 2042,
+        "runtime": "DummyVecEnv",
+        "n_envs": 50,
+        "device": "cuda",
+        "policy": "PCGRLCNNPolicy",
+        "variant": "snapshot",
+        "budget": 20480000,
+        "checkpoint_interval": 256000,
+        "review_steps": [
+          1024000,
+          20480000
+        ],
+        "ppo": {
+          "n_steps": 128,
+          "batch_size": 1600,
+          "n_epochs": 4,
+          "learning_rate": 0.00025,
+          "gamma": 0.99,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.01,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "clip_range": 0.2,
+          "clip_range_vf": 0.2,
+          "normalize_advantage": true,
+          "target_kl": null,
+          "use_sde": false
+        },
+        "base_protocol_sha256": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+        "runtime_budget_delta": "Explicit selected Dummy50/CUDA and 20.48M budget; reference protocol remains unchanged"
+      },
+      "adam": {
+        "eps": 1e-05,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0
+      },
+      "versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.4.6",
+        "gymnasium": "1.4.0",
+        "stable-baselines3": "2.9.2"
+      },
+      "terminal": "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_2042\\checkpoints\\step_0020480000_20261113T000600_5826f48557"
+    }
+  ],
+  "files_sha256": {
+    "main_training\\pcgrl_engine.py": "cda1ff0bdd46ec8882b6bc9f8a8eb94f5d5dbc585653580aea633bb92713d761",
+    "main_training\\pcgrl_config.py": "17b5b245f2a4840e8d4d740343b45339ac429d9ec4803c8f0d69a6a9258d1f01",
+    "main_training\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f",
+    "reproduction_binary/environment.py": "dce881a6c984c15d41a50a9d5fe0e585eefced24416a8d6248bee2b3e5af108d",
+    "reproduction_binary/policies.py": "52a84ab07f60c4f24b4ae1bb5a83d0392e01f227b8dc600da8ea9913f168b37c",
+    "reproduction_binary/protocol_lock/locked_protocol.json": "4839ba5a9e0771eaceda47392e74bd441ec965702a9393040be29db952dc460a",
+    "reproduction_binary/ported/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reproduction_binary/ported/binary_prob.py": "5997455633a1ea016f42726efbe605ade1ba7b9d40acfd9a10a3d6a3eb7cbe6e",
+    "reproduction_binary/ported/helper.py": "2ea8a294b3cf47bcdd5fb3aa0b6d03a41da99c88d79af4820833c81c9299a34d",
+    "reproduction_binary/ported/narrow_rep.py": "b00b7312e674040fa9c8074371a3a0c35fdcc7b36bd2369c905d4d6f80310af4",
+    "reproduction_binary/ported/pcgrl_env.py": "415c6555622dde7b91b59d6d9b670305b6fc76fa0d4992b1dedf8284288c45a3",
+    "reproduction_binary/ported/problem.py": "8d87beaaeeac1e103723ef575d95c551a1422f93ccead402dc7c8ed0d9ddb8bc",
+    "reproduction_binary/ported/representation.py": "3801abb777429c1cad799523fcc10ac61693ad33bcfee5de37b81cb095f894ee",
+    "reproduction_binary/ported/turtle_rep.py": "54b8be22f8cbc45f6f6b7fb595669313a1c8da4d38867eab83a03f0fd0cb6811",
+    "reproduction_binary/ported/wide_rep.py": "f582de3108ebfe934099ab09d3efb9df4b6d56ae0a3f9dee27f6ff745a823a7a",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_42\\run.json": "2a99cdf2c3994900c040f639878fc7215bba3ebe9d9ce4a783b24e453aff62e8",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_42\\sessions\\20261110T172716_f07e8b9f98\\result.json": "108ed208c4f7bca0ff72dad15146e2d494c8d8d6d0a7e02f9f61d79288053fcc",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_42\\checkpoints\\step_0010240000_20261110T214740_fc23c5a226\\COMMITTED.json": "843060493e5d3e65b20809421c765d651d27b0b6135da9ee44fe8f7f46db150f",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_42\\checkpoints\\step_0010240000_20261110T214740_fc23c5a226\\model.zip": "a274d21cb8d5eca206ce6fb34e35007c9381ac945ed10ce4b3cfa815c69e1bb6",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_42\\sessions\\20261110T172716_f07e8b9f98\\updates.csv": "10ae2fba318aa2136d556c184967bcf90e038d433b41daeb26c27662be89b04f",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_1042\\run.json": "d263cc158822ae12fe95d75e79e66e99ed06d8fcb09c69612c522034bd68f46f",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_1042\\sessions\\20261110T214744_f54c040947\\result.json": "410d573d861f07ef6c2a84a196089ef6982492496373f2d6efe1ad4e05b337da",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_1042\\checkpoints\\step_0010240000_20261111T021303_ac0b2db8e4\\COMMITTED.json": "d0f708c1c0ec221ad3750b6204ff618eeb012ae2d9ce188e734a61923682a256",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_1042\\checkpoints\\step_0010240000_20261111T021303_ac0b2db8e4\\model.zip": "f63d57a0aef3ea3f254a66654551837b6f6b85c6d05e742684631b89fd8d55ad",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_1042\\sessions\\20261110T214744_f54c040947\\updates.csv": "e7518d99c5f7197b72976383faa8c84442734fcebc2aa64156887dde163b1e71",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_2042\\run.json": "14cfdaf995127f04feaf2e17d5268b4db5aebca81fa8e9a6dc22f79cc6757e6f",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_2042\\sessions\\20261111T021307_5926516dde\\result.json": "7bad7aaa930b66cd32359aaaf799cfcc33199a0d6f2cb1b3ff7f01fba5f17e2f",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_2042\\checkpoints\\step_0010240000_20261111T064305_1d59f4fb4b\\COMMITTED.json": "c45b9f49d8ef3a0d40961ba2603f506078846b90de38860bc8c0879f3b411722",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_2042\\checkpoints\\step_0010240000_20261111T064305_1d59f4fb4b\\model.zip": "c04ec78609695d65e00f16a0c110d2a20081467dfd2bffd5eace9c9e929a68c0",
+    "main_training\\campaigns\\binary_10m_v1\\wide_seed_2042\\sessions\\20261111T021307_5926516dde\\updates.csv": "d32e6cf8fdbdf22c915f51364763534e173f03b957f1de43beb690f7f3956282",
+    "main_training_extend_20m\\pcgrl_engine.py": "1227ba319b679b7e39b4ab7643f0ad8d1c857e99754b5d0824d90eb385c66263",
+    "main_training_extend_20m\\pcgrl_config.py": "ac9a823dd7dde53c2772b3afb746d431fea156aeab699e1c93678a91bc8376a1",
+    "main_training_extend_20m\\train_run.py": "3884b9b60b2d07116482f201ae9a30951585e5f42ee1174d5b093dd17f22ef7f",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_42\\run.json": "2e2c7e1f35db481226389955ec295733e84929785699b29f91a8a213dd37fff7",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_42\\sessions\\20261112T092455_ffa63207c5\\result.json": "a7abf78296070f7e10e2fdc11f54b815e2788137d1bc17c593266ed8f5aaef89",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_42\\checkpoints\\step_0020480000_20261112T141917_bc627f3e29\\COMMITTED.json": "5aec43c60c730024c3d7b642851139597498ebac4add984820a2cfe21692051b",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_42\\checkpoints\\step_0020480000_20261112T141917_bc627f3e29\\model.zip": "b49b178f733c3f347a0bc37f803e261b82db99f19629744a2cf1a8023ffb973a",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_42\\sessions\\20261112T092455_ffa63207c5\\updates.csv": "f733979a306aa57c9608d70ff93aec3879fc4c9c16d2ab7d7eff00fdd1681811",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_1042\\run.json": "ddb6b2d99c56d83c4ee9fead3942e357e23a9afeb1a52ae4b68fa3d728457e1f",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_1042\\sessions\\20261112T141921_2a28e59344\\result.json": "c5ea760d501543906fdba660de3816d0d7e8576ee978b64e87a23df6f042594b",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_1042\\checkpoints\\step_0020480000_20261112T191747_982e6e5e00\\COMMITTED.json": "799c8ac891dea3b53dee1455f8e13e8022f622434b0ea944c97688a83d325ee1",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_1042\\checkpoints\\step_0020480000_20261112T191747_982e6e5e00\\model.zip": "609878727309930040d3f7354f0d050df39f2fe5672b6dae08cf2b776c7d957a",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_1042\\sessions\\20261112T141921_2a28e59344\\updates.csv": "4d92ad4a433f76e6b9b608f4d46ff2e0fcbb08ae7d57b0fe3cd61e543ea807b3",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_2042\\run.json": "b829d130d90f22de3dcd2938633a4c9137f9ed4a752d7072da094bb221448b80",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_2042\\sessions\\20261112T191748_15c432a243\\result.json": "073a5716c51242d16c71402b0e43d4840cd436937f8923d3f823e576b2865a9e",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_2042\\checkpoints\\step_0020480000_20261113T000600_5826f48557\\COMMITTED.json": "a5deafb503171dfab8ddc85b80e63e32d03720087513a750426312524b1061cd",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_2042\\checkpoints\\step_0020480000_20261113T000600_5826f48557\\model.zip": "356c262fb52fa0cfb428fda9f13f2d1f7fa7e4fdcb8d0cc21a540b5df23307a1",
+    "main_training_extend_20m\\campaigns\\binary_20m_continuation\\wide_seed_2042\\sessions\\20261112T191748_15c432a243\\updates.csv": "dae792d55affd31e22f3dff2a6ae35dd52e8b74c9bc582d5f05ab04c4c6e25ee",
+    "reproduction_binary\\inputs\\initial_maps.npz": "fe51245493fa31dda4228dfc0089c0c17f1548a9e86b444addff748ad5a7a1a9",
+    "hardware_benchmark\\resources.py": "2f4287e21c1556f741df797f7ffe6682396b3d7f7e5f146e307d532d573cf999"
+  },
+  "ppo": {
+    "n_steps": 128,
+    "batch_size": 1600,
+    "n_epochs": 4,
+    "learning_rate": 0.00025,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "clip_range": 0.2,
+    "clip_range_vf": 0.2,
+    "normalize_advantage": true,
+    "target_kl": null,
+    "use_sde": false
+  },
+  "adam": {
+    "eps": 1e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "weight_decay": 0
+  },
+  "versions": {
+    "torch": "2.13.0+cu126",
+    "numpy": "2.4.6",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2"
+  },
+  "n_envs": 50,
+  "runtime": "DummyVecEnv",
+  "device": "cuda",
+  "learner_torch_threads": 2,
+  "environment_factory": "reproduction_binary/environment.py:make_env('wide')",
+  "development_input": "reproduction_binary\\inputs\\initial_maps.npz"
+}
