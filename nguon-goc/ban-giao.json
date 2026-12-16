@@ -1,0 +1,94 @@
+{
+  "base_source": {
+    "archive": "PCGRL-Binary-bieu-do.zip",
+    "sha256": "6c2e8df7e9757cba5e291c22026a452ea569e9ed94db8991ad97f42c6b11d6e5",
+    "local_git_base_commit": "6c5df27561253b97604aa7407b173cdc502cbdec"
+  },
+  "cover": {
+    "source": "Bìa báo cáo học phần Đồ án khoa học máy tính",
+    "missing": []
+  },
+  "profiles_display": {
+    "narrow_cnn2": "Narrow - CNN",
+    "turtle_cnn2": "Turtle - CNN",
+    "wide_fullyconv2": "Wide - FullyConv",
+    "wide_cnn2": "Wide - CNN"
+  },
+  "documents": {
+    "Bao-cao-PCGRL.pdf": "39d04ba0c48d9476489b93f1bbef518692326a82eab33f7ba9d04ba3503c4708",
+    "Slide-bao-ve-PCGRL.pptx": "68d1f3052e57e3697efb3c77f40d8f37ff10cdf8aae6db2c321ba951e5767065",
+    "bao-cao/Bao-cao-PCGRL.docx": "900fb306f837769b6f0375eab9dbab747451fdf2da4b3f962823c1dca6503fb2",
+    "bao-cao/Bao-cao-PCGRL.doc": "0312b6acd1afc30062b8a164cdb783d4eed8e8e109165b9cdfa1718488e0054f",
+    "Binary-PCGRL.ipynb": "a13942fe9567e5739f6a1859d1fb87c41071de18caf6fbb3018d9436ebc3c063"
+  },
+  "notebook": {
+    "executed_code_cells": 15,
+    "figures": 7,
+    "csv_rows": 19800,
+    "training_logs": 13
+  },
+  "word": {
+    "docx_pages": 30,
+    "doc_pages": 30,
+    "pdf_pages": 30,
+    "indexes": [
+      32,
+      24,
+      5
+    ],
+    "field_update": "Microsoft Word",
+    "pdf_export": "Microsoft Word 2024",
+    "checked_pdf_links": 61,
+    "figure_4_2_page": 16
+  },
+  "slides": {
+    "slides": 16,
+    "notes": 15,
+    "source": "Canva",
+    "notes_pages": "2-16"
+  },
+  "supplement": {
+    "folder": "evaluation_wide_cnn_10240000",
+    "manifest_sha256": "fcb264aa6ee22bbbdafac18277d4225f39dacad98415008663055bf259de0f67",
+    "audit_sha256": "45d39703cd09a4600eb6de072fe78b6c0a13d1945b8b335ed4d91ea6aae71e5c",
+    "new_episodes": 1320,
+    "all_distinct_episodes": 19800,
+    "ppo": 15840,
+    "random": 3960,
+    "at_20_percent": {
+      "42": {
+        "success": 2,
+        "exact_success": 2
+      },
+      "1042": {
+        "success": 3,
+        "exact_success": 3
+      },
+      "2042": {
+        "success": 0,
+        "exact_success": 0
+      }
+    }
+  },
+  "checkpoints": {
+    "per_milestone": 12,
+    "total": 36,
+    "files_verified": [
+      "model.zip",
+      "runtime.pkl",
+      "COMMITTED.json"
+    ]
+  },
+  "data_archive": {
+    "filename": "PCGRL-Binary-models-data-cap-nhat.zip",
+    "files": 59485,
+    "unpacked_bytes": 989341037,
+    "archive_bytes": 418433283,
+    "archive_sha256": "71c901166042fed3e5f92dbe472f1bdfb27767b93a4bae320a40bfc216e765d4",
+    "index": "nguon-goc/tep-du-lieu.tsv",
+    "index_sha256": "9c650dec4a9a23e6215e6968c45390f80fd20cf28936ba27fef9e463e905b4ae",
+    "seed42_log_bytes": 571014380
+  },
+  "core_hash_index": "nguon-goc/phan-phoi-sha256.tsv",
+  "data_hash_index": "nguon-goc/tep-du-lieu.tsv"
+}

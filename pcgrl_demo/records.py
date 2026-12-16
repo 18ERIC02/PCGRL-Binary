@@ -194,7 +194,7 @@ class ReplayLibrary:
                     and meta["initial_map_sha"] == row["initial_map_sha"] and int(meta["steps"]) == int(row["steps"]),
                     "Metadata demo không khớp nguồn đã kiểm toán")
             fixed_map = self.catalog.fixed_map(seed, map_id, budget)
-            meta.update(mode="replay", selection_group=group, map_init=fixed_map[2], source_path=str(source))
+            meta.update(name=PROFILES[profile][0], mode="replay", selection_group=group, map_init=fixed_map[2], source_path=str(source))
             with np.load(source, allow_pickle=False) as data:
                 trace = Trace(meta, {name: data[name] for name in data.files}, int(row["steps"]))
             check_replay(row, trace, fixed_map)
@@ -228,15 +228,23 @@ def new_session(root, metadata, board, cursor):
     return session
 
 
-def before_after_image(path, initial, after):
-    from PIL import Image
+def before_after_image(path, initial, after, profile):
+    from PIL import Image, ImageDraw, ImageFont
+    from .presentation import DISPLAY_NAMES
 
     colors = np.array([(250, 244, 231), (33, 49, 63)], dtype=np.uint8)
     tiles = np.repeat(np.repeat(colors[np.concatenate((initial, after), axis=1)], 18, axis=0), 18, axis=1)
     width = SIZE * 18
-    image = Image.new("RGB", (2 * width + 24, width + 12), (255, 255, 255))
-    image.paste(Image.fromarray(tiles[:, :width]), (6, 6))
-    image.paste(Image.fromarray(tiles[:, width:]), (width + 18, 6))
+    image = Image.new("RGB", (2 * width + 24, width + 45), (255, 255, 255))
+    image.paste(Image.fromarray(tiles[:, :width]), (6, 39))
+    image.paste(Image.fromarray(tiles[:, width:]), (width + 18, 39))
+    draw = ImageDraw.Draw(image)
+    try:
+        font = ImageFont.truetype("segoeui.ttf", 16)
+    except OSError:
+        font = ImageFont.load_default(size=16)
+    draw.text((6, 8), "Bản đồ ban đầu", font=font, fill="#243545")
+    draw.text((width + 18, 8), DISPLAY_NAMES[profile], font=font, fill="#243545")
     image.save(path)
 
 
@@ -250,7 +258,7 @@ def snapshot(session, traces, tick):
         arrays, frame = trace.export(tick), trace.frame(tick)
         npz, png = staging / f"{profile}.npz", staging / f"{profile}_before_after.png"
         np.savez_compressed(npz, **arrays)
-        before_after_image(png, arrays["initial"], arrays["final"])
+        before_after_image(png, arrays["initial"], arrays["final"], profile)
         info = {**trace.metadata, "steps": frame.step, "successful_edits": frame.edits,
                 "ended": frame.ended, "stop_reasons": "+".join(frame.reasons), "success": frame.upstream_goal,
                 "exact_success": frame.bfs_goal, "final_map_sha": map_sha(arrays["final"]),

@@ -55,7 +55,7 @@ Mỗi hàng có 120 episode, chia đều 40 map cho mỗi seed. Tỷ lệ đạt
 Mỗi cặp có cùng training seed, map, ngân sách, trajectory seed và action seed. Cột chênh lệch lấy số cặp chỉ phải đạt trừ số cặp chỉ trái đạt rồi chia cho 120. Các tệp `paired_per_seed.csv` và `paired_episodes.csv` ghi thêm nhãn BFS và chỉ số ghép cặp ngoài goal upstream.
 """]
     specs = [("20m_to_40m", p, f"{NAMES[p]} · 20,48 → 40,96 triệu") for p in PROFILE]
-    specs.append(("wide_at_40m", "wide_fullyconv2", "Wide–FullyConv2 → Wide–Cnn2 · cùng 40,96 triệu"))
+    specs.append(("wide_at_40m", "wide_fullyconv2", "Wide - FullyConv → Wide - CNN · cùng 40,96 triệu"))
     specs += [("10m_to_40m", p, f"{NAMES[p]} · 10,24 → 40,96 triệu") for p in PROFILE if p != "wide_cnn2"]
     for comparison, p, title in specs:
         doc.extend([f"### {title}", pair_table([pairs[comparison, p, b] for b in BUDGETS])])
@@ -77,7 +77,7 @@ def methods(manifest):
         for (p, sp), prep in zip(PROFILE.items(), ("Crop tịnh tiến theo con trỏ, ngoài map là tường",
         "Crop tịnh tiến theo con trỏ, ngoài map là tường", "Tensor map gốc", "Đệm tường cố định 7 ô mỗi phía"), strict=True)])}
 
-Các quan sát là một kênh `float32` gồm 0 (trống) và 1 (tường). Cnn2 flatten theo thứ tự NHWC trước lớp dense. FullyConv2 flatten logits không gian theo `(y,x,tile)`. Với hai cấu hình Wide, action `2*(14*y+x)+tile` chỉ định ô và giá trị cần ghi. Narrow có ba hành động gồm bỏ qua, ghi trống, ghi tường. Turtle có bốn hướng di chuyển với kẹp biên và hai hành động ghi tại con trỏ. Smoke kiểm tra cả 392 chỉ số của Wide và các hành động Narrow/Turtle trên fixture tổng hợp. Replay kiểm tra vị trí và chuyển tiếp phát sinh trên toàn bộ trace. Wide–Cnn2 dùng đệm cố định và actor dense do đồ án triển khai.
+Các quan sát là một kênh `float32` gồm 0 (trống) và 1 (tường). Ba cấu hình có đuôi CNN trải phẳng đặc trưng theo thứ tự NHWC trước lớp kết nối đầy đủ. Wide - FullyConv sắp xếp điểm số hành động theo `(y,x,tile)`. Với hai cấu hình Wide, action `2*(14*y+x)+tile` chỉ định ô và giá trị cần ghi. Narrow có ba hành động gồm bỏ qua, ghi trống, ghi tường. Turtle có bốn hướng di chuyển với kẹp biên và hai hành động ghi tại con trỏ. Smoke kiểm tra cả 392 chỉ số của Wide và các hành động Narrow/Turtle trên fixture tổng hợp. Replay kiểm tra vị trí và chuyển tiếp phát sinh trên toàn bộ trace. Wide - CNN dùng đệm cố định và actor dense do đồ án triển khai.
 
 `run.json` và dữ liệu checkpoint xác nhận huấn luyện dùng SB3 PPO, CUDA, DummyVecEnv(50), 128 bước mỗi env, rollout 6.400 transition, minibatch 1.600, 4 epoch, Adam LR cố định `2,5×10⁻⁴`, clip policy/value `0,2`, `gamma=0,99`, `gae_lambda=0,95`, `ent_coef=0,01`, `vf_coef=0,5`, `max_grad_norm=0,5` và chuẩn hóa advantage. Factory huấn luyện dùng ngân sách sửa 20%. Python {manifest['version_info']['python']}, NumPy {manifest['version_info']['libraries']['numpy']}, PyTorch {manifest['version_info']['libraries']['torch']}, Gymnasium {manifest['version_info']['libraries']['gymnasium']}, SB3 {manifest['version_info']['libraries']['stable-baselines3']}. Đây là phép so sánh trong bản triển khai SB3 của dự án, dùng luật môi trường theo snapshot `{upstream_ref}`.
 
@@ -88,7 +88,7 @@ Các quan sát là một kênh `float32` gồm 0 (trống) và 1 (tường). Cnn
 - Ngân sách từ 0% đến 100% theo bước 10 điểm phần trăm. Với tỷ lệ `p`, tối đa `max(int(p*196),1)` lần sửa thực sự và `196` bước hành động trên mỗi đơn vị của giới hạn sửa. **0% danh nghĩa cho phép một lần sửa thực**, tối đa 196 bước. Episode có thể hết bước với 0 lần sửa. Mức 20% cho phép 39 lần sửa, tối đa 7.644 bước. Ghi lại các cờ dừng đồng thời nếu có.
 - Goal upstream yêu cầu đúng một vùng ô trống liên thông 4 hướng và tăng ít nhất 20 ở `calc_longest_path` so với map đầu. Dừng khi đạt goal, chạm edit cap hoặc iteration cap. `terminated=True`, `truncated=False`. Reward giữ nguyên: giảm khoảng cách số vùng tới 1 nhân 5, cộng thay đổi `path-length` upstream. Đếm một lần sửa ngay khi giá trị ô đổi, kể cả ô từng sửa trước đó.
 - BFS đo đường kính chính xác là giá trị lớn nhất của khoảng cách ngắn nhất hữu hạn giữa các ô trống trong từng thành phần, lấy lớn nhất toàn map. BFS chạy từ mọi ô trống trên **chính map đầu và cuối của episode upstream**. Nhãn bổ sung yêu cầu liên thông và tăng đường kính ít nhất 20. Đây là phép đo độ nhạy của nhãn trên đầu ra đã có, với điều kiện dừng/reward của lượt chạy giữ nguyên.
-- Tái sử dụng **13.200 episode** sau khi xác minh thiết kế, checkpoint, hash, trace và CSV. Gồm 3.960 Random, 3.960 ở 10,24 triệu cho Narrow–Cnn2, Turtle–Cnn2, Wide–FullyConv2 và 5.280 ở 20,48 triệu cho bốn cấu hình. Random Wide là cùng một đối chứng cho cả hai kiến trúc. Mốc 10,24 triệu của Wide–Cnn2 để trống trong so sánh.
+- Tái sử dụng **13.200 episode** sau khi xác minh thiết kế, checkpoint, hash, trace và CSV. Gồm 3.960 Random, 3.960 ở 10,24 triệu cho Narrow - CNN, Turtle - CNN, Wide - FullyConv và 5.280 ở 20,48 triệu cho bốn cấu hình. Random Wide là cùng một đối chứng cho cả hai kiến trúc. Mốc 10,24 triệu của Wide - CNN để trống trong so sánh.
 """
 
 
@@ -157,7 +157,7 @@ Mỗi mẫu số 120 gồm ba seed với 40 map/seed. Đpt là điểm phần tr
 
 {table(("Chỉ số 20,48 → 40,96", "Liên thông (%)", "Vùng", "Δ length", "Δ BFS", "Lần sửa", "Bước/episode"), step_rows)}
 
-Ở Wide–FullyConv2, số episode kết thúc không liên thông tăng từ {fc_fail_counts[0][0]} lên {fc_fail_counts[1][0]}, trong khi số episode liên thông nhưng thiếu mức tăng đường đi giảm từ {fc_fail_counts[0][1]} xuống {fc_fail_counts[1][1]}. Vì vậy, độ tăng path-length trung bình cao hơn vẫn đi cùng tỷ lệ đạt thấp hơn. Số lần sửa và số bước trong bảng tính cả các episode đạt sớm. [Chi tiết ghép cặp](paired_episodes.csv) · [Tổng hợp ghép cặp](paired_summary.csv)
+Ở Wide - FullyConv, số episode kết thúc không liên thông tăng từ {fc_fail_counts[0][0]} lên {fc_fail_counts[1][0]}, trong khi số episode liên thông nhưng thiếu mức tăng đường đi giảm từ {fc_fail_counts[0][1]} xuống {fc_fail_counts[1][1]}. Vì vậy, độ tăng path-length trung bình cao hơn vẫn đi cùng tỷ lệ đạt thấp hơn. Số lần sửa và số bước trong bảng tính cả các episode đạt sớm. [Chi tiết ghép cặp](paired_episodes.csv) · [Tổng hợp ghép cặp](paired_summary.csv)
 
 ## Thay đổi qua các ngân sách
 
@@ -171,7 +171,7 @@ Tại 100%, số đạt ở checkpoint cuối lần lượt là {at_100}. Tại 
 
 ## Hai kiến trúc Wide tại 40,96 triệu
 
-Ở 20%, Wide–FullyConv2 đạt **{fraction(fc)}** và Wide–Cnn2 đạt **{fraction(cnn)}**. Ghép cặp có **{wide['both_success']}** cả hai đạt, **{wide['left_only']}** chỉ FullyConv2 đạt, **{wide['right_only']}** chỉ Cnn2 đạt và **{wide['both_failure']}** cả hai trượt. Chênh lệch Cnn2 − FullyConv2 là **{signed(wide['delta_pp'])} đpt**. Trong 11 mức, FullyConv2 cao hơn ở {len(higher)} mức ({fmt_budgets(higher)}), Cnn2 cao hơn ở {len(reverse)} ({fmt_budgets(reverse)}), bằng nhau ở {len(ties)} ({fmt_budgets(ties)}). Thiết kế hai policy khác nhau đồng thời ở cách biểu diễn đặc trưng, đầu actor, critic, số tham số và padding. Kết quả đo hiệu quả của các cấu hình trọn vẹn trên bộ map này. [Đồ thị hai kiến trúc Wide](plots/wide_40m_comparison.png)
+Ở 20%, Wide - FullyConv đạt **{fraction(fc)}** và Wide - CNN đạt **{fraction(cnn)}**. Ghép cặp có **{wide['both_success']}** cả hai đạt, **{wide['left_only']}** chỉ Wide - FullyConv đạt, **{wide['right_only']}** chỉ Wide - CNN đạt và **{wide['both_failure']}** cả hai trượt. Chênh lệch Wide - CNN − Wide - FullyConv là **{signed(wide['delta_pp'])} đpt**. Trong 11 mức, Wide - FullyConv cao hơn ở {len(higher)} mức ({fmt_budgets(higher)}), Wide - CNN cao hơn ở {len(reverse)} ({fmt_budgets(reverse)}), bằng nhau ở {len(ties)} ({fmt_budgets(ties)}). Thiết kế hai policy khác nhau đồng thời ở cách biểu diễn đặc trưng, đầu actor, critic, số tham số và padding. Kết quả đo hiệu quả của các cấu hình trọn vẹn trên bộ map này. [Đồ thị hai kiến trúc Wide](plots/wide_40m_comparison.png)
 
 ## Độ nhạy với đường kính BFS
 

@@ -1,18 +1,32 @@
 # Chạy lại đánh giá Binary
 
-Mở PowerShell ở thư mục chứa README, dùng môi trường đã cài và đủ gói model/dữ liệu. Chương trình đọc manifest và CSV đã kiểm toán, sau đó đối chiếu map, con trỏ và seed của toàn bộ 1.320 tổ hợp. Với mỗi tổ hợp được chọn, nó nạp checkpoint đã định trước và dùng vòng lặp lấy mẫu stochastic trong `pcgrl_evaluation_v1/evaluate_pcgrl.py`. Kết quả chạy mới nằm trong `ket-qua-cua-ban`.
+Mở PowerShell trong thư mục chứa [README](../README.md) sau khi cài môi trường và nạp dữ liệu. Lệnh đầu kiểm tra nguồn và 1.320 tổ hợp seed, bản đồ và ngân sách. Lệnh sau chạy lại **một lượt** trên bản đồ 00.
 
 ```powershell
 .\.venv\Scripts\python.exe -B -X utf8 .\cong-cu\danh_gia.py --kiem-tra-nguon
 .\.venv\Scripts\python.exe -B -X utf8 .\cong-cu\danh_gia.py --cau-hinh wide_cnn2 --moc 40960000 --seed 42 --ban-do 0 --ngan-sach 20
 ```
 
-Bốn khóa cấu hình là `narrow_cnn2`, `turtle_cnn2`, `wide_fullyconv2` và `wide_cnn2`. Chọn seed 42, 1042 hoặc 2042, map từ 0 đến 39, ngân sách từ 0 đến 100 theo bước 10. Chọn mốc 10240000, 20480000 hoặc 40960000. Wide - CNN có dữ liệu ở hai mốc sau. Mốc 0 gọi đối chứng ngẫu nhiên của ba representation. Đối chứng Wide dùng khóa `wide_fullyconv2`.
+## Chọn lượt cần đối chiếu
 
-Khi cần chạy tất cả 18.480 lượt, dùng lệnh sau. Thời gian sẽ dài hơn nhiều so với việc dựng lại bảng từ CSV bằng notebook.
+| Tham số | Giá trị |
+|---|---|
+| `--cau-hinh` | `narrow_cnn2`, `turtle_cnn2`, `wide_fullyconv2` hoặc `wide_cnn2` |
+| `--moc` | `10240000`, `20480000` hoặc `40960000` cho cả bốn cấu hình |
+| `--seed` | 42, 1042 hoặc 2042 |
+| `--ban-do` | 0 đến 39 trong nhóm của seed đã chọn |
+| `--ngan-sach` | 0 đến 100, cách nhau 10 điểm phần trăm |
+
+Để thử đối chứng ngẫu nhiên, đặt `--moc 0`. Đối chứng Wide dùng khóa `wide_fullyconv2`. Mốc 10,24 triệu của Wide - CNN nằm trong [đợt đánh giá bổ sung](../evaluation_wide_cnn_10240000/summary.csv).
+
+Chương trình lấy mẫu hành động theo xác suất của mô hình, dùng lại bản đồ, con trỏ và seed đã lưu. Mỗi lượt được đối chiếu với tệp `trace_path` về hành động, bản đồ, phần thưởng, số bước, số lần sửa, điều kiện dừng và hai phép đo đường kính. Kết quả mới nằm trong `ket-qua-cua-ban/`.
+
+## Chạy toàn bộ 19.800 lượt
+
+Lệnh dưới đây chạy 18.480 lượt ban đầu và 1.320 lượt bổ sung. Nếu chỉ cần dựng lại bảng và hình, hãy chạy notebook từ CSV để tiết kiệm thời gian.
 
 ```powershell
 .\.venv\Scripts\python.exe -B -X utf8 .\cong-cu\danh_gia.py --tat-ca
 ```
 
-Mỗi lượt được so sánh với trace lưu ở đường dẫn `trace_path`. Các cờ kết thúc, số bước, số lần sửa, tổng reward, bản đồ đầu/cuối và cả hai phép đo đường kính phải khớp. Thời gian chạy phụ thuộc máy. Gói giữ mã đánh giá lịch sử để đối chiếu, còn lệnh trên xử lý đường dẫn tương đối cho cả bản ZIP và bản clone. [Quy tắc chọn trace minh họa](QUY_TAC_CHON_DEMO.md)
+[Quy tắc chọn ví dụ để phát lại](QUY_TAC_CHON_DEMO.md)

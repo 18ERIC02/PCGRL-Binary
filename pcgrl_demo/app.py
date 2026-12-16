@@ -10,7 +10,7 @@ from tkinter import font as tkfont, ttk
 
 from .catalog import BUDGETS, GROUPS, HERE, MILESTONES, PROFILES, SEEDS, Catalog
 from .engine import Setup
-from .presentation import DISPLAY_NAMES, architecture_text, goal_text, metric_help, target_increase
+from .presentation import DISPLAY_NAMES, present_record, architecture_text, goal_text, metric_help, target_increase
 from .records import ReplayLibrary, action_text, new_session, snapshot
 from .widgets import MUTED, MapCanvas, ModelCard, map_legend, set_theme
 from .worker import WorkerClient
@@ -28,7 +28,7 @@ GROUP_LABELS = {name: key for key, name in GROUPS.items()}
 
 
 def brief_error(message):
-    line = message.splitlines()[0] if message else "Không rõ nguyên nhân"
+    line = present_record(message.splitlines()[0]) if message else "Không rõ nguyên nhân"
     if "No such file or directory" in line:
         file = Path(line.rsplit(": ", 1)[-1].strip("\"'"))
         return f"Thiếu tệp {file.name}."
@@ -580,8 +580,7 @@ class DemoApp:
         _, command, context = self.request
         if kind == "progress":
             if self.mode == LIVE:
-                for profile, name in DISPLAY_NAMES.items():
-                    payload = payload.replace(PROFILES[profile][0], name)
+                payload = present_record(payload)
                 self.status(payload)
             return
         self.request = None
@@ -778,9 +777,9 @@ class DemoApp:
                            "last_action": frame.action, "action_detail": action_text(frame.profile, frame.action, frame.target),
                            "target": frame.target, "changed": frame.changed, "stop_reasons": frame.reasons}
                           for frame in frames]
-        display.insert("end", json.dumps(data, ensure_ascii=False, indent=2))
+        display.insert("end", present_record(json.dumps(data, ensure_ascii=False, indent=2)))
         if self.last_error:
-            display.insert("end", "\n\nLỗi gần nhất\n" + self.last_error)
+            display.insert("end", "\n\nLỗi gần nhất\n" + present_record(self.last_error))
         display.configure(state="disabled")
 
     def metric_help(self):

@@ -46,6 +46,16 @@ def run(args):
     models = {(m["profile"], m["seed"], m["step"]): m for m in manifest["new_models"] + manifest["reference_models"]}
     with (EVAL / "episodes_recomputed.csv").open(encoding="utf-8-sig", newline="") as f:
         rows = sorted(csv.DictReader(f), key=lambda r: (r["profile"], int(r["checkpoint_step"]), int(r["seed"]), int(r["budget_pct"]), int(r["map_id"])))
+    supplement = ROOT / "evaluation_wide_cnn_10240000"
+    supplement_manifest = provenance.read_json(supplement / "manifest.json")
+    supplement_audit = provenance.read_json(supplement / "audit.json")
+    provenance.check_sha(supplement / "manifest.json", supplement_audit["manifest_sha256"])
+    provenance.check_sha(supplement / "episodes_recomputed.csv", supplement_audit["csv_sha256"])
+    if supplement_manifest["cases"] != manifest["cases"] or supplement_audit["status"] != "PASS":
+        raise ValueError("Hồ sơ đánh giá bổ sung không khớp giao thức")
+    models.update({(m["profile"],m["seed"],m["step"]):m for m in supplement_manifest["models"]})
+    with (supplement / "episodes_recomputed.csv").open(encoding="utf-8-sig", newline="") as f:
+        rows.extend(csv.DictReader(f))
     if not args.tat_ca:
         rows = [r for r in rows if (r["profile"], int(r["seed"]), int(r["checkpoint_step"]), int(r["budget_pct"]), int(r["map_id"])) ==
                 (args.cau_hinh, args.seed, args.moc, args.ngan_sach, args.ban_do)]
@@ -61,7 +71,20 @@ def run(args):
             profile, seed, step, budget, identity = r["profile"], int(r["seed"]), int(r["checkpoint_step"]), int(r["budget_pct"]), int(r["map_id"])
             key = profile,seed,step
             if key != previous:
-                model = evaluator.checked_model(models[key])[0] if step else None
+                if profile == "wide_cnn2" and step == 10240000:
+                    from pcgrl_checkpoint import digest
+                    from wide_cnn2 import WideCnn2Policy
+                    item = models[key]
+                    cp = ROOT / item["path"]
+                    for filename, hash_key in (("model.zip", "model_sha"), ("runtime.pkl", "runtime_sha"), ("COMMITTED.json", "marker_sha")):
+                        provenance.check_sha(cp / filename, item[hash_key])
+                    model = evaluator.legacy.load_model({**item, "path":cp}, "cpu")
+                    if not (type(model.policy) is WideCnn2Policy and model.seed == seed and model.num_timesteps == step and
+                            digest(model.policy.state_dict()) == item["signatures"]["weights"] and
+                            digest(model.policy.optimizer.state_dict()) == item["signatures"]["optimizer"]):
+                        raise ValueError("Danh tính checkpoint 10,24 triệu khác manifest")
+                else:
+                    model = evaluator.checked_model(models[key])[0] if step else None
                 policy = SimpleNamespace(policy=evaluator.CachedPolicy(model)) if model is not None else None
                 previous = key
             case = cases[seed,budget,identity]

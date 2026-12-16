@@ -1,0 +1,6 @@
+{
+  "seed": 42,
+  "cases": 400,
+  "weights_and_adam_unchanged": true,
+  "native_comparison": false
+}

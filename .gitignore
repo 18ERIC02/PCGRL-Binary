@@ -6,8 +6,6 @@ __pycache__/
 /ket-qua-cua-ban/
 /pcgrl_demo/sessions/
 /pcgrl_demo/validation/
-/bao-cao/*.doc
-/bao-cao/*.docx
 /PCGRL-Binary-models-data.zip
 /main_training*/campaigns/**/checkpoints/**/model.zip
 /main_training*/campaigns/**/checkpoints/**/runtime.pkl
@@ -15,4 +13,10 @@ __pycache__/
 /evaluation_10m_20m_v1/episodes/
 /evaluation_wide_cnn2_20261114_180232/episodes/
 /evaluation_40m_20261117_134534/episodes/
+/evaluation_wide_cnn_10240000/episodes/
+/PCGRL-Binary-models-data-cap-nhat.zip
 
+/PCGRL-Binary.zip
+~$*
+Thumbs.db
+.DS_Store

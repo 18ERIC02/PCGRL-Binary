@@ -82,7 +82,7 @@ sel = [r for r in raw_episodes if r['checkpoint_step'] == 40960000 and r['budget
 rates = {p: [sum(int(r['success']) for r in sel if r['profile']==p), sum(r['profile']==p for r in sel)] for p in sorted({r['profile'] for r in sel})}
 print(json.dumps(dict(kernel=sys.executable, prefix=sys.prefix, rows=len(raw_episodes), logs=ep_files_used, results=rates)))""")
         receipt = json.loads("".join(x["text"] for x in extra if x["output_type"]=="stream"))
-        if not (len(done)==15 and len(figures)==7 and receipt["rows"]==18480 and receipt["logs"]==13 and
+        if not (len(done)==15 and len(figures)==7 and receipt["rows"]==19800 and receipt["logs"]==13 and
                 receipt["results"]=={k:[n,120] for k,n in PROFILES.items()} and "5/255 (1,96%)" in json.dumps(doc["cells"][24]["outputs"],ensure_ascii=False)):
             raise ValueError("Kết quả notebook khác số liệu nghiệm thu")
         receipt.update(cells=done,figures=figures,errors=0)

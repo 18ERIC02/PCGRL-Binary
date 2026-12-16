@@ -1,0 +1,51 @@
+{
+  "analyze.py": {
+    "original_sha256": "844e867000d3e1b365c4db987346559b779003191fd2460155812f87ac2a7adb",
+    "published_sha256": "635dea98a0a06981a5938dd0b4bcf794e0c6c6d2969b5ecdcb3747e73048011a"
+  },
+  "build_report.py": {
+    "original_sha256": "2c6f52a6b6385c87cac7b018796287ea2d97e55fe2d62e8ab4d820a587372fb6",
+    "published_sha256": "edf94953c99b43fcec29de6778326ced909f5ed6eee5db7318cbeb7212d26b1e"
+  },
+  "BAO_CAO_KET_QUA.md": {
+    "original_sha256": "106f8607e1ccebbb0124add02205446c998c7b9b38efb7cff240e1b28cb9236b",
+    "published_sha256": "cb908d525ddb061b57de8f66b5da79ac977adfce171e1a04ff8ec8eda03f15bc"
+  },
+  "BANG_DAY_DU.md": {
+    "original_sha256": "8a578ae6c4510fcae66f4df8e279eda19b145b0d6bf0609c52cad982758e1d2e",
+    "published_sha256": "3ecaf7896aa08720ff0d30fcc533961ba7095da527376fde83094bda1f18ee95"
+  },
+  "plots/paired_deltas.png": {
+    "original_sha256": "a4e44117f323d8eee18d59bd18335471c429d66b0f058619ffe84033560fb11c",
+    "published_sha256": "5fa49983ca7c335e1bc98c03be4639cb1f0b120ff878a990d581b30d540b13d7"
+  },
+  "plots/seed_curves_40m.png": {
+    "original_sha256": "f8384f205373ded6456d5e24b51625020878c12161c9fee4a15a239908c89561",
+    "published_sha256": "f7c4fb1c7103be1f3dbbb51c72fe7c9d6b8b03f58c7880e95830def8978750b9"
+  },
+  "plots/success_by_budget.png": {
+    "original_sha256": "986e690161f6698cfd7100c5da41dede8ca05bf9865485f82b38a22b0e269ea2",
+    "published_sha256": "51d982af5ad4053fafc1333ce279fc6511330137cae1b0f883b9a7012f1fb0a4"
+  },
+  "plots/wide_40m_comparison.png": {
+    "original_sha256": "dbf33cf5cada4e10959b144ddf96409704ccedaab62e646e543564a380b7b308",
+    "published_sha256": "89a64d8386feeff9e97a3bb3074b70b93836f15ceab417dd25db5771f9c5c382"
+  },
+  "demo/all_failure.png": {
+    "original_sha256": "9a664866c88f987c2a7d15cb984732f4c3dfbbd1fd1621d52f2f0fb3125e1b15",
+    "published_sha256": "7a351f295c63034b17b40bb124f6ffa9dcc9b700480cc1ae37526d4dc84b0b64"
+  },
+  "demo/all_success.png": {
+    "original_sha256": "661bfe2813b720bf11ba44c48d81c7c153c5705ec159ea6936403c897860d2e2",
+    "published_sha256": "b65655c72706fef2ebff49777d163c6813f025cd94cc390b246b751f25e5787f"
+  },
+  "demo/mixed.png": {
+    "original_sha256": "5dba999c7628b517377a46cb5d42bc7125826b248007027d684d4d0ed7adc2ac",
+    "published_sha256": "8a1fde753490ac8d1dcf580b0b41d65bfca888912a6be44cb83abe77944f374a"
+  },
+  "CHAY_LAI.md": {
+    "original_sha256": "7e45158b873506250515d5e4d1918e10c4af98c26e5dab5c25741605e3bafe4d",
+    "previous_git_sha256": "567d6633a56d4adc7d97743d7a857429c5bfa816fd428aff343c33700a0508d9",
+    "published_sha256": "cca801ccc9e18efde9c0b31ff30584240fd786c07065d57e98dd921438cddb61"
+  }
+}

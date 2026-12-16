@@ -18,10 +18,10 @@ BUDGETS = tuple(range(0, 101, 10))
 SIZE = 14
 CELLS = SIZE * SIZE
 PROFILES = {
-    "narrow_cnn2": ("Narrow–Cnn2", "narrow", 28, 3),
-    "turtle_cnn2": ("Turtle–Cnn2", "turtle", 28, 6),
-    "wide_fullyconv2": ("Wide–FullyConv2", "wide", 14, 392),
-    "wide_cnn2": ("Wide–Cnn2", "wide", 28, 392),
+    "narrow_cnn2": ("Narrow - CNN", "narrow", 28, 3),
+    "turtle_cnn2": ("Turtle - CNN", "turtle", 28, 6),
+    "wide_fullyconv2": ("Wide - FullyConv", "wide", 14, 392),
+    "wide_cnn2": ("Wide - CNN", "wide", 28, 392),
 }
 GROUPS = {"all_success": "Cả bốn đạt", "mixed": "Kết quả khác nhau", "all_failure": "Cả bốn trượt"}
 

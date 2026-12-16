@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "checks": {
+    "trace_checksum": 1320,
+    "trace_schema": 1320,
+    "array_shape_dtype_range": 1320,
+    "paired_initial_map": 1320,
+    "wide_no_cursor": 1320,
+    "independent_vs_pinned_endpoint": 2640,
+    "replay_step_reward": 1320,
+    "replay_no_early_stop": 1320,
+    "replay_final_map": 1320,
+    "reward_telescoping": 1320,
+    "native_termination": 1320,
+    "wall_seconds_metadata": 1320,
+    "result_columns": 1320,
+    "result_value": 47520,
+    "pairing": 7920,
+    "cdf_fields": 1320,
+    "cdf_arrays": 1320,
+    "cdf_seed_reconstructed": 1320,
+    "cdf_inverse_interval": 1320,
+    "budget_prefix": 1200
+  },
+  "original_cases": 18480,
+  "new_distinct_cases": 1320,
+  "n_at_20_per_seed": 40,
+  "results_at_20": {
+    "42": {
+      "success": 2,
+      "exact_success": 2
+    },
+    "1042": {
+      "success": 3,
+      "exact_success": 3
+    },
+    "2042": {
+      "success": 0,
+      "exact_success": 0
+    }
+  },
+  "steps_replayed": 1675116,
+  "manifest_sha256": "fcb264aa6ee22bbbdafac18277d4225f39dacad98415008663055bf259de0f67",
+  "csv_sha256": "ef0b8947aaf4596b9401a8e7b02358e37df8a78d57c8f0f7b847c1174e02ba55"
+}

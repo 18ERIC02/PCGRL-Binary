@@ -8,8 +8,8 @@ from provenance import (HERE, BUDGETS, EARLY, MIDDLE, FINAL, PROFILE, SEEDS,
 from audit_pcgrl import write_csv, write_json
 
 
-NAMES = {"narrow_cnn2": "Narrow–Cnn2", "turtle_cnn2": "Turtle–Cnn2",
-         "wide_fullyconv2": "Wide–FullyConv2", "wide_cnn2": "Wide–Cnn2"}
+NAMES = {"narrow_cnn2": "Narrow - CNN", "turtle_cnn2": "Turtle - CNN",
+         "wide_fullyconv2": "Wide - FullyConv", "wide_cnn2": "Wide - CNN"}
 STEPS = {0: "Random", EARLY: "10,24 triệu", MIDDLE: "20,48 triệu", FINAL: "40,96 triệu"}
 METRICS = ("final_regions", "path_delta", "exact_delta", "successful_edits", "steps", "reward_sum",
            "hamming_fraction", "unique_edited_fraction")
