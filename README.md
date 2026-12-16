@@ -21,7 +21,7 @@ Trên 66 bản đồ, chỉ Wide - FullyConv đạt. Chiều ngược lại có 
 
 ## Chạy trên Windows
 
-Tải [PCGRL-Binary.zip](https://github.com/18ERIC02/PCGRL-Binary/releases/download/v1.0.1/PCGRL-Binary.zip) và giải nén vào một thư mục ngắn như `D:\PCGRL`. Gói này đã có mô hình và dữ liệu. Mở PowerShell tại thư mục chứa README và dùng [Python 3.11.3 x64](https://www.python.org/downloads/release/python-3113/) có Tcl/Tk.
+Tải [PCGRL-Binary.zip](https://github.com/18ERIC02/PCGRL-Binary/releases/download/v1.0.2/PCGRL-Binary.zip) và giải nén vào một thư mục ngắn như `D:\PCGRL`. Gói này đã có mô hình và dữ liệu. Mở PowerShell tại thư mục chứa README và dùng [Python 3.11.3 x64](https://www.python.org/downloads/release/python-3113/) có Tcl/Tk.
 
 <details>
 <summary>Nếu tải mã nguồn từ GitHub</summary>
