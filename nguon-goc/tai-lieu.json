@@ -5,8 +5,8 @@
     "source_package_sha256": "fa7c10bf3ae29892c7fcb42f70ef0f913be9e00106f7d756b9ce521278357c00",
     "source_git_pdf_sha256": "74c6f55ea8339ec12b30174cc89f5f702bc9641c675181a0573fa2a71701e5ba",
     "base_package_sha256": "ee33c2e2d810f6d2e00e487bc3ea77bdef25232d120adb30170498c1e7ccf3e4",
-    "submission_sha256": "39d04ba0c48d9476489b93f1bbef518692326a82eab33f7ba9d04ba3503c4708",
-    "git_sha256": "39d04ba0c48d9476489b93f1bbef518692326a82eab33f7ba9d04ba3503c4708"
+    "submission_sha256": "240c07e2a029363e6d31515cad8952c36a8427bfd5bc35fadf0e15f6946678bb",
+    "git_sha256": "240c07e2a029363e6d31515cad8952c36a8427bfd5bc35fadf0e15f6946678bb"
   },
   "Slide-bao-ve-PCGRL.pptx": {
     "source_filename": "TRIỂN KHAI VÀ ĐÁNH GIÁ THỰC NGHIỆM SINH BẢN ĐỒ NHỊ PHÂN (BINARY) BẰNG HỌC TĂNG CƯỜNG (PCGRL).pptx",
@@ -20,16 +20,16 @@
     "verified_source_sha256": "62116a73af43135fc2ba04c78748f4e64c80d1293661c627cc9e054bc9cfc220",
     "source_package_sha256": "62116a73af43135fc2ba04c78748f4e64c80d1293661c627cc9e054bc9cfc220",
     "base_package_sha256": "cf01252472f0766ecc5f5c47b1aa1a345e9dc583a486a3590aa27413084fe82d",
-    "submission_sha256": "0312b6acd1afc30062b8a164cdb783d4eed8e8e109165b9cdfa1718488e0054f",
-    "git_sha256": "0312b6acd1afc30062b8a164cdb783d4eed8e8e109165b9cdfa1718488e0054f"
+    "submission_sha256": "af863146e1de6ef3a85ad85bdbd77c4a8af4818308e56210465a38dd28314568",
+    "git_sha256": "af863146e1de6ef3a85ad85bdbd77c4a8af4818308e56210465a38dd28314568"
   },
   "bao-cao/Bao-cao-PCGRL.docx": {
     "source_filename": "BAO_CAO_CUOI_KY_PCGRL.docx",
     "verified_source_sha256": "fb224695739212eef39fa5263002b9e4a8589cfb3f20eb44a10d2e0dc9c6082a",
     "source_package_sha256": "fb224695739212eef39fa5263002b9e4a8589cfb3f20eb44a10d2e0dc9c6082a",
     "base_package_sha256": "d55edb59453bb8560852e94e277a354b0efcaf92c764f18d362bef7277490574",
-    "submission_sha256": "900fb306f837769b6f0375eab9dbab747451fdf2da4b3f962823c1dca6503fb2",
-    "git_sha256": "900fb306f837769b6f0375eab9dbab747451fdf2da4b3f962823c1dca6503fb2"
+    "submission_sha256": "28c4ff709ff7de3e6b7f2c6f9e64154892e94be6aeef47182566ab26b5050553",
+    "git_sha256": "28c4ff709ff7de3e6b7f2c6f9e64154892e94be6aeef47182566ab26b5050553"
   },
   "Binary-PCGRL.ipynb": {
     "source_filename": "PCGRL_Binary_Bao_Ve.ipynb",
