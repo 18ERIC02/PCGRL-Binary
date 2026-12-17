@@ -6,7 +6,7 @@ Binary PCGRL dùng học tăng cường để sửa bản đồ 14 × 14 gồm t
 
 Bản đồ 00 (seed 42) có 20 vùng và đường kính ban đầu 25 bước. Sau 19 lần sửa, Wide - FullyConv đã vượt ngưỡng 45 bước nhưng vẫn còn bốn vùng. Đến lần sửa thứ 31, các ô trống mới nối thành một vùng và đường kính đạt 67 bước.
 
-## Kết quả ở ngân sách sửa 20%
+## Kết quả với giới hạn sửa ô 20%
 
 Mỗi cấu hình có ba lượt huấn luyện độc lập, mỗi lượt 40,96 triệu bước. Các seed 42, 1042 và 2042 gắn với ba bộ riêng, mỗi bộ 40 bản đồ. Bốn cấu hình dùng chung 120 bản đồ và được phép sửa tối đa 39 lần trên mỗi bản đồ. FullyConv là mạng tích chập hoàn toàn.
 
@@ -23,7 +23,7 @@ Khi so sánh hai cấu hình Wide trên cùng đầu vào, 66 bản đồ chỉ 
 
 ## Chạy trên Windows
 
-Tải [PCGRL-Binary.zip](https://github.com/18ERIC02/PCGRL-Binary/releases/download/v1.0.3/PCGRL-Binary.zip) và giải nén vào một thư mục ngắn như `D:\PCGRL`. Gói đã bao gồm mô hình và dữ liệu. Các lệnh dưới đây chạy trong PowerShell tại thư mục chứa README, với [Python 3.11.3 x64](https://www.python.org/downloads/release/python-3113/) có Tcl/Tk.
+Tải [PCGRL-Binary.zip](https://github.com/18ERIC02/PCGRL-Binary/releases/download/v1.0.4/PCGRL-Binary.zip) và giải nén vào một thư mục ngắn như `D:\PCGRL`. Gói đã bao gồm mô hình và dữ liệu. Các lệnh dưới đây chạy trong PowerShell tại thư mục chứa README, với [Python 3.11.3 x64](https://www.python.org/downloads/release/python-3113/) có Tcl/Tk.
 
 <details>
 <summary>Nếu dùng git clone hoặc Download ZIP từ trang mã nguồn</summary>
@@ -44,7 +44,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\pcgrl_demo\Launch-PCGRL-De
 ```
 
 - **Phát lại trace đã lưu** - Chọn **Kết quả khác nhau** để so sánh bốn cấu hình trên bản đồ 00.
-- **Suy luận trực tiếp** - Chọn **So sánh 4 mô hình**, seed 42, mốc 40,96 triệu, nhóm 42, bản đồ 00 và ngân sách 20%. Giữ seed hành động mặc định, bấm **Nạp và chuẩn bị** rồi **Chạy**.
+- **Suy luận trực tiếp** - Chọn **So sánh 4 mô hình**, seed 42, mốc 40,96 triệu, nhóm 42, bản đồ 00 và giới hạn sửa ô 20%. Giữ seed hành động mặc định, bấm **Nạp và chuẩn bị** rồi **Chạy**.
 
 ## Kiểm tra kết quả
 

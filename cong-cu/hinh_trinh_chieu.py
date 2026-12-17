@@ -64,7 +64,7 @@ def draw(out):
     baseline=[max(k(p,0,b) for p in P[:3])*100/120 for b in budgets]
     ax.plot(budgets,baseline,':',lw=1.8,color='#586575',label='Ngẫu nhiên¹')
     ax.axhline(90,color='#7c6262',ls='--',lw=1,label='Ngưỡng 90%')
-    ax.set(xticks=budgets,ylim=(-1,102),xlim=(-1,101),xlabel='Ngân sách sửa (%)',ylabel='Bản đồ đạt (%)');ax.grid(axis='y',color='#e3e8ed',lw=.7)
+    ax.set(xticks=budgets,ylim=(-1,102),xlim=(-1,101),xlabel='Giới hạn sửa ô (%)',ylabel='Bản đồ đạt (%)');ax.grid(axis='y',color='#e3e8ed',lw=.7)
     fig.legend(*ax.get_legend_handles_labels(),loc='outside upper center',ncols=3,fontsize=8.6,frameon=False);save(fig,8)
     fig,axs=plt.subplots(2,2,figsize=(8.25,4.18),layout='constrained',sharey=True);styles=[('#006ca5','--','o'),('#a33c87','-.','s'),('#39996c',':','^'),('#142c45','-','D')]
     for p,ax in zip(P,axs.flat):
@@ -86,7 +86,7 @@ def draw(out):
         bars=ax.bar(range(len(counts)),[n*100/120 for n in counts],color=cl,width=.62)
         ax.bar_label(bars,labels=[f'{v}/120' for v in counts],fontsize=9.7,padding=2)
         ax.set(xticks=range(len(names)),xticklabels=names,ylim=(0,112),yticks=[0,25,50,75,100]);ax.tick_params(axis='x',labelsize=8.9)
-        ax.set_title(f'Ngân sách sửa {b}%',fontsize=12);ax.grid(axis='y',color='#e0e4e9',lw=.6);ax.set_axisbelow(True)
+        ax.set_title(f'Giới hạn sửa ô {b}%',fontsize=12);ax.grid(axis='y',color='#e0e4e9',lw=.6);ax.set_axisbelow(True)
     fig.supylabel('Bản đồ đạt (%)',fontsize=10.4);save(fig,12)
     nb=json.loads((ROOT/'Binary-PCGRL.ipynb').read_text('utf8'))
     png=next(o['data']['image/png'] for o in nb['cells'][16]['outputs'] if 'image/png' in o.get('data',{}))

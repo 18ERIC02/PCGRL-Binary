@@ -5,14 +5,14 @@
     "source_package_sha256": "fa7c10bf3ae29892c7fcb42f70ef0f913be9e00106f7d756b9ce521278357c00",
     "source_git_pdf_sha256": "74c6f55ea8339ec12b30174cc89f5f702bc9641c675181a0573fa2a71701e5ba",
     "base_package_sha256": "ee33c2e2d810f6d2e00e487bc3ea77bdef25232d120adb30170498c1e7ccf3e4",
-    "submission_sha256": "d2c4fb72d71b1e7e7c7c15aa0fb0fa795b2f0081b04ebcd1cc41f6a8bab4dc22",
-    "git_sha256": "d2c4fb72d71b1e7e7c7c15aa0fb0fa795b2f0081b04ebcd1cc41f6a8bab4dc22"
+    "submission_sha256": "c08ddc458bc421f79ff790da8b1770b8507d786e669a794e81f0e61b47fd1f44",
+    "git_sha256": "c08ddc458bc421f79ff790da8b1770b8507d786e669a794e81f0e61b47fd1f44"
   },
   "Slide-bao-ve-PCGRL.pptx": {
     "source_filename": "TRIỂN KHAI VÀ ĐÁNH GIÁ THỰC NGHIỆM SINH BẢN ĐỒ NHỊ PHÂN (BINARY) BẰNG HỌC TĂNG CƯỜNG (PCGRL).pptx",
     "verified_source_sha256": "68d1f3052e57e3697efb3c77f40d8f37ff10cdf8aae6db2c321ba951e5767065",
-    "submission_sha256": "68d1f3052e57e3697efb3c77f40d8f37ff10cdf8aae6db2c321ba951e5767065",
-    "git_sha256": "68d1f3052e57e3697efb3c77f40d8f37ff10cdf8aae6db2c321ba951e5767065",
+    "submission_sha256": "0f0f623a52de2505d353df3603fcb18687401686ad38bba578334c4609f3aa05",
+    "git_sha256": "0f0f623a52de2505d353df3603fcb18687401686ad38bba578334c4609f3aa05",
     "source": "Canva"
   },
   "bao-cao/Bao-cao-PCGRL.doc": {
@@ -20,23 +20,23 @@
     "verified_source_sha256": "62116a73af43135fc2ba04c78748f4e64c80d1293661c627cc9e054bc9cfc220",
     "source_package_sha256": "62116a73af43135fc2ba04c78748f4e64c80d1293661c627cc9e054bc9cfc220",
     "base_package_sha256": "cf01252472f0766ecc5f5c47b1aa1a345e9dc583a486a3590aa27413084fe82d",
-    "submission_sha256": "b6c3cedfeb605037bf6721f1c4650205ffbafb2b8066838886733ec34dd51298",
-    "git_sha256": "b6c3cedfeb605037bf6721f1c4650205ffbafb2b8066838886733ec34dd51298"
+    "submission_sha256": "7ff58b79ef6d9216a3e25c3da3dbbca01898f46f7eeddc0fc2aee8cbbd2c030a",
+    "git_sha256": "7ff58b79ef6d9216a3e25c3da3dbbca01898f46f7eeddc0fc2aee8cbbd2c030a"
   },
   "bao-cao/Bao-cao-PCGRL.docx": {
     "source_filename": "BAO_CAO_CUOI_KY_PCGRL.docx",
     "verified_source_sha256": "fb224695739212eef39fa5263002b9e4a8589cfb3f20eb44a10d2e0dc9c6082a",
     "source_package_sha256": "fb224695739212eef39fa5263002b9e4a8589cfb3f20eb44a10d2e0dc9c6082a",
     "base_package_sha256": "d55edb59453bb8560852e94e277a354b0efcaf92c764f18d362bef7277490574",
-    "submission_sha256": "9b8b96d25ce3e2232661852674b25e67d699cb8fdd893f1cce5f2bbe4222fd2c",
-    "git_sha256": "9b8b96d25ce3e2232661852674b25e67d699cb8fdd893f1cce5f2bbe4222fd2c"
+    "submission_sha256": "5a53bf0d454edf2b924db34622c8adbee7e0fb24fc97b01d8fe23a43a56937ca",
+    "git_sha256": "5a53bf0d454edf2b924db34622c8adbee7e0fb24fc97b01d8fe23a43a56937ca"
   },
   "Binary-PCGRL.ipynb": {
     "source_filename": "PCGRL_Binary_Bao_Ve.ipynb",
     "verified_source_sha256": "b54fecc8c90c111e0d0447d036c182b170167b8c7cc8853c856ced4fe0199d89",
     "source_package_sha256": "efd2e97c05f52e12c251003d134dfd325272c695c2271ca1aeed380911fdf512",
     "base_package_sha256": "96fdf225983778c042a6eda78a5908db95fea210e152a05baf1f1f11c31474ae",
-    "submission_sha256": "71cb56d4ccb04ce10b1d114fa1d00d19b8e0fe22fbc6b8e8383c465fee6506aa",
-    "git_sha256": "71cb56d4ccb04ce10b1d114fa1d00d19b8e0fe22fbc6b8e8383c465fee6506aa"
+    "submission_sha256": "04934af5bf8f1d7676f1466f04a6b1f051af29e733ca6b9a59f3c1a0ac44d469",
+    "git_sha256": "04934af5bf8f1d7676f1466f04a6b1f051af29e733ca6b9a59f3c1a0ac44d469"
   }
 }
