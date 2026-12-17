@@ -15,11 +15,11 @@
     "wide_cnn2": "Wide - CNN"
   },
   "documents": {
-    "Bao-cao-PCGRL.pdf": "c08ddc458bc421f79ff790da8b1770b8507d786e669a794e81f0e61b47fd1f44",
-    "Slide-bao-ve-PCGRL.pptx": "0f0f623a52de2505d353df3603fcb18687401686ad38bba578334c4609f3aa05",
-    "bao-cao/Bao-cao-PCGRL.docx": "5a53bf0d454edf2b924db34622c8adbee7e0fb24fc97b01d8fe23a43a56937ca",
-    "bao-cao/Bao-cao-PCGRL.doc": "7ff58b79ef6d9216a3e25c3da3dbbca01898f46f7eeddc0fc2aee8cbbd2c030a",
-    "Binary-PCGRL.ipynb": "04934af5bf8f1d7676f1466f04a6b1f051af29e733ca6b9a59f3c1a0ac44d469"
+    "Bao-cao-PCGRL.pdf": "a8ac23f21704aea58940cbe0e089996edb1d027b9453ca3ec8cbd48f777311c5",
+    "Slide-bao-ve-PCGRL.pptx": "41b9195f6b2917c7399647f5ccbbe31fe1d669bb70f93054e8a436d71d263c0c",
+    "bao-cao/Bao-cao-PCGRL.docx": "e65f9b3f21cd82f17ecf81341fa2842e32f2c45fc11310274a151602372ef045",
+    "bao-cao/Bao-cao-PCGRL.doc": "b64c2b5fdf6899e42b7fcbb8be1cfbe42e1eaa82f7d332c3dba6d197dafd7f8b",
+    "Binary-PCGRL.ipynb": "71c5b5460ac1749a0688425003802d20ca0762ef0f45992ac36a593d040cd43e"
   },
   "notebook": {
     "executed_code_cells": 15,
