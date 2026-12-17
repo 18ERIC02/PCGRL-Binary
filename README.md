@@ -1,6 +1,6 @@
 # Binary PCGRL
 
-[Đọc báo cáo](Bao-cao-PCGRL.pdf) | [Slide bảo vệ (16 trang)](Slide-bao-ve-PCGRL.pptx) | [Mở notebook](Binary-PCGRL.ipynb) | [Bản Word](bao-cao/Bao-cao-PCGRL.docx)
+[Đọc báo cáo](Bao-cao-PCGRL.pdf) | [Slide bảo vệ (16 trang)](Slide-PCGRL.pptx) | [Mở notebook](Binary-PCGRL.ipynb)
 
 Binary PCGRL dùng học tăng cường để sửa bản đồ 14 × 14 gồm tường và ô trống. Bản đồ đạt khi các ô trống nối thành một vùng và đường kính ước tính tăng ít nhất 20 bước so với ban đầu.
 
@@ -23,7 +23,7 @@ Khi so sánh hai cấu hình Wide trên cùng đầu vào, 66 bản đồ chỉ 
 
 ## Chạy trên Windows
 
-Tải [PCGRL-Binary.zip](https://github.com/18ERIC02/PCGRL-Binary/releases/download/v1.0.5/PCGRL-Binary.zip) và giải nén vào một thư mục ngắn như `D:\PCGRL`. Gói đã bao gồm mô hình và dữ liệu. Các lệnh dưới đây chạy trong PowerShell tại thư mục chứa README, với [Python 3.11.3 x64](https://www.python.org/downloads/release/python-3113/) có Tcl/Tk.
+Tải [PCGRL-Binary.zip](https://github.com/18ERIC02/PCGRL-Binary/releases/download/v1.0.6/PCGRL-Binary.zip) và giải nén vào một thư mục ngắn như `D:\PCGRL`. Gói gồm mô hình, dữ liệu và hai bản Word (DOC, DOCX) trong thư mục `bao-cao/`. Các lệnh dưới đây chạy trong PowerShell tại thư mục chứa README, với [Python 3.11.3 x64](https://www.python.org/downloads/release/python-3113/) có Tcl/Tk.
 
 <details>
 <summary>Nếu dùng git clone hoặc Download ZIP từ trang mã nguồn</summary>

@@ -16,9 +16,7 @@
   },
   "documents": {
     "Bao-cao-PCGRL.pdf": "a8ac23f21704aea58940cbe0e089996edb1d027b9453ca3ec8cbd48f777311c5",
-    "Slide-bao-ve-PCGRL.pptx": "41b9195f6b2917c7399647f5ccbbe31fe1d669bb70f93054e8a436d71d263c0c",
-    "bao-cao/Bao-cao-PCGRL.docx": "e65f9b3f21cd82f17ecf81341fa2842e32f2c45fc11310274a151602372ef045",
-    "bao-cao/Bao-cao-PCGRL.doc": "b64c2b5fdf6899e42b7fcbb8be1cfbe42e1eaa82f7d332c3dba6d197dafd7f8b",
+    "Slide-PCGRL.pptx": "41b9195f6b2917c7399647f5ccbbe31fe1d669bb70f93054e8a436d71d263c0c",
     "Binary-PCGRL.ipynb": "71c5b5460ac1749a0688425003802d20ca0762ef0f45992ac36a593d040cd43e"
   },
   "notebook": {
