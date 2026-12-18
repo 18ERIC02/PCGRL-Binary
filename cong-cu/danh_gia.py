@@ -20,7 +20,7 @@ def verify():
     provenance.check_sha(EVAL / "episodes_recomputed.csv", archive["episodes_recomputed.csv"])
     if provenance.versions() != manifest["version_info"]:
         raise RuntimeError("Phiên bản Python hoặc thư viện khác giao thức")
-    adapted = provenance.read_json(ROOT / "nguon-goc/duong-dan-di-dong.json")
+    adapted = provenance.read_json(ROOT / "cong-cu/duong-dan-di-dong.json")
     for name, expected in manifest["evaluation_code_sha256"].items():
         provenance.check_sha(EVAL / name, expected)
     for name, expected in manifest["source_sha256"].items():

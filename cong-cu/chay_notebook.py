@@ -74,7 +74,7 @@ def main():
                     if not raw.startswith(b"\x89PNG\r\n\x1a\n"):
                         raise ValueError("PNG không hợp lệ")
                     figures.append({"cell":idx,"sha256":hashlib.sha256(raw).hexdigest()})
-            print(f"Ô mã {len(done)}/15 · {len(figures)} hình",flush=True)
+            print(f"Ô mã {len(done)}/15, {len(figures)} hình",flush=True)
         extra, _ = run_cell(client, """import sys, json, ipykernel
 assert Path.cwd() == PROJECT_ROOT and Path(sys.executable).resolve() == PROJECT_ROOT / '.venv/Scripts/python.exe'
 assert all(Path(pkg.__file__).is_relative_to(Path(sys.prefix)) for pkg in (np, matplotlib, ipykernel))
@@ -84,7 +84,7 @@ print(json.dumps(dict(kernel=sys.executable, prefix=sys.prefix, rows=len(raw_epi
         receipt = json.loads("".join(x["text"] for x in extra if x["output_type"]=="stream"))
         if not (len(done)==15 and len(figures)==7 and receipt["rows"]==19800 and receipt["logs"]==13 and
                 receipt["results"]=={k:[n,120] for k,n in PROFILES.items()} and "5/255 (1,96%)" in json.dumps(doc["cells"][24]["outputs"],ensure_ascii=False)):
-            raise ValueError("Kết quả notebook khác số liệu nghiệm thu")
+            raise ValueError("Số ô, hình hoặc kết quả trong notebook không khớp dữ liệu thực nghiệm")
         receipt.update(cells=done,figures=figures,errors=0)
         (folder / BOOK.name).write_text(json.dumps(doc,ensure_ascii=False,indent=1),encoding="utf8")
         (folder / "kiem-tra.json").write_text(json.dumps(receipt,ensure_ascii=False,indent=2),encoding="utf8")

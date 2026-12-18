@@ -25,7 +25,7 @@ def local(name):
     return path
 
 def manifest():
-    meta = json.loads((ROOT / "nguon-goc/goi-du-lieu.json").read_text(encoding="utf8"))
+    meta = json.loads((ROOT / "cong-cu/goi-du-lieu.json").read_text(encoding="utf8"))
     index_path = local(meta["index"])
     if digest(index_path) != meta["index_sha256"]:
         raise ValueError("SHA-256 của danh sách tệp dữ liệu không khớp")
