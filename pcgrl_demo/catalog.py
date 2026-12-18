@@ -79,7 +79,7 @@ class Catalog:
         require(len(models) == len(self.models) == 24 and set(self.models) == expected,
                 "Manifest phải có đủ 24 checkpoint demo")
         self.bundle = read_json(EVALUATION / "bundle_sha256.json")
-        require(self.bundle["manifest.json"] == self.manifest_sha, "Manifest không khớp gói bàn giao")
+        require(self.bundle["manifest.json"] == self.manifest_sha, "Mã SHA-256 của manifest.json không khớp với bundle_sha256.json")
         self.cases = {(r["seed"], r["map_id"], r["budget_pct"]): r for r in self.manifest["cases"]}
         require(len(self.cases) == len(self.manifest["cases"]) == 1320, "Thiếu trường hợp seed–map–ngân sách")
         self._pool = None
